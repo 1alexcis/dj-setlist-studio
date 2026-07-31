@@ -8,6 +8,7 @@ import { trainTransitionModel } from "../src/lib/features";
 import { generateSetlist } from "../src/lib/optimizer";
 import { defaultRequest, inferRequest } from "../src/lib/prompt";
 import type { SetlistRequest } from "../src/types";
+import { sourceProvidersRouter } from "./sourceProviders";
 import { soundCloudRouter } from "./soundcloud";
 
 dotenv.config();
@@ -54,6 +55,7 @@ app.post("/api/generate", (req, res) => {
 });
 
 app.use("/api/soundcloud", soundCloudRouter());
+app.use("/api/sources", sourceProvidersRouter());
 
 app.listen(port, () => {
   console.log(`DJ Setlist Studio API listening at http://localhost:${port}`);

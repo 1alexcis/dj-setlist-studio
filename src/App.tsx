@@ -1,8 +1,10 @@
 import {
   BadgeCheck,
   Check,
-  Cloud,
+  Database,
   Download,
+  ExternalLink,
+  FileJson,
   Gauge,
   KeyRound,
   ListMusic,
@@ -11,6 +13,7 @@ import {
   Radio,
   RefreshCw,
   Route,
+  Search,
   SlidersHorizontal,
   Timer,
   Wand2,
@@ -24,6 +27,10 @@ import type {
   HarmonicPolicy,
   SetlistPlan,
   SetlistRequest,
+  SourceSearchResponse,
+  SourceTrackResult,
+  TrackSourceProviderId,
+  TrackSourceProviderStatus,
   TransitionModel,
   TransitionSpeed
 } from "./types";
@@ -37,12 +44,6 @@ import { secondsToClock } from "./lib/math";
 interface ApiGenerateResponse {
   plan: SetlistPlan;
   model: TransitionModel;
-}
-
-interface SoundCloudStatus {
-  configured: boolean;
-  connected: boolean;
-  expiresInSec: number | null;
 }
 
 const transitionSpeeds: TransitionSpeed[] = ["fast", "balanced", "long blends"];
@@ -79,7 +80,10 @@ function exportCsv(plan: SetlistPlan) {
       "energy",
       "transition_recipe",
       "transition_score",
-      "soundcloud_id"
+      "source_provider",
+      "source_url",
+      "download_url",
+      "license"
     ],
     ...plan.tracks.map((planned, index) => [
       String(index + 1),
@@ -93,7 +97,10 @@ function exportCsv(plan: SetlistPlan) {
       planned.track.energy.toFixed(2),
       planned.transitionToNext?.recipe ?? "",
       planned.transitionToNext?.score.toFixed(3) ?? "",
-      planned.track.soundcloudId ?? ""
+      planned.track.sourceProvider ?? (planned.track.soundcloudId ? "soundcloud" : ""),
+      planned.track.sourceUrl ?? planned.track.soundcloudUrl ?? "",
+      planned.track.downloadUrl ?? "",
+      planned.track.license ?? ""
     ])
   ];
   const csv = rows
@@ -104,6 +111,35 @@ function exportCsv(plan: SetlistPlan) {
   const anchor = document.createElement("a");
   anchor.href = url;
   anchor.download = "dj-setlist-studio.csv";
+  anchor.click();
+  URL.revokeObjectURL(url);
+}
+
+function exportJson(plan: SetlistPlan) {
+  const blob = new Blob([JSON.stringify(plan, null, 2)], { type: "application/json;charset=utf-8" });
+  downloadBlob(blob, "dj-setlist-studio.json");
+}
+
+function exportM3u(plan: SetlistPlan) {
+  const lines = [
+    "#EXTM3U",
+    ...plan.tracks.flatMap((planned) => {
+      const location = planned.track.downloadUrl ?? planned.track.sourceUrl ?? planned.track.soundcloudUrl ?? "";
+      return [
+        `#EXTINF:${Math.round(planned.track.durationSec)},${planned.track.artist} - ${planned.track.title}`,
+        location || `# ${planned.track.artist} - ${planned.track.title}`
+      ];
+    })
+  ];
+  const blob = new Blob([lines.join("\n")], { type: "audio/x-mpegurl;charset=utf-8" });
+  downloadBlob(blob, "dj-setlist-studio.m3u");
+}
+
+function downloadBlob(blob: Blob, filename: string) {
+  const url = URL.createObjectURL(blob);
+  const anchor = document.createElement("a");
+  anchor.href = url;
+  anchor.download = filename;
   anchor.click();
   URL.revokeObjectURL(url);
 }
@@ -342,112 +378,181 @@ function ModelPanel({ model, plan }: { model: TransitionModel; plan: SetlistPlan
   );
 }
 
-function SoundCloudPanel({ plan }: { plan: SetlistPlan }) {
-  const [status, setStatus] = useState<SoundCloudStatus | null>(null);
-  const [busy, setBusy] = useState(false);
+function SourcePanel({ plan }: { plan: SetlistPlan }) {
+  const defaultQuery = useMemo(() => plan.request.genres.slice(0, 2).join(" "), [plan.request.genres]);
+  const [providers, setProviders] = useState<TrackSourceProviderStatus[]>([]);
+  const [selectedProviders, setSelectedProviders] = useState<TrackSourceProviderId[]>([
+    "audius",
+    "internet-archive",
+    "ccmixter"
+  ]);
+  const [query, setQuery] = useState(defaultQuery);
+  const [results, setResults] = useState<SourceTrackResult[]>([]);
   const [message, setMessage] = useState("");
-  const soundCloudTrackIds = useMemo(
-    () => plan.tracks.map((planned) => planned.track.soundcloudId).filter((id): id is string => Boolean(id)),
-    [plan]
-  );
+  const [busy, setBusy] = useState(false);
 
-  const refresh = async () => {
+  useEffect(() => {
+    setQuery((current) => current || defaultQuery);
+  }, [defaultQuery]);
+
+  const refreshProviders = async () => {
     try {
-      const response = await fetch("/api/soundcloud/status", { credentials: "include" });
-      setStatus((await response.json()) as SoundCloudStatus);
+      const response = await fetch("/api/sources");
+      const data = (await response.json()) as { providers: TrackSourceProviderStatus[] };
+      setProviders(data.providers);
     } catch {
-      setStatus({ configured: false, connected: false, expiresInSec: null });
+      setMessage("Source status failed");
     }
   };
 
   useEffect(() => {
-    void refresh();
+    void refreshProviders();
   }, []);
 
-  const connect = async () => {
-    setBusy(true);
-    setMessage("");
-    try {
-      const response = await fetch("/api/soundcloud/auth-url", { credentials: "include" });
-      const data = (await response.json()) as { url?: string; error?: string };
-      if (data.url) {
-        window.location.href = data.url;
-      } else {
-        setMessage(data.error ?? "SoundCloud connection failed");
-      }
-    } catch {
-      setMessage("SoundCloud connection failed");
-    } finally {
-      setBusy(false);
-    }
+  const searchableProviders = providers.filter((provider) => provider.searchable);
+  const toggleProvider = (providerId: TrackSourceProviderId) => {
+    const next = toggleValue(selectedProviders, providerId);
+    setSelectedProviders(next.length ? next : [providerId]);
   };
 
-  const createPlaylist = async () => {
+  const searchSources = async () => {
+    const cleanQuery = query.trim();
+    if (!cleanQuery) return;
     setBusy(true);
     setMessage("");
     try {
-      const response = await fetch("/api/soundcloud/playlists", {
-        method: "POST",
-        credentials: "include",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          title: `DJ Setlist Studio - ${plan.request.genres.join(" + ")}`,
-          description: requestDisplayText(plan.request),
-          trackIds: soundCloudTrackIds,
-          sharing: "private"
-        })
+      const params = new URLSearchParams({
+        q: cleanQuery,
+        providers: selectedProviders.join(","),
+        limit: "5"
       });
-      const data = await response.json();
+      const response = await fetch(`/api/sources/search?${params.toString()}`);
       if (!response.ok) {
-        setMessage(data.error ?? "Playlist creation failed");
+        const data = (await response.json()) as { error?: string };
+        setMessage(data.error || "Source search failed");
         return;
       }
-      setMessage(`Created: ${data.permalink_url ?? data.title ?? "SoundCloud playlist"}`);
+      const data = (await response.json()) as SourceSearchResponse;
+      setProviders(data.providers);
+      setResults(data.results);
+      setMessage(
+        data.errors.length
+          ? `${data.results.length} results; ${data.errors.length} provider issue${data.errors.length === 1 ? "" : "s"}`
+          : `${data.results.length} source result${data.results.length === 1 ? "" : "s"}`
+      );
     } catch {
-      setMessage("Playlist creation failed");
+      setMessage("Source search failed");
     } finally {
       setBusy(false);
     }
   };
 
   return (
-    <section className="side-panel">
+    <section className="side-panel source-panel">
       <div className="panel-title">
-        <Cloud size={18} />
-        <h2>SoundCloud</h2>
-        <IconButton title="Refresh SoundCloud status" onClick={refresh}>
+        <Database size={18} />
+        <h2>Sources</h2>
+        <IconButton title="Refresh source status" onClick={refreshProviders}>
           <RefreshCw size={16} />
         </IconButton>
       </div>
-      <div className="soundcloud-state">
-        <Badge tone={status?.configured ? "cool" : "warn"}>
-          {status?.configured ? "configured" : "env needed"}
-        </Badge>
-        <Badge tone={status?.connected ? "cool" : "neutral"}>
-          {status?.connected ? "connected" : "not connected"}
-        </Badge>
-        <Badge>{soundCloudTrackIds.length} IDs</Badge>
+
+      <div className="source-status-list">
+        {providers.map((provider) => (
+          <div className="source-status" key={provider.id} title={provider.notes}>
+            <strong>{provider.name}</strong>
+            <Badge tone={provider.configured ? "cool" : "warn"}>
+              {provider.configured ? "ready" : "needs key"}
+            </Badge>
+          </div>
+        ))}
       </div>
-      <div className="button-row">
-        <button className="action" type="button" onClick={connect} disabled={busy}>
-          {busy ? <Loader2 size={16} className="spin" /> : <Cloud size={16} />}
-          Connect
-        </button>
-        <button
-          className="action primary-action"
-          type="button"
-          onClick={createPlaylist}
-          disabled={busy || !status?.connected || soundCloudTrackIds.length === 0}
-        >
-          <Music2 size={16} />
-          Create Playlist
+
+      <div className="source-search">
+        <label className="field">
+          <span>Search free sources</span>
+          <input
+            value={query}
+            onChange={(event) => setQuery(event.target.value)}
+            onKeyDown={(event) => {
+              if (event.key === "Enter") void searchSources();
+            }}
+          />
+        </label>
+        <div className="pill-grid">
+          {searchableProviders.map((provider) => {
+            const selected = selectedProviders.includes(provider.id);
+            return (
+              <button
+                key={provider.id}
+                className={selected ? "pill selected" : "pill"}
+                type="button"
+                title={provider.credentialHint ?? provider.notes}
+                onClick={() => toggleProvider(provider.id)}
+              >
+                {selected ? <Check size={13} /> : null}
+                {provider.name}
+              </button>
+            );
+          })}
+        </div>
+        <button className="action primary-action full" type="button" onClick={searchSources} disabled={busy}>
+          {busy ? <Loader2 size={16} className="spin" /> : <Search size={16} />}
+          Search
         </button>
       </div>
+
       {message ? <p className="panel-message">{message}</p> : null}
-      <button className="action full" type="button" onClick={() => exportCsv(plan)}>
-        <Download size={16} />
-        Export CSV
-      </button>
+
+      <div className="source-results">
+        {results.slice(0, 8).map((result) => (
+          <article className="source-result" key={`${result.provider}-${result.id}`}>
+            <div className="source-result-top">
+              <div>
+                <h3>{result.title}</h3>
+                <p>{result.artist}</p>
+              </div>
+              <Badge tone={result.downloadAllowed ? "cool" : "neutral"}>
+                {result.downloadAllowed ? "download" : "reference"}
+              </Badge>
+            </div>
+            <div className="chip-row">
+              <Badge>{result.providerName}</Badge>
+              {result.bpm ? <Badge tone="cool">{Math.round(result.bpm)} BPM</Badge> : null}
+              {result.key ? <Badge tone="warn">{result.key}</Badge> : null}
+              {result.license ? <Badge>{result.license}</Badge> : null}
+            </div>
+            <div className="source-actions">
+              <a href={result.sourceUrl} target="_blank" rel="noreferrer">
+                <ExternalLink size={14} />
+                Source
+              </a>
+              {result.downloadUrl ? (
+                <a href={result.downloadUrl} target="_blank" rel="noreferrer">
+                  <Download size={14} />
+                  File
+                </a>
+              ) : null}
+            </div>
+            <p className="source-notes">{result.confidenceNotes.join(" / ")}</p>
+          </article>
+        ))}
+      </div>
+
+      <div className="export-grid">
+        <button className="action" type="button" onClick={() => exportCsv(plan)}>
+          <Download size={16} />
+          CSV
+        </button>
+        <button className="action" type="button" onClick={() => exportM3u(plan)}>
+          <ListMusic size={16} />
+          M3U
+        </button>
+        <button className="action" type="button" onClick={() => exportJson(plan)}>
+          <FileJson size={16} />
+          JSON
+        </button>
+      </div>
     </section>
   );
 }
@@ -691,7 +796,7 @@ export default function App() {
       </main>
       <aside className="right-rail">
         <ModelPanel model={model} plan={plan} />
-        <SoundCloudPanel plan={plan} />
+        <SourcePanel plan={plan} />
       </aside>
     </div>
   );

@@ -51,6 +51,11 @@ export interface Track {
   waveform: number[];
   soundcloudId?: string;
   soundcloudUrl?: string;
+  sourceProvider?: TrackSourceProviderId;
+  sourceUrl?: string;
+  downloadUrl?: string;
+  license?: string;
+  licenseUrl?: string;
 }
 
 export interface DjProfile {
@@ -135,4 +140,53 @@ export interface SoundCloudPlaylistPayload {
   description: string;
   trackIds: string[];
   sharing: "public" | "private";
+}
+
+export type TrackSourceProviderId =
+  | "local"
+  | "audius"
+  | "jamendo"
+  | "internet-archive"
+  | "ccmixter"
+  | "soundcloud";
+
+export interface TrackSourceProviderStatus {
+  id: TrackSourceProviderId;
+  name: string;
+  category: "local" | "open-catalog" | "promo" | "reference" | "streaming";
+  configured: boolean;
+  searchable: boolean;
+  requiresCredentials: boolean;
+  credentialHint?: string;
+  notes: string;
+}
+
+export interface SourceTrackResult {
+  provider: TrackSourceProviderId;
+  providerName: string;
+  id: string;
+  title: string;
+  artist: string;
+  genre?: string;
+  durationSec?: number;
+  bpm?: number;
+  key?: string;
+  license?: string;
+  licenseUrl?: string;
+  sourceUrl: string;
+  streamUrl?: string;
+  downloadUrl?: string;
+  downloadAllowed: boolean;
+  tags: string[];
+  confidenceNotes: string[];
+}
+
+export interface SourceSearchResponse {
+  query: string;
+  providers: TrackSourceProviderStatus[];
+  results: SourceTrackResult[];
+  errors: {
+    provider: TrackSourceProviderId;
+    message: string;
+  }[];
 }

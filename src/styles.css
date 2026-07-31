@@ -186,7 +186,6 @@ select:focus {
 
 .button-row,
 .chip-row,
-.soundcloud-state,
 .transition-reasons {
   display: flex;
   flex-wrap: wrap;
@@ -674,13 +673,115 @@ select:focus {
   line-height: 1.35;
 }
 
-.soundcloud-state {
-  margin-bottom: 12px;
-}
-
 .panel-message {
   margin-bottom: 12px;
   border-color: rgba(242, 162, 12, 0.5);
+}
+
+.source-panel {
+  display: grid;
+  gap: 12px;
+}
+
+.source-status-list,
+.source-results {
+  display: grid;
+  gap: 8px;
+}
+
+.source-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  min-height: 36px;
+  border: 1px solid rgba(217, 224, 230, 0.82);
+  border-radius: 8px;
+  background: rgba(249, 251, 252, 0.82);
+  padding: 7px 8px;
+}
+
+.source-status strong {
+  overflow: hidden;
+  font-size: 0.82rem;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.source-search {
+  display: grid;
+  gap: 10px;
+}
+
+.source-search .field {
+  margin-bottom: 0;
+}
+
+.source-result {
+  display: grid;
+  gap: 8px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  padding: 10px;
+}
+
+.source-result-top {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+  gap: 8px;
+  min-width: 0;
+}
+
+.source-result-top div {
+  min-width: 0;
+}
+
+.source-result h3 {
+  overflow: hidden;
+  font-size: 0.92rem;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.source-result p {
+  color: var(--ink-soft);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.source-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.source-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 28px;
+  border: 1px solid rgba(10, 168, 158, 0.24);
+  border-radius: 7px;
+  background: rgba(10, 168, 158, 0.08);
+  color: #05756f;
+  padding: 0 8px;
+  font-size: 0.76rem;
+  font-weight: 780;
+  text-decoration: none;
+}
+
+.source-notes {
+  border-left: 3px solid rgba(10, 168, 158, 0.3);
+  padding-left: 8px;
+}
+
+.export-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
 }
 
 .spin {
