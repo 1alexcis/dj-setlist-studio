@@ -8,7 +8,12 @@ export type Genre =
   | "house"
   | "bass house"
   | "uk garage"
-  | "trance";
+  | "trance"
+  | "rap"
+  | "hip hop"
+  | "trap"
+  | "drill"
+  | "r&b";
 
 export type CrowdContext =
   | "frat party"
@@ -56,6 +61,7 @@ export interface Track {
   downloadUrl?: string;
   license?: string;
   licenseUrl?: string;
+  catalogSource?: "demo" | "source";
 }
 
 export interface DjProfile {

@@ -8,6 +8,7 @@ import { trainTransitionModel } from "../src/lib/features";
 import { generateSetlist } from "../src/lib/optimizer";
 import { defaultRequest, inferRequest } from "../src/lib/prompt";
 import type { SetlistRequest } from "../src/types";
+import { buildSourceCatalog, requestNeedsSourceCatalog } from "./sourceCatalog";
 import { sourceProvidersRouter } from "./sourceProviders";
 import { soundCloudRouter } from "./soundcloud";
 
@@ -43,14 +44,22 @@ app.post("/api/infer", (req, res) => {
   res.json({ request: inferRequest(prompt, previous ?? defaultRequest) });
 });
 
-app.post("/api/generate", (req, res) => {
-  const request = {
+app.post("/api/generate", async (req, res) => {
+  const rawRequest = {
     ...defaultRequest,
     ...(req.body?.request ?? {}),
     prompt: req.body?.request?.prompt ?? defaultRequest.prompt
   } as SetlistRequest;
-  const model = trainTransitionModel(request, demoCatalog);
-  const plan = generateSetlist(request, demoCatalog, model);
+  const request = inferRequest(rawRequest.prompt, rawRequest);
+  const sourceCatalog = requestNeedsSourceCatalog(request) ? await buildSourceCatalog(request) : [];
+  const catalog = sourceCatalog.length >= 8 ? sourceCatalog : demoCatalog;
+  const model = trainTransitionModel(request, catalog);
+  const plan = generateSetlist(request, catalog, model);
+  if (sourceCatalog.length > 0) {
+    plan.optimizerNotes.push(`Used ${sourceCatalog.length} source-backed tracks from public providers.`);
+  } else if (requestNeedsSourceCatalog(request)) {
+    plan.optimizerNotes.push("Source-backed rap catalog was unavailable, so demo tracks were used as a fallback.");
+  }
   res.json({ plan, model });
 });
 

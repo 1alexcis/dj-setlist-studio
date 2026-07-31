@@ -80,6 +80,7 @@ function exportCsv(plan: SetlistPlan) {
       "energy",
       "transition_recipe",
       "transition_score",
+      "catalog_source",
       "source_provider",
       "source_url",
       "download_url",
@@ -97,6 +98,7 @@ function exportCsv(plan: SetlistPlan) {
       planned.track.energy.toFixed(2),
       planned.transitionToNext?.recipe ?? "",
       planned.transitionToNext?.score.toFixed(3) ?? "",
+      planned.track.catalogSource ?? "demo",
       planned.track.sourceProvider ?? (planned.track.soundcloudId ? "soundcloud" : ""),
       planned.track.sourceUrl ?? planned.track.soundcloudUrl ?? "",
       planned.track.downloadUrl ?? "",
@@ -290,6 +292,11 @@ function TrackTimeline({ plan }: { plan: SetlistPlan }) {
                   <Badge tone="cool">{planned.track.bpm} BPM</Badge>
                   <Badge tone="warn">{planned.track.camelot}</Badge>
                   <Badge>{secondsToClock(planned.playSec)}</Badge>
+                  <Badge tone={planned.track.catalogSource === "source" ? "cool" : "neutral"}>
+                    {planned.track.catalogSource === "source"
+                      ? planned.track.sourceProvider ?? "source"
+                      : "demo"}
+                  </Badge>
                 </div>
               </div>
               <div className="track-stats">
@@ -578,7 +585,7 @@ function PromptPanel({
         </div>
         <div>
           <h1>DJ Setlist Studio</h1>
-          <p>Sequence engine for EDM sets</p>
+          <p>Sequence engine for DJ sets</p>
         </div>
       </div>
 
@@ -756,19 +763,21 @@ export default function App() {
 
   const generate = async () => {
     setGenerating(true);
+    const inferredRequest = inferRequest(request.prompt, request);
+    setRequest(inferredRequest);
     try {
       const response = await fetch("/api/generate", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ request })
+        body: JSON.stringify({ request: inferredRequest })
       });
       const data = (await response.json()) as ApiGenerateResponse;
       setPlan(data.plan);
       setModel(data.model);
     } catch {
-      const localModel = trainTransitionModel(request);
+      const localModel = trainTransitionModel(inferredRequest);
       setModel(localModel);
-      setPlan(generateSetlist(request, undefined, localModel));
+      setPlan(generateSetlist(inferredRequest, undefined, localModel));
     } finally {
       setGenerating(false);
     }

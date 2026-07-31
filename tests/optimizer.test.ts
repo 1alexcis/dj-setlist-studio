@@ -29,6 +29,13 @@ describe("prompt inference", () => {
     expect(request.crowdContext).toBe("frat party");
     expect(request.energyArc).toBe("late peak");
   });
+
+  it("switches a plain rap brief away from the default house setup", () => {
+    const request = inferRequest("I want to create a rap setlist");
+
+    expect(request.genres).toEqual(["rap"]);
+    expect(request.similarDjs).toEqual([]);
+  });
 });
 
 describe("transition model", () => {

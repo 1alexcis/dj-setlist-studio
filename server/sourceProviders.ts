@@ -308,6 +308,44 @@ export function sourceProviderStatuses(): TrackSourceProviderStatus[] {
   ];
 }
 
+export async function searchSourceProviders(
+  query: string,
+  requestedProviders: TrackSourceProviderId[],
+  limit: number
+): Promise<Pick<SourceSearchResponse, "results" | "errors">> {
+  const settled = await Promise.all(
+    requestedProviders.map(async (providerId) => {
+      try {
+        const provider = providers[providerId];
+        if (!provider) return { providerId, results: [], error: undefined };
+        const status = provider.status();
+        if (!status.searchable) return { providerId, results: [], error: undefined };
+        return { providerId, results: await provider.search(query, clampLimit(limit)), error: undefined };
+      } catch (caught) {
+        return {
+          providerId,
+          results: [],
+          error: caught instanceof Error ? caught.message : "Source search failed"
+        };
+      }
+    })
+  );
+
+  return settled.reduce<Pick<SourceSearchResponse, "results" | "errors">>(
+    (response, result) => {
+      response.results.push(...result.results);
+      if (result.error) {
+        response.errors.push({
+          provider: result.providerId,
+          message: result.error
+        });
+      }
+      return response;
+    },
+    { results: [], errors: [] }
+  );
+}
+
 export function sourceProvidersRouter(): Router {
   const router = express.Router();
 
@@ -331,40 +369,14 @@ export function sourceProvidersRouter(): Router {
       return;
     }
 
-    const settled = await Promise.all(
-      requestedProviders.map(async (providerId) => {
-        try {
-          const provider = providers[providerId];
-          if (!provider) return { providerId, results: [], error: undefined };
-          const status = provider.status();
-          if (!status.searchable) return { providerId, results: [], error: undefined };
-          return { providerId, results: await provider.search(query, limit), error: undefined };
-        } catch (caught) {
-          return {
-            providerId,
-            results: [],
-            error: caught instanceof Error ? caught.message : "Source search failed"
-          };
-        }
-      })
-    );
+    const search = await searchSourceProviders(query, requestedProviders, limit);
 
     const response: SourceSearchResponse = {
       query,
       providers: sourceProviderStatuses(),
-      results: [],
-      errors: []
+      results: search.results,
+      errors: search.errors
     };
-
-    settled.forEach((result) => {
-      response.results.push(...result.results);
-      if (result.error) {
-        response.errors.push({
-          provider: result.providerId,
-          message: result.error
-        });
-      }
-    });
 
     res.json(response);
   });

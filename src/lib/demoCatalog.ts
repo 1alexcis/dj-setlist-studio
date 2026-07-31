@@ -1750,6 +1750,11 @@ const tracks: TrackSpec[] = [
 export const demoCatalog: Track[] = tracks.map(track);
 
 export const genres: Genre[] = [
+  "rap",
+  "hip hop",
+  "trap",
+  "drill",
+  "r&b",
   "minimal deep house",
   "deep house",
   "tech house",

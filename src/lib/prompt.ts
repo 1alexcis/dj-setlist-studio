@@ -9,6 +9,11 @@ import type {
 import { djProfiles } from "./djProfiles";
 
 const GENRE_ALIASES: Array<[Genre, RegExp]> = [
+  ["hip hop", /\b(hip[-\s]?hop|hiphop)\b/i],
+  ["rap", /\brap\b/i],
+  ["trap", /\btrap\b/i],
+  ["drill", /\bdrill\b/i],
+  ["r&b", /\b(r&b|rnb|r\s+and\s+b)\b/i],
   ["minimal deep house", /\b(minimal\s+deep|minimal\s+house|microhouse|rominimal)\b/i],
   ["deep house", /\bdeep\s+house\b/i],
   ["tech house", /\btech\s+house\b/i],
@@ -120,6 +125,10 @@ function parseDjs(prompt: string): string[] {
     .map((profile) => profile.id);
 }
 
+function genreFamily(genre: Genre): "dance" | "rap" {
+  return ["rap", "hip hop", "trap", "drill", "r&b"].includes(genre) ? "rap" : "dance";
+}
+
 export function inferRequest(prompt: string, previous: SetlistRequest = defaultRequest): SetlistRequest {
   const genres = parseGenres(prompt);
   const djs = parseDjs(prompt);
@@ -129,6 +138,8 @@ export function inferRequest(prompt: string, previous: SetlistRequest = defaultR
   const energyArc = parseEnergyArc(prompt);
   const allowGenreChanges = parseGenreChanges(prompt);
   const durationMin = parseDuration(prompt);
+  const changedGenreFamily =
+    genres.length > 0 && genres.some((genre) => !previous.genres.some((previousGenre) => genreFamily(previousGenre) === genreFamily(genre)));
 
   const inferredCrowd = crowd ?? previous.crowdContext;
   const inferredSpeed = transitionSpeed ?? previous.transitionSpeed;
@@ -137,7 +148,7 @@ export function inferRequest(prompt: string, previous: SetlistRequest = defaultR
     ...previous,
     prompt,
     genres: genres.length > 0 ? genres : previous.genres,
-    similarDjs: djs.length > 0 ? djs : previous.similarDjs,
+    similarDjs: djs.length > 0 ? djs : changedGenreFamily ? [] : previous.similarDjs,
     durationMin: durationMin ?? previous.durationMin,
     transitionSpeed: inferredSpeed,
     harmonicPolicy: harmonicPolicy ?? previous.harmonicPolicy,

@@ -9,11 +9,46 @@ import type {
   TransitionSpeed
 } from "../types";
 import { camelotCompatibility, describeCamelotMove } from "./camelot";
-import { catalogById, demoCatalog } from "./demoCatalog";
+import { demoCatalog } from "./demoCatalog";
 import { djProfiles, getProfilesById } from "./djProfiles";
 import { clamp, mean, seededNoise, sigmoid, weightedAverage } from "./math";
 
 const GENRE_AFFINITY: Record<Genre, Partial<Record<Genre, number>>> = {
+  rap: {
+    "hip hop": 0.94,
+    trap: 0.78,
+    drill: 0.72,
+    "r&b": 0.6,
+    "uk garage": 0.34
+  },
+  "hip hop": {
+    rap: 0.94,
+    trap: 0.76,
+    drill: 0.68,
+    "r&b": 0.66,
+    "uk garage": 0.36
+  },
+  trap: {
+    rap: 0.78,
+    "hip hop": 0.76,
+    drill: 0.74,
+    "r&b": 0.48,
+    "bass house": 0.32
+  },
+  drill: {
+    rap: 0.72,
+    "hip hop": 0.68,
+    trap: 0.74,
+    "r&b": 0.42,
+    "uk garage": 0.38
+  },
+  "r&b": {
+    "hip hop": 0.66,
+    rap: 0.6,
+    trap: 0.48,
+    drill: 0.42,
+    "deep house": 0.32
+  },
   "minimal deep house": {
     "deep house": 0.82,
     "tech house": 0.78,
@@ -404,8 +439,9 @@ export function trainTransitionModel(
   catalog: Track[] = demoCatalog
 ): TransitionModel {
   const selectedProfiles = getProfilesById(request.similarDjs);
-  const activeProfiles = selectedProfiles.length > 0 ? selectedProfiles : djProfiles.slice(0, 3);
-  const byId = catalogById();
+  const hasSourceBackedCatalog = catalog.some((track) => track.catalogSource === "source");
+  const activeProfiles = selectedProfiles.length > 0 ? selectedProfiles : hasSourceBackedCatalog ? [] : djProfiles.slice(0, 3);
+  const byId = new Map(catalog.map((track) => [track.id, track]));
 
   const examples: Array<{ label: 0 | 1; features: TransitionFeatures }> = [];
   const positivePairs: Array<[string, string]> = [];
@@ -441,6 +477,15 @@ export function trainTransitionModel(
 
   const weights = { ...FEATURE_PRIORS };
   let bias = -0.2;
+  if (examples.length === 0) {
+    return {
+      weights,
+      bias,
+      trainingPairs: 0,
+      selectedProfiles: []
+    };
+  }
+
   const keys = Object.keys(weights) as Array<keyof TransitionFeatures>;
   const learningRate = 0.16;
   const l2 = 0.004;
