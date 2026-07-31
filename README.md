@@ -33,3 +33,4 @@ The planner combines:
 - Beam search over whole-set candidates to optimize duration, harmonic compatibility, energy arc, style similarity, genre movement, and transition readiness.
 
 See [docs/research.md](docs/research.md) for the research notes behind the model.
+See [docs/non-soundcloud-source-strategy.md](docs/non-soundcloud-source-strategy.md) for the research notes on free/non-SoundCloud catalog, promo, and setlist sources.
