@@ -5,3 +5,7 @@ dist/
 !.env.example
 coverage/
 .DS_Store
+__pycache__/
+research/data/
+research/checkpoints/
+.venv/

@@ -11,6 +11,23 @@ npm run dev
 
 Open http://localhost:5173.
 
+For a walkthrough of what the current prototype demonstrates, see
+[the mentor demo guide](docs/mentor-demo.md). The default catalog and waveform
+illustrations are synthetic; this is not yet a trained audio-similarity model.
+
+## Audio Similarity Research
+
+The new project direction is **Music Similarity Through Audio Representation
+Learning**: waveform-based CNN embeddings, contrastive training, and evaluation
+against traditional audio-feature retrieval. The current setlist app remains
+available while this Python research track is developed.
+
+- [Milestones and evaluation plan](docs/audio-similarity-roadmap.md)
+- [FMA dataset preparation](research/README.md)
+
+The initial research implementation prepares split-preserving FMA-small manifests.
+It does not download the audio or train a neural network.
+
 ## Sources and Export
 
 The app can search free/non-SoundCloud sources from the Sources rail:
