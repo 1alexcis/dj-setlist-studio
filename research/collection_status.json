@@ -1,0 +1,111 @@
+{
+  "collected_at_utc": "2026-11-22T23:46:18.118683+00:00",
+  "metadata_tracks": 109269,
+  "available_audio_tracks": 10000,
+  "requested_pilot_tracks": 1000,
+  "selected_tracks": 1000,
+  "quality_exclusions": {
+    "SHT8NtUgXaTI0nmP": {
+      "reason": "RMS below 1e-5 (silent/unusable excerpt)",
+      "rms": 0.0
+    }
+  },
+  "validated_audio_tracks": 1000,
+  "failures": [],
+  "sampling_genre_counts": {
+    "pop": 125,
+    "electronic": 125,
+    "country": 125,
+    "hip-hop": 125,
+    "rock": 125,
+    "rnb-soul": 125,
+    "jazz": 125,
+    "metal": 125
+  },
+  "split_counts": {
+    "train": 800,
+    "test": 95,
+    "validation": 105
+  },
+  "unique_artist_credits": 732,
+  "unique_audio_hashes": 1000,
+  "audio_hours": 8.333330162037036,
+  "audio_bytes": 1440043452,
+  "field_coverage": {
+    "artist": 1000,
+    "title": 1000,
+    "genres": 1000,
+    "release_year": 1000,
+    "release_date": 0,
+    "record_labels": 0,
+    "bpm": 1000,
+    "key": 1000
+  },
+  "metadata_repository": "Leon299/music4all",
+  "metadata_revision": "a391160e3e17f351d5ab2d05439a7d3d7f0440eb",
+  "audio_repository": "nicolaus625/cmi",
+  "audio_revision": "915068b9fdc7df0b26e9771f8db85470415f0bbd",
+  "metadata_checksums": {
+    "id_information.csv": "11b7638e54c6f1bbb69746a087dcc62622cc9f04a7d3de13e98ffd073685be59",
+    "id_genres.csv": "bc66fd15269726887acd74fe9cab25689fb52bd6da066fa97fb215164aec3cae",
+    "id_metadata.csv": "fc32e2ce1b6af0f1dd7b68ea36ed0b2949191fd39a375edf416940de8a63e970",
+    "id_tags.csv": "df763fa4034efd811d4721338e060be2bf7dd963ba76516b721d92fc5c21ff1a",
+    "id_lang.csv": "4d622b8a8f25130c2737a383e70ee1bfd117f21174483e618fab928d3634091b"
+  },
+  "rights_status": "Public third-party research mirrors; original audio copyright retained. Redistribution/training permissions not independently established; no royalty-free claim.",
+  "limitations": [
+    "Originally lossy excerpts; WAV does not establish lossless master provenance.",
+    "Genre labels are noisy/multilabel; sampling families are curation labels, not ground truth.",
+    "Popularity and BPM/key are historical supplied values, not current or independently measured.",
+    "Release year may describe the listed release; exact release dates and record labels are unknown.",
+    "Artist-credit grouping does not resolve individual artists inside every collaboration.",
+    "The mirror subset and popularity-biased pilot are not representative of all music."
+  ],
+  "preparation": {
+    "audited_tracks": 1000,
+    "silent_tracks": [],
+    "tracks_with_near_full_scale_samples": 294,
+    "training_source_tracks_augmented": 80,
+    "training_views_created": 160,
+    "augmented_source_split_counts": {
+      "train": 80
+    },
+    "augmented_source_genre_counts": {
+      "pop": 10,
+      "electronic": 10,
+      "country": 10,
+      "hip-hop": 10,
+      "rock": 10,
+      "rnb-soul": 10,
+      "jazz": 10,
+      "metal": 10
+    },
+    "unique_song_count_increased": false,
+    "validation_test_augmented": false,
+    "transform_note": "20-second random crops by default, mono 22,050 Hz, -6 to -1 dB requested gain with additional attenuation if resampling overshoots, 45 dB SNR noise. Pitch and tempo unchanged. Not bar-aligned."
+  },
+  "examples": [
+    {
+      "artist": "Ariana Grande",
+      "title": "7 rings",
+      "genre": "pop"
+    },
+    {
+      "artist": "Calvin Harris",
+      "title": "Summer",
+      "genre": "electronic"
+    },
+    {
+      "artist": "Morgan Wallen",
+      "title": "Whiskey Glasses",
+      "genre": "country"
+    },
+    {
+      "artist": "Lizzo",
+      "title": "Good As Hell",
+      "genre": "hip-hop"
+    }
+  ],
+  "data_path": "research/data/music4all",
+  "listening_browser": "http://localhost:8878"
+}

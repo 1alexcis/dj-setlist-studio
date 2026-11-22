@@ -23,10 +23,17 @@ against traditional audio-feature retrieval. The current setlist app remains
 available while this Python research track is developed.
 
 - [Milestones and evaluation plan](docs/audio-similarity-roadmap.md)
-- [FMA dataset preparation](research/README.md)
+- [Real-song collection and audio preparation](research/README.md)
 
-The initial research implementation prepares split-preserving FMA-small manifests.
-It does not download the audio or train a neural network.
+The research collector joins Music4All metadata and downloads a balanced pilot of
+short real-song excerpts across pop, electronic, country, hip-hop, rock, R&B/soul,
+jazz, and metal. It validates audio integrity, keeps artist/duplicate groups within
+one partition, and prepares training-only augmented views. FMA preparation remains
+available as an optional baseline. Neither collection step trains a neural network.
+
+The current collection's actual counts and metadata gaps are recorded in
+`research/data/music4all/report.json`. A local searchable listening browser can
+be opened separately from the sample setlist planner; see the research README.
 
 ## Sources and Export
 
