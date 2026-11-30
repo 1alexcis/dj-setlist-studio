@@ -1,0 +1,8 @@
+{
+  "type": "fusion",
+  "feature_kind": "standard",
+  "feature_weight": 0.5,
+  "cnn_seed": 42,
+  "name": "fusion_standard_0.5",
+  "index_scope": "800 training + 105 validation; original test excluded"
+}

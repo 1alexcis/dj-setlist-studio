@@ -76,6 +76,69 @@ Audio playback is disabled in committed notebook outputs. Enable `PLAY_AUDIO`
 locally to listen; clear those outputs before sharing. No listening-study ratings
 have been invented or filled automatically.
 
+## Development models and musical analysis
+
+The archived test results remain unchanged. The follow-up experiment adds two
+30-epoch CNN training seeds, feature ablations, PCA whitening, a supervised genre
+control, feature/CNN fusion, and cross-section song matching. It uses the 800
+training songs and 105 validation songs only; it does not reopen the original test.
+Selection scores are development measurements, not unbiased new test scores.
+It creates its own run/report pointers without replacing the original experiment.
+
+```sh
+.venv/bin/python research/develop_similarity.py --device cpu
+.venv/bin/python research/musical_analysis.py --workers 2
+.venv/bin/python research/query.py --song "7 rings" --artist "Ariana Grande" --model hybrid --exclude-artist --explain
+```
+
+`hybrid` loads whichever audio-only representation wins the development comparison,
+which may be a fusion, feature model, or CNN. The supervised genre control is
+ineligible. This index contains 905 training/development songs; original test songs
+are excluded. The same model accepts `--audio /path/to/song.wav`. `--explain`
+adds independent estimated tempo, tonal overlap, and spectral brightness comparisons
+for library-song queries; these are descriptive, not a causal explanation of the model.
+
+Search actual songs, inspect metadata versus excerpt estimates, and export a local
+beat-counted segment using an ID returned by search:
+
+```sh
+.venv/bin/python research/catalog.py search --text "Calvin Harris"
+.venv/bin/python research/catalog.py search --genre country --year-from 1990 --year-to 2010 --limit 10
+.venv/bin/python research/catalog.py inspect MUSIC4ALL_ID
+.venv/bin/python research/catalog.py segment MUSIC4ALL_ID --bars 8
+```
+
+Segment export defaults to the ignored local `research/data/music4all/segments/`
+folder and includes a provenance JSON sidecar. It counts detected beat intervals,
+assumes 4/4, and has no verified downbeat/phrase annotation. It refuses insufficient
+windows and existing output files. FLAC does not reconstruct the original lossless
+master from these compressed-source excerpts. Key-profile correlation is not a
+probability; source BPM/key agreement is not accuracy against ground truth.
+
+## Real listening ratings
+
+After development training, create a blinded comparison:
+
+```sh
+.venv/bin/python research/listening_study.py --create
+```
+
+The local study is stored under `research/data/listening_reviews/`. Its latest
+pointer identifies the folder. Notebook section 10 plays one task at a time with
+model identities hidden; set `PLAY_LISTENING=True` and select `LISTENING_TASK`.
+Fill its `ratings.csv` using the instructions in the notebook. Keep `answer_key.json`
+hidden from participants. Blank ratings remain unmeasured. To score:
+
+```sh
+.venv/bin/python research/listening_study.py --score research/data/listening_reviews/STUDY_ID
+```
+
+Only real, valid ratings count. Multiple listeners may add rows with distinct
+nicknames. The scorer rejects duplicate listener/task votes and incomplete ratings,
+and reports a paired rating difference with an artist-group bootstrap interval when
+at least two groups are rated. The same task should be rated only once by one
+listener. No model, audio, answer key, or raw listener record is uploaded.
+
 ## Optional Colab
 
 The notebook is a standard Jupyter file, so it can be opened in Colab. The tested

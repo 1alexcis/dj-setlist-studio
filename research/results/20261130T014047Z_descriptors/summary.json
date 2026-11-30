@@ -1,0 +1,20 @@
+{
+  "analysis_version": "excerpt-descriptors-v1",
+  "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
+  "tracks": 1000,
+  "eight_bar_windows": 989,
+  "sixteen_bar_windows": 279,
+  "elapsed_seconds": 57.11854404187761,
+  "protocol": "Independent full-excerpt diagnostics, never model inputs or training labels; STFT chroma correlation, librosa onset/beat tracking; 4/4 assumed, downbeats unverified.",
+  "sources": [
+    "https://librosa.org/doc/latest/auto_tutorials/01-intro/06-rhythm.html",
+    "https://essentia.upf.edu/reference/std_Key.html"
+  ],
+  "source_consistency": {
+    "tempo_compared": 1000,
+    "tempo_octave_adjusted_within_5_percent": 0.742,
+    "key_compared": 1000,
+    "exact_key_agreement": 0.302,
+    "note": "Unverified source values are not ground truth; disagreement is expected for short sections and heuristic estimates."
+  }
+}

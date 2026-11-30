@@ -26,6 +26,14 @@ a contrastively trained waveform CNN, and random rankings. Labels are weak genre
 proxies, not human similarity judgments. Downloaded audio, caches, and model
 weights remain local; shareable metrics and figures are in `research/results/`.
 
+The follow-up backend adds three-seed CNN comparisons, feature ablations and fusion,
+cross-section song identification, and independent tempo/tonal/beat-window analysis
+for all 1,000 songs. Notebook sections 8–10 keep these development scores separate
+from the original test results and provide a blind listening exercise ready for
+real ratings. Search songs and export local 8-bar beat-counted windows with
+`research/catalog.py`; use `research/query.py --model hybrid` for the selected
+development representation. See the running guide for exact commands and limits.
+
 DJ Setlist Studio is a local-first webapp for planning EDM DJ sets from a natural-language brief, DJ style references, harmonic-mixing constraints, BPM ramps, phrase-ready transitions, open catalog discovery, and DJ-library-friendly exports.
 
 ## Quick Start

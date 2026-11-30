@@ -1,0 +1,152 @@
+[
+  {
+    "epoch": 1,
+    "loss": 3.561150426864624,
+    "validation_map_at_10": 0.1329440665154951
+  },
+  {
+    "epoch": 2,
+    "loss": 3.1231567001342775,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 3,
+    "loss": 2.846370105743408,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 4,
+    "loss": 2.697310209274292,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 5,
+    "loss": 2.5460916328430176,
+    "validation_map_at_10": 0.14652078609221464
+  },
+  {
+    "epoch": 6,
+    "loss": 2.447000780105591,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 7,
+    "loss": 2.368067102432251,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 8,
+    "loss": 2.3362353515625,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 9,
+    "loss": 2.2284830379486085,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 10,
+    "loss": 2.1784270000457764,
+    "validation_map_at_10": 0.1607959183673469
+  },
+  {
+    "epoch": 11,
+    "loss": 2.1696835279464723,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 12,
+    "loss": 2.0602481603622436,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 13,
+    "loss": 2.0357799339294433,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 14,
+    "loss": 2.0535471534729,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 15,
+    "loss": 1.9425731086730957,
+    "validation_map_at_10": 0.1654455782312925
+  },
+  {
+    "epoch": 16,
+    "loss": 1.940895528793335,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 17,
+    "loss": 1.9351469993591308,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 18,
+    "loss": 1.897480320930481,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 19,
+    "loss": 1.8263442182540894,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 20,
+    "loss": 1.7635567092895508,
+    "validation_map_at_10": 0.16965721844293274
+  },
+  {
+    "epoch": 21,
+    "loss": 1.78591908454895,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 22,
+    "loss": 1.8165917015075683,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 23,
+    "loss": 1.7490673065185547,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 24,
+    "loss": 1.8003024530410767,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 25,
+    "loss": 1.730334768295288,
+    "validation_map_at_10": 0.17169690098261525
+  },
+  {
+    "epoch": 26,
+    "loss": 1.678694758415222,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 27,
+    "loss": 1.7296437168121337,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 28,
+    "loss": 1.7752435445785522,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 29,
+    "loss": 1.767568702697754,
+    "validation_map_at_10": null
+  },
+  {
+    "epoch": 30,
+    "loss": 1.7029793787002563,
+    "validation_map_at_10": 0.1711594860166289
+  }
+]

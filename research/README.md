@@ -8,6 +8,14 @@ lab notebook now compare an audio-feature baseline with a contrastive waveform
 CNN. Start with [the running guide](RUNNING.md); measured reports live under
 `research/results/` after a completed run.
 
+The latest development study repeats CNN training across three seeds and compares
+feature blocks, PCA, and feature/CNN fusion without reopening the original test.
+It also measures matching between nonoverlapping sections of the same song.
+The selected development representation is available through `query.py --model
+hybrid`. Independent excerpt analysis covers all 1,000 recordings, and a blinded
+16-query listening comparison is ready for actual listener ratings. Notebook
+sections 8–10 and `RUNNING.md` explain how to run these tools and their limits.
+
 ## Music4All collection
 
 Run from the repository root. The collector needs Python 3.10+, `curl`, and

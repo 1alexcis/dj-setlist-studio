@@ -228,7 +228,114 @@ print("Human-rated queries:", sum(r["listener_rating"] is not None for r in json
 print("Archived runs:")
 for folder in sorted((ROOT / "research/results").glob("*/metrics.json")):
     run_metrics = json.loads(folder.read_text())
-    print(run_metrics["run_id"], "chosen epoch", run_metrics["best_epoch"])''')
+    print(run_metrics["run_id"], "chosen epoch", run_metrics.get("best_epoch", "development study"))''')
+    md('''## 8. Development experiments: repeated seeds and feature ablations
+
+The original test table above is archived. Follow-up work uses **only 800 training
+and 105 validation songs**. The original 95 test recordings are excluded from the
+new experiment and its search index. Validation selects representations and fusion
+weights; these development scores are not an independent new test result.
+
+We repeat the same 30-epoch CNN experiment with seeds 7 and 2026, retaining seed 42
+as the reference. We also compare timbre, harmony, rhythm, equal feature-block
+weighting, train-fitted PCA whitening, and three fixed feature/CNN fusion weights.
+A supervised LDA projection uses training weak-genre labels and is reported as a
+separate control; it cannot win audio-only representation selection.
+
+The second diagnostic asks whether the first five seconds of a validation song
+can retrieve its final five seconds among 105 songs. These sections do not overlap.
+Relevance is song identity, so it needs no genre annotations. Strong performance
+on this task does not imply that different-song recommendations sound alike.
+''')
+    code('''development_pointer = ROOT / "research/results/development_latest.json"
+if development_pointer.exists():
+    DEVELOPMENT = ROOT / json.loads(development_pointer.read_text())["report"]
+    development = json.loads((DEVELOPMENT / "metrics.json").read_text())
+    print("Selected representation:", development["selected"])
+    print("Test evaluated:", development["protocol"]["test_evaluated"])
+    table = ["| Representation | Development P@10 | Development mAP@10 | Cross-section Recall@1 |",
+             "|---|---:|---:|---:|"]
+    for name, score in development["validation_retrieval"].items():
+        identity = development["identification"][name]["recall_at_1"]
+        table.append(f"| {name} | {score['precision_at_10']:.3f} | {score['map_at_10']:.3f} | {identity:.3f} |")
+    display(Markdown("\\n".join(table)))
+    for filename in ("06_development_ablations.png", "07_seed_stability.png", "08_cross_section_matching.png"):
+        display(Image(filename=str(DEVELOPMENT / "figures" / filename)))
+    display(Markdown((DEVELOPMENT / "presentation_notes.md").read_text()))
+else:
+    print("Run research/develop_similarity.py to create the development study.")''')
+    md('''## 9. Musical descriptors and real excerpt windows
+
+The new catalog provides independent audio-derived tempo, beat times, pitch-class
+energy, tonal-profile estimates, and spectral brightness. These are descriptive
+diagnostics, not instrument detection or calibrated confidence. They are not fed
+into the CNN. Tempo can be half/double; tonal estimates can change by song section.
+
+An eight-bar export uses 32 detected beat intervals and assumes 4/4. It does not
+identify a verified downbeat or phrase. If a requested window does not fit, export
+refuses rather than inventing missing audio. FLAC export preserves the selected
+16-bit research WAV samples; it cannot recover the original lossless master.
+''')
+    code('''descriptor_pointer = ROOT / "research/results/descriptors_latest.json"
+if descriptor_pointer.exists():
+    DESCRIPTORS = ROOT / json.loads(descriptor_pointer.read_text())["report"]
+    excerpt_summary = json.loads((DESCRIPTORS / "summary.json").read_text())
+    print("Analyzed recordings:", excerpt_summary["tracks"])
+    print("8-bar windows (4/4 assumed):", excerpt_summary["eight_bar_windows"])
+    print("16-bar windows (4/4 assumed):", excerpt_summary["sixteen_bar_windows"])
+    print("Source consistency, NOT verified accuracy:", json.dumps(excerpt_summary["source_consistency"], indent=2))
+    display(Image(filename=str(DESCRIPTORS / "figures/09_excerpt_descriptors.png")))
+if (DATA / "descriptor_catalog.jsonl").exists() and (ROOT / "research/runs/development_latest.json").exists():
+    from catalog import explain_matches
+    result = explain_matches(query(song="7 rings", artist="Ariana Grande", model="hybrid", exclude_artist=True))
+    print("\\nLive development query:", result["selected_representation"])
+    print(json.dumps({"query_analysis": result["query_excerpt_analysis"], "matches": result["matches"][:3],
+                      "limitations": result["explanation_note"]}, indent=2))''')
+    md('''## 10. Blind listening evaluation — ready for your ratings
+
+This is the remaining evidence only a listener can supply. The local study has
+randomized A/B lists, two recommendations per model, a shared training-only
+gallery, and queries sampled across all eight genres from validation. Model
+identities are hidden in the listening view. A separate local answer key must not
+be shown to participants. Familiarity with a song is possible; model order is blind.
+
+Rate each list from **1 (very different) to 5 (very similar)** to the query, and
+choose A, B, tie, or unsure. Consider rhythm, sound/instruments, energy, and harmony.
+Fill `listener_id`, `a_similarity`, `b_similarity`, and `preference` in the study's
+`ratings.csv`. Use a nickname; no identifying details are needed. You can leave
+tasks unfilled. One row per listener/task; copy a row with a new listener nickname
+for additional listeners.
+
+Set `PLAY_LISTENING=True` below and choose a task to listen locally. **Clear audio
+outputs before sharing the notebook.** No audio is embedded in the saved notebook.
+The scorer rejects invalid, partial, and duplicate votes. It averages listeners
+within each query and bootstraps query artist groups for an exploratory interval.
+Blank ratings produce no human result.
+''')
+    code('''PLAY_LISTENING = False
+LISTENING_TASK = "Q01"
+study_pointer = ROOT / "research/data/listening_reviews/latest.json"
+if study_pointer.exists():
+    import csv
+    from listening_study import show_task, score_ratings
+    STUDY = ROOT / json.loads(study_pointer.read_text())["study"]
+    study = json.loads((STUDY / "tasks.json").read_text())
+    print("Study:", STUDY.relative_to(ROOT), "| Tasks:", len(study["tasks"]))
+    print("Fill ratings here:", (STUDY / "ratings.csv").relative_to(ROOT))
+    show_task(STUDY, LISTENING_TASK, play=PLAY_LISTENING)
+    with (STUDY / "ratings.csv").open(newline="") as stream:
+        listening_result = score_ratings(study, json.loads((STUDY / "answer_key.json").read_text()), list(csv.DictReader(stream)))
+    print(json.dumps(listening_result, indent=2))
+else:
+    print("After the development run, execute research/listening_study.py --create.")''')
+    md('''## Session verification
+
+This test record includes the additional representation, beat-window, and listening
+scorer checks. Synthetic ratings exist only in tests and never enter the study.
+''')
+    code('''session_tests = ROOT / "research/results/session_tests.txt"
+if session_tests.exists():
+    print(session_tests.read_text())''')
     md('''## References and attribution
 
 - [Music4All creators](https://sites.google.com/view/contact4music4all): original dataset.
@@ -237,8 +344,8 @@ for folder in sorted((ROOT / "research/results").glob("*/metrics.json")):
 - [SimCLR](https://arxiv.org/abs/2002.05709): paired-view contrastive objective and projection-head motivation.
 - [librosa MFCC documentation](https://librosa.org/doc/0.11.0/generated/librosa.feature.mfcc.html): baseline feature reference.
 
-Remaining evidence: a second training seed, a pretrained encoder baseline,
-better collaboration/near-duplicate auditing, and blind human listening judgments.
+Remaining evidence: a pretrained encoder baseline, better collaboration/near-duplicate
+auditing, an independent future evaluation cohort, and actual blind human listening judgments.
 ''')
     notebook.cells = cells
     notebook.metadata = {"kernelspec": {"display_name": "DJ Setlist Studio (.venv)", "language": "python", "name": "dj-setlist-studio"},
