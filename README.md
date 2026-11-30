@@ -1,5 +1,31 @@
 # DJ Setlist Studio
 
+## Data science workspace — start here
+
+Open **[LAB_NOTEBOOK.ipynb](LAB_NOTEBOOK.ipynb)** in VS Code for the research
+question, methods, saved metrics, figures, test records, live audio-similarity
+queries, and presentation notes. The backend runs independently of the web UI.
+
+```sh
+bash scripts/setup_research.sh
+# If the dataset is not already on this computer:
+python3 research/collect_music4all.py --snapshot research/manifests/pilot_snapshot.json
+# Train/evaluate and archive a new experiment:
+.venv/bin/python research/run_experiment.py --epochs 30 --publish-report
+# Get recommendations from the saved local model:
+.venv/bin/python research/query.py --song "Summer" --artist "Calvin Harris" --model cnn --exclude-artist
+```
+
+Choose **DJ Setlist Studio (.venv)** as the notebook kernel and click **Run All**
+to inspect the existing report. Change `RUN_NEW_EXPERIMENT` to `True` to retrain.
+The tested local setup uses Python 3.13; pinned dependencies require Python 3.12+.
+See [the backend guide](research/RUNNING.md) for commands and output locations.
+
+Each experiment compares handcrafted audio features, an untrained waveform CNN,
+a contrastively trained waveform CNN, and random rankings. Labels are weak genre
+proxies, not human similarity judgments. Downloaded audio, caches, and model
+weights remain local; shareable metrics and figures are in `research/results/`.
+
 DJ Setlist Studio is a local-first webapp for planning EDM DJ sets from a natural-language brief, DJ style references, harmonic-mixing constraints, BPM ramps, phrase-ready transitions, open catalog discovery, and DJ-library-friendly exports.
 
 ## Quick Start

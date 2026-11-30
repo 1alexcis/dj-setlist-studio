@@ -3,7 +3,10 @@
 This is the research track for **Music Similarity Through Audio Representation
 Learning**, alongside the existing DJ setlist demo. Data collection now prioritizes
 recognizable recordings from Music4All across eight genre families. There is no
-trained audio encoder or measured recommendation quality yet.
+production-quality recommendation model. The experimental backend and executable
+lab notebook now compare an audio-feature baseline with a contrastive waveform
+CNN. Start with [the running guide](RUNNING.md); measured reports live under
+`research/results/` after a completed run.
 
 ## Music4All collection
 

@@ -1,0 +1,915 @@
+[
+  {
+    "query_id": "NLolkU3ZfyOlZQih",
+    "artist": "Liam Payne",
+    "title": "Strip That Down",
+    "sampling_genre": "pop",
+    "baseline": [
+      {
+        "id": "nJue3F7YjFeuMyOt",
+        "artist": "Cautious Clay",
+        "title": "Blood Type",
+        "source_genres": [
+          "soul",
+          "electronic"
+        ],
+        "cosine_similarity": 0.739690899848938
+      },
+      {
+        "id": "jFUXPIPLKATy1MMg",
+        "artist": "Blackbear",
+        "title": "wish u the best",
+        "source_genres": [
+          "electronic",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.717397928237915
+      },
+      {
+        "id": "2FHkgbZn0ZQkM4x5",
+        "artist": "J. Cole",
+        "title": "Neighbors",
+        "source_genres": [
+          "rap"
+        ],
+        "cosine_similarity": 0.711728572845459
+      },
+      {
+        "id": "CrEJy3CAsGUQzZrY",
+        "artist": "A.CHAL",
+        "title": "000000",
+        "source_genres": [
+          "electronic",
+          "experimental"
+        ],
+        "cosine_similarity": 0.7110111117362976
+      },
+      {
+        "id": "qSbavDMfj1l3V5Kl",
+        "artist": "SKI MASK THE SLUMP GOD",
+        "title": "Faucet Failure",
+        "source_genres": [
+          "hip hop"
+        ],
+        "cosine_similarity": 0.7022385597229004
+      }
+    ],
+    "cnn": [
+      {
+        "id": "4eiKZKuOlcUNv5yE",
+        "artist": "Chase & Status",
+        "title": "End Credits",
+        "source_genres": [
+          "drum and bass",
+          "electronic"
+        ],
+        "cosine_similarity": 0.9797306060791016
+      },
+      {
+        "id": "tvYkLQfCu2meopw0",
+        "artist": "Vanilla Ice",
+        "title": "Ice Ice Baby",
+        "source_genres": [
+          "rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.9768444895744324
+      },
+      {
+        "id": "qb7bz8swoLzCDqzs",
+        "artist": "Matu\u00ea",
+        "title": "Anos Luz",
+        "source_genres": [
+          "rap"
+        ],
+        "cosine_similarity": 0.9760609269142151
+      },
+      {
+        "id": "o7h8kFf4cbdOHzo0",
+        "artist": "Parachute",
+        "title": "Had It All",
+        "source_genres": [
+          "pop",
+          "ambient",
+          "electronic"
+        ],
+        "cosine_similarity": 0.9749207496643066
+      },
+      {
+        "id": "HFlSLHdjEjzkDJgu",
+        "artist": "Korn",
+        "title": "Ball Tongue",
+        "source_genres": [
+          "nu metal",
+          "alternative metal",
+          "metal"
+        ],
+        "cosine_similarity": 0.9744442105293274
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "H1BeXyX2P5g6ZVJZ",
+    "artist": "Calvin Harris",
+    "title": "Summer",
+    "sampling_genre": "electronic",
+    "baseline": [
+      {
+        "id": "XFN0WPGptUES2JoO",
+        "artist": "Miranda Lambert",
+        "title": "Kerosene",
+        "source_genres": [
+          "country"
+        ],
+        "cosine_similarity": 0.8768089413642883
+      },
+      {
+        "id": "fmrpAbqQS99aAOiq",
+        "artist": "Shania Twain",
+        "title": "Up!",
+        "source_genres": [
+          "country",
+          "pop"
+        ],
+        "cosine_similarity": 0.847326397895813
+      },
+      {
+        "id": "e8uT0TN97LEzJmTu",
+        "artist": "Van Halen",
+        "title": "Jump",
+        "source_genres": [
+          "rock",
+          "hard rock",
+          "classic rock"
+        ],
+        "cosine_similarity": 0.8249630928039551
+      },
+      {
+        "id": "M1cigvueDmE9PPrC",
+        "artist": "Rammstein",
+        "title": "Weisses Fleisch",
+        "source_genres": [
+          "industrial metal",
+          "metal",
+          "industrial"
+        ],
+        "cosine_similarity": 0.822647213935852
+      },
+      {
+        "id": "APKvNoWBAkt74yXP",
+        "artist": "Slipknot",
+        "title": "Before I Forget",
+        "source_genres": [
+          "metal",
+          "nu metal",
+          "rock",
+          "alternative metal"
+        ],
+        "cosine_similarity": 0.8213125467300415
+      }
+    ],
+    "cnn": [
+      {
+        "id": "7G9IqL1VPeEgmpC0",
+        "artist": "Galantis",
+        "title": "Gold Dust",
+        "source_genres": [
+          "electronic"
+        ],
+        "cosine_similarity": 0.9793137311935425
+      },
+      {
+        "id": "mx2xyN8PtcCbQEg3",
+        "artist": "Galantis",
+        "title": "Runaway (U  I)",
+        "source_genres": [
+          "house",
+          "electronic",
+          "pop"
+        ],
+        "cosine_similarity": 0.978860080242157
+      },
+      {
+        "id": "u6Z8edGPAzdakGro",
+        "artist": "Dustin Lynch",
+        "title": "Good Girl",
+        "source_genres": [
+          "country",
+          "contemporary country"
+        ],
+        "cosine_similarity": 0.9768652319908142
+      },
+      {
+        "id": "CDA6qAIXNVWedlnf",
+        "artist": "Easton Corbin",
+        "title": "A Girl Like You",
+        "source_genres": [
+          "country"
+        ],
+        "cosine_similarity": 0.9744905829429626
+      },
+      {
+        "id": "GTJTmO6UtIneCSNF",
+        "artist": "Cartel De Santa",
+        "title": "Los Mensajes del Whatsapp",
+        "source_genres": [
+          "rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.9733126163482666
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "J9hGIQL3giS43Mu4",
+    "artist": "Chris Stapleton",
+    "title": "Either Way",
+    "sampling_genre": "country",
+    "baseline": [
+      {
+        "id": "tLJTQFRPrzBEzVz8",
+        "artist": "trettmann",
+        "title": "Grauer Beton",
+        "source_genres": [
+          "rap"
+        ],
+        "cosine_similarity": 0.7980450987815857
+      },
+      {
+        "id": "gWPjgESKodhSYAbE",
+        "artist": "XXXTentacion",
+        "title": "Carry On",
+        "source_genres": [
+          "rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.7973636388778687
+      },
+      {
+        "id": "QUqWCa8AqCCflwye",
+        "artist": "Grover Washington, Jr.",
+        "title": "Just the Two of Us (feat. Bill Withers)",
+        "source_genres": [
+          "smooth jazz",
+          "jazz"
+        ],
+        "cosine_similarity": 0.7865811586380005
+      },
+      {
+        "id": "nDByk2KTtZcPgRdZ",
+        "artist": "Tom Waits",
+        "title": "Chocolate Jesus",
+        "source_genres": [
+          "blues",
+          "singer-songwriter",
+          "jazz"
+        ],
+        "cosine_similarity": 0.7864083647727966
+      },
+      {
+        "id": "eRRvKFj0Nc4AwGuf",
+        "artist": "Groove Armada",
+        "title": "My Friend",
+        "source_genres": [
+          "electronic",
+          "lounge"
+        ],
+        "cosine_similarity": 0.7853468656539917
+      }
+    ],
+    "cnn": [
+      {
+        "id": "07RafqaqVSvbZgkr",
+        "artist": "Queens of the Stone Age",
+        "title": "I Sat by the Ocean",
+        "source_genres": [
+          "stoner rock",
+          "alternative rock",
+          "rock"
+        ],
+        "cosine_similarity": 0.9895339012145996
+      },
+      {
+        "id": "4GgSYisgeELRDFjs",
+        "artist": "Johnny Cash",
+        "title": "We'll Meet Again",
+        "source_genres": [
+          "country",
+          "folk"
+        ],
+        "cosine_similarity": 0.9878514409065247
+      },
+      {
+        "id": "AJwJArSnvg2iQC7a",
+        "artist": "Kacey Musgraves",
+        "title": "Step Off",
+        "source_genres": [
+          "country"
+        ],
+        "cosine_similarity": 0.9845328330993652
+      },
+      {
+        "id": "4EO1QXg5IDMXR5Re",
+        "artist": "Elton John",
+        "title": "Goodbye",
+        "source_genres": [
+          "classic rock"
+        ],
+        "cosine_similarity": 0.9829725027084351
+      },
+      {
+        "id": "9DFXMcxu87w0K9HM",
+        "artist": "Fats Domino",
+        "title": "Blueberry Hill",
+        "source_genres": [
+          "blues",
+          "rhythm and blues"
+        ],
+        "cosine_similarity": 0.9825494289398193
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "2FHkgbZn0ZQkM4x5",
+    "artist": "J. Cole",
+    "title": "Neighbors",
+    "sampling_genre": "hip-hop",
+    "baseline": [
+      {
+        "id": "nJue3F7YjFeuMyOt",
+        "artist": "Cautious Clay",
+        "title": "Blood Type",
+        "source_genres": [
+          "soul",
+          "electronic"
+        ],
+        "cosine_similarity": 0.873558759689331
+      },
+      {
+        "id": "mE7Gy9A85vdsLMyK",
+        "artist": "XXXTentacion",
+        "title": "The Explanation",
+        "source_genres": [
+          "rap",
+          "hip hop",
+          "emo",
+          "horrorcore",
+          "emo rap"
+        ],
+        "cosine_similarity": 0.8532458543777466
+      },
+      {
+        "id": "CrEJy3CAsGUQzZrY",
+        "artist": "A.CHAL",
+        "title": "000000",
+        "source_genres": [
+          "electronic",
+          "experimental"
+        ],
+        "cosine_similarity": 0.8376262187957764
+      },
+      {
+        "id": "3aQmXMabvUQ6rNZ9",
+        "artist": "Iggy Azalea",
+        "title": "Sally Walker",
+        "source_genres": [
+          "rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.8346721529960632
+      },
+      {
+        "id": "PnKCeBGOVkGd1yYO",
+        "artist": "Tyler, the Creator",
+        "title": "Garden Shed",
+        "source_genres": [
+          "rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.8198118209838867
+      }
+    ],
+    "cnn": [
+      {
+        "id": "1fHfCLawIKdmLv5Z",
+        "artist": "Lalah Hathaway",
+        "title": "That Was Then",
+        "source_genres": [
+          "soul",
+          "smooth jazz"
+        ],
+        "cosine_similarity": 0.9762014746665955
+      },
+      {
+        "id": "MHsjV1WqZlvw886d",
+        "artist": "Justin Bieber",
+        "title": "Sorry",
+        "source_genres": [
+          "pop",
+          "dancehall"
+        ],
+        "cosine_similarity": 0.9760208129882812
+      },
+      {
+        "id": "mhs0vZrFAuq0WkXR",
+        "artist": "2Pac",
+        "title": "I Get Around",
+        "source_genres": [
+          "rap",
+          "west coast rap",
+          "hip hop"
+        ],
+        "cosine_similarity": 0.9750832915306091
+      },
+      {
+        "id": "feL0fkfVqeiMwPUg",
+        "artist": "Tori Kelly",
+        "title": "Unbreakable Smile",
+        "source_genres": [
+          "pop",
+          "soul"
+        ],
+        "cosine_similarity": 0.973738431930542
+      },
+      {
+        "id": "ydUpbrLSk9cwt97V",
+        "artist": "Mary J. Blige",
+        "title": "Be Without You",
+        "source_genres": [
+          "soul"
+        ],
+        "cosine_similarity": 0.9706333875656128
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "G4VU810Wqh1dlwb2",
+    "artist": "Neil Diamond",
+    "title": "Sweet Caroline",
+    "sampling_genre": "rock",
+    "baseline": [
+      {
+        "id": "N1vzc7y3rYCZWo7F",
+        "artist": "Paul Kalkbrenner",
+        "title": "Sky and Sand",
+        "source_genres": [
+          "electronic",
+          "minimal",
+          "house"
+        ],
+        "cosine_similarity": 0.5316281318664551
+      },
+      {
+        "id": "UgrCFfB1dBp9U9P3",
+        "artist": "Simon & Garfunkel",
+        "title": "Bookends",
+        "source_genres": [
+          "folk",
+          "soundtrack",
+          "classic rock"
+        ],
+        "cosine_similarity": 0.5282241702079773
+      },
+      {
+        "id": "lYYaBzvALQ0ZNcsR",
+        "artist": "Slipknot",
+        "title": "Vermilion Pt. 2",
+        "source_genres": [
+          "metal",
+          "nu metal"
+        ],
+        "cosine_similarity": 0.4609994888305664
+      },
+      {
+        "id": "fxS1zbEhgTTVestF",
+        "artist": "The Killers",
+        "title": "Wonderful Wonderful",
+        "source_genres": [
+          "alternative rock",
+          "rock"
+        ],
+        "cosine_similarity": 0.4467666745185852
+      },
+      {
+        "id": "QlDZ6zV7koibhYQ8",
+        "artist": "John Mayer",
+        "title": "Who Says",
+        "source_genres": [
+          "singer-songwriter",
+          "folk",
+          "pop",
+          "rock"
+        ],
+        "cosine_similarity": 0.4344870448112488
+      }
+    ],
+    "cnn": [
+      {
+        "id": "rLUdextHcsOPfWy2",
+        "artist": "Johnny Cash",
+        "title": "Folsom Prison Blues",
+        "source_genres": [
+          "country",
+          "folk",
+          "singer-songwriter"
+        ],
+        "cosine_similarity": 0.9862006306648254
+      },
+      {
+        "id": "xty1AGFVrASCzDTT",
+        "artist": "Metallica",
+        "title": "The Thing That Should Not Be",
+        "source_genres": [
+          "thrash metal",
+          "metal"
+        ],
+        "cosine_similarity": 0.982835590839386
+      },
+      {
+        "id": "8u9ME7lOwUAOIMhP",
+        "artist": "Gillian Welch",
+        "title": "Look at Miss Ohio",
+        "source_genres": [
+          "folk",
+          "singer-songwriter",
+          "country"
+        ],
+        "cosine_similarity": 0.9811180233955383
+      },
+      {
+        "id": "ruJPMCuD5UVowvSb",
+        "artist": "Marvin Gaye",
+        "title": "Ain't Nothing Like the Real Thing",
+        "source_genres": [
+          "soul",
+          "motown"
+        ],
+        "cosine_similarity": 0.9809116721153259
+      },
+      {
+        "id": "oiihOp8yScAW4deO",
+        "artist": "Vampire Weekend",
+        "title": "A-Punk",
+        "source_genres": [
+          "indie rock",
+          "indie pop"
+        ],
+        "cosine_similarity": 0.9807300567626953
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "3WzY2boz2RCGFZLK",
+    "artist": "Lauryn Hill",
+    "title": "The Miseducation of Lauryn Hill",
+    "sampling_genre": "rnb-soul",
+    "baseline": [
+      {
+        "id": "YEvQu67VAuEjh8eg",
+        "artist": "Whitney Houston",
+        "title": "Run to You",
+        "source_genres": [
+          "pop",
+          "soul",
+          "soundtrack"
+        ],
+        "cosine_similarity": 0.5756438374519348
+      },
+      {
+        "id": "VxBgFhLNHCI2Uklr",
+        "artist": "Ella Mai",
+        "title": "Love Me Like That (Champion Love)",
+        "source_genres": [
+          "soul"
+        ],
+        "cosine_similarity": 0.49959975481033325
+      },
+      {
+        "id": "1WrbBYpfW15ywvzQ",
+        "artist": "Paula Fernandes",
+        "title": "Me Queimo Sem Voc\u00ea",
+        "source_genres": [
+          "sertanejo",
+          "country",
+          "mpb"
+        ],
+        "cosine_similarity": 0.48863041400909424
+      },
+      {
+        "id": "cm9uB1ZxutWXRfDO",
+        "artist": "Cole Swindell",
+        "title": "Break Up in the End",
+        "source_genres": [
+          "country"
+        ],
+        "cosine_similarity": 0.48710110783576965
+      },
+      {
+        "id": "rlI0JfjOblN9TW4x",
+        "artist": "The Weeknd",
+        "title": "Next",
+        "source_genres": [
+          "soul"
+        ],
+        "cosine_similarity": 0.4777981638908386
+      }
+    ],
+    "cnn": [
+      {
+        "id": "pdb6bluKWOUyz2GX",
+        "artist": "Payung Teduh",
+        "title": "Malam",
+        "source_genres": [
+          "folk",
+          "jazz"
+        ],
+        "cosine_similarity": 0.9914547204971313
+      },
+      {
+        "id": "NKklhH9d5qHFacZ8",
+        "artist": "Nat King Cole",
+        "title": "Stardust",
+        "source_genres": [
+          "jazz",
+          "easy listening"
+        ],
+        "cosine_similarity": 0.9906219244003296
+      },
+      {
+        "id": "c7jBmuTiW1yEsOTd",
+        "artist": "J\u00f3sean Log",
+        "title": "Chachach\u00e1",
+        "source_genres": [
+          "pop"
+        ],
+        "cosine_similarity": 0.9903351664543152
+      },
+      {
+        "id": "Nlu12hzJWet0RBP7",
+        "artist": "LCD Soundsystem",
+        "title": "New York, I Love You But You're Bringing Me Down",
+        "source_genres": [
+          "electronic"
+        ],
+        "cosine_similarity": 0.9848119616508484
+      },
+      {
+        "id": "P1fd9w6LnbeflWze",
+        "artist": "Dobie Gray",
+        "title": "Drift Away",
+        "source_genres": [
+          "soul",
+          "soft rock",
+          "classic rock"
+        ],
+        "cosine_similarity": 0.9835419654846191
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "qz1O9FCKIGHYutNJ",
+    "artist": "Norah Jones",
+    "title": "Not Too Late",
+    "sampling_genre": "jazz",
+    "baseline": [
+      {
+        "id": "Y1corl2cMumIpfHY",
+        "artist": "Snarky Puppy",
+        "title": "Lingus",
+        "source_genres": [
+          "jazz"
+        ],
+        "cosine_similarity": 0.8626154065132141
+      },
+      {
+        "id": "wmQAeNc7epXlaAzB",
+        "artist": "JinSang",
+        "title": "affection",
+        "source_genres": [
+          "lo-fi",
+          "electronic"
+        ],
+        "cosine_similarity": 0.8524020910263062
+      },
+      {
+        "id": "nJue3F7YjFeuMyOt",
+        "artist": "Cautious Clay",
+        "title": "Blood Type",
+        "source_genres": [
+          "soul",
+          "electronic"
+        ],
+        "cosine_similarity": 0.8240267634391785
+      },
+      {
+        "id": "HvunadWCAIGZQasf",
+        "artist": "Billie Holiday",
+        "title": "I'll Look Around",
+        "source_genres": [
+          "jazz"
+        ],
+        "cosine_similarity": 0.8211327195167542
+      },
+      {
+        "id": "wYhqB0C7oSOooeqN",
+        "artist": "Queen",
+        "title": "We Are The Champions (Remastered 2011)",
+        "source_genres": [
+          "classic rock",
+          "rock",
+          "hard rock",
+          "glam rock"
+        ],
+        "cosine_similarity": 0.8109666109085083
+      }
+    ],
+    "cnn": [
+      {
+        "id": "gDfVHIDsrm8U7h3g",
+        "artist": "The Cinematic Orchestra",
+        "title": "Ma Fleur",
+        "source_genres": [
+          "jazz",
+          "electronic",
+          "downtempo",
+          "nu jazz"
+        ],
+        "cosine_similarity": 0.9842070937156677
+      },
+      {
+        "id": "gPEXDeJxwSOnPRWs",
+        "artist": "Perry Como",
+        "title": "Papa Loves Mambo",
+        "source_genres": [
+          "swing",
+          "mambo",
+          "jazz"
+        ],
+        "cosine_similarity": 0.9811253547668457
+      },
+      {
+        "id": "n1otnJXmyZBteAzz",
+        "artist": "Miles Davis",
+        "title": "Blue in Green",
+        "source_genres": [
+          "jazz",
+          "cool jazz"
+        ],
+        "cosine_similarity": 0.9713265299797058
+      },
+      {
+        "id": "3jePNYtnB7R7N0Rn",
+        "artist": "Andrew Hale",
+        "title": "Main Theme",
+        "source_genres": [
+          "jazz",
+          "soundtrack"
+        ],
+        "cosine_similarity": 0.9693575501441956
+      },
+      {
+        "id": "rhiy1VL8osyS4dA5",
+        "artist": "Amerie",
+        "title": "All I Have",
+        "source_genres": [
+          "soul"
+        ],
+        "cosine_similarity": 0.9688421487808228
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  },
+  {
+    "query_id": "APKvNoWBAkt74yXP",
+    "artist": "Slipknot",
+    "title": "Before I Forget",
+    "sampling_genre": "metal",
+    "baseline": [
+      {
+        "id": "ebiFQfsRe8INLzEN",
+        "artist": "Mastodon",
+        "title": "The Motherload",
+        "source_genres": [
+          "metal",
+          "progressive metal",
+          "sludge metal"
+        ],
+        "cosine_similarity": 0.928030788898468
+      },
+      {
+        "id": "F7QHL02p5byeWTl5",
+        "artist": "Stone Sour",
+        "title": "Say You'll Haunt Me",
+        "source_genres": [
+          "alternative metal",
+          "rock",
+          "hard rock",
+          "metal"
+        ],
+        "cosine_similarity": 0.906240701675415
+      },
+      {
+        "id": "15yhPdTUAdY2nNDi",
+        "artist": "The Black Dahlia Murder",
+        "title": "What A Horrible Night To Have A Curse",
+        "source_genres": [
+          "melodic death metal",
+          "death metal",
+          "deathcore",
+          "metal",
+          "metalcore"
+        ],
+        "cosine_similarity": 0.9060707688331604
+      },
+      {
+        "id": "Ual7WMjtQByg29hE",
+        "artist": "Linkin Park",
+        "title": "Bleed It Out",
+        "source_genres": [
+          "rock",
+          "alternative rock",
+          "nu metal"
+        ],
+        "cosine_similarity": 0.9053864479064941
+      },
+      {
+        "id": "pSirLSDJK4Q4LWfN",
+        "artist": "Arch Enemy",
+        "title": "The Eagle Flies Alone - edit",
+        "source_genres": [
+          "melodic death metal",
+          "death metal"
+        ],
+        "cosine_similarity": 0.9018779993057251
+      }
+    ],
+    "cnn": [
+      {
+        "id": "UbD9RW0kPq4TmWvy",
+        "artist": "Deftones",
+        "title": "Cherry Waves",
+        "source_genres": [
+          "alternative metal",
+          "alternative rock",
+          "metal"
+        ],
+        "cosine_similarity": 0.9806532859802246
+      },
+      {
+        "id": "LyshXV0F326xxevp",
+        "artist": "Muse",
+        "title": "Time Is Running Out",
+        "source_genres": [
+          "alternative rock",
+          "rock"
+        ],
+        "cosine_similarity": 0.9799824953079224
+      },
+      {
+        "id": "Ual7WMjtQByg29hE",
+        "artist": "Linkin Park",
+        "title": "Bleed It Out",
+        "source_genres": [
+          "rock",
+          "alternative rock",
+          "nu metal"
+        ],
+        "cosine_similarity": 0.9786194562911987
+      },
+      {
+        "id": "ETBirMFn5pdAWMtV",
+        "artist": "Five for Fighting",
+        "title": "100 Years",
+        "source_genres": [
+          "pop",
+          "singer-songwriter"
+        ],
+        "cosine_similarity": 0.9769567847251892
+      },
+      {
+        "id": "WtMNDR6ZPOpjnK6X",
+        "artist": "Luke Bryan",
+        "title": "Beer in the Headlights",
+        "source_genres": [
+          "country"
+        ],
+        "cosine_similarity": 0.9764149785041809
+      }
+    ],
+    "listener_rating": null,
+    "notes": "Unrated. Suggestions here use the full library for listening, unlike the training-only metric gallery."
+  }
+]

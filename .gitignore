@@ -9,3 +9,7 @@ __pycache__/
 research/data/
 research/checkpoints/
 .venv/
+research/runs/
+*.pt
+*.pth
+.ipynb_checkpoints/

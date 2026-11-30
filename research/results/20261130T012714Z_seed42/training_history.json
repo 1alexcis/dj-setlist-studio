@@ -1,0 +1,182 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 3.640753164291382,
+    "validation_map_at_10": 0.11112244897959182,
+    "seconds": 5.094285416882485
+  },
+  {
+    "epoch": 2,
+    "train_loss": 3.1417827129364015,
+    "validation_map_at_10": null,
+    "seconds": 5.353611333994195
+  },
+  {
+    "epoch": 3,
+    "train_loss": 2.7608961391448976,
+    "validation_map_at_10": null,
+    "seconds": 5.262312209000811
+  },
+  {
+    "epoch": 4,
+    "train_loss": 2.6571637916564943,
+    "validation_map_at_10": null,
+    "seconds": 5.390193874947727
+  },
+  {
+    "epoch": 5,
+    "train_loss": 2.597237854003906,
+    "validation_map_at_10": 0.14601587301587304,
+    "seconds": 5.3099707080982625
+  },
+  {
+    "epoch": 6,
+    "train_loss": 2.5127514457702635,
+    "validation_map_at_10": null,
+    "seconds": 4.898375250166282
+  },
+  {
+    "epoch": 7,
+    "train_loss": 2.451227893829346,
+    "validation_map_at_10": null,
+    "seconds": 4.818970624823123
+  },
+  {
+    "epoch": 8,
+    "train_loss": 2.329067611694336,
+    "validation_map_at_10": null,
+    "seconds": 4.625971833942458
+  },
+  {
+    "epoch": 9,
+    "train_loss": 2.16482150554657,
+    "validation_map_at_10": null,
+    "seconds": 4.833436416927725
+  },
+  {
+    "epoch": 10,
+    "train_loss": 2.176484727859497,
+    "validation_map_at_10": 0.14959183673469387,
+    "seconds": 5.118086458183825
+  },
+  {
+    "epoch": 11,
+    "train_loss": 2.221352424621582,
+    "validation_map_at_10": null,
+    "seconds": 5.196277000010014
+  },
+  {
+    "epoch": 12,
+    "train_loss": 2.0830620908737183,
+    "validation_map_at_10": null,
+    "seconds": 8.997262458084151
+  },
+  {
+    "epoch": 13,
+    "train_loss": 1.993155608177185,
+    "validation_map_at_10": null,
+    "seconds": 5.603487042011693
+  },
+  {
+    "epoch": 14,
+    "train_loss": 1.973205223083496,
+    "validation_map_at_10": null,
+    "seconds": 5.37481570802629
+  },
+  {
+    "epoch": 15,
+    "train_loss": 1.9908143091201782,
+    "validation_map_at_10": 0.15529780801209372,
+    "seconds": 5.15300470800139
+  },
+  {
+    "epoch": 16,
+    "train_loss": 1.906089849472046,
+    "validation_map_at_10": null,
+    "seconds": 5.007810042006895
+  },
+  {
+    "epoch": 17,
+    "train_loss": 1.8395426893234252,
+    "validation_map_at_10": null,
+    "seconds": 4.707243332872167
+  },
+  {
+    "epoch": 18,
+    "train_loss": 1.8866971778869628,
+    "validation_map_at_10": null,
+    "seconds": 4.711319457972422
+  },
+  {
+    "epoch": 19,
+    "train_loss": 1.8319064903259277,
+    "validation_map_at_10": null,
+    "seconds": 5.026970834005624
+  },
+  {
+    "epoch": 20,
+    "train_loss": 1.8539027500152587,
+    "validation_map_at_10": 0.15970559334845047,
+    "seconds": 4.885626249946654
+  },
+  {
+    "epoch": 21,
+    "train_loss": 1.8138071489334107,
+    "validation_map_at_10": null,
+    "seconds": 5.268144083907828
+  },
+  {
+    "epoch": 22,
+    "train_loss": 1.8618410921096802,
+    "validation_map_at_10": null,
+    "seconds": 5.387233250075951
+  },
+  {
+    "epoch": 23,
+    "train_loss": 1.8109154891967774,
+    "validation_map_at_10": null,
+    "seconds": 5.007032666821033
+  },
+  {
+    "epoch": 24,
+    "train_loss": 1.7601775312423706,
+    "validation_map_at_10": null,
+    "seconds": 5.120828666957095
+  },
+  {
+    "epoch": 25,
+    "train_loss": 1.7588909721374513,
+    "validation_map_at_10": 0.16391496598639457,
+    "seconds": 4.566591165959835
+  },
+  {
+    "epoch": 26,
+    "train_loss": 1.7110937070846557,
+    "validation_map_at_10": null,
+    "seconds": 5.29292254219763
+  },
+  {
+    "epoch": 27,
+    "train_loss": 1.7401923036575317,
+    "validation_map_at_10": null,
+    "seconds": 5.140498833032325
+  },
+  {
+    "epoch": 28,
+    "train_loss": 1.6853771209716797,
+    "validation_map_at_10": null,
+    "seconds": 7.752256917068735
+  },
+  {
+    "epoch": 29,
+    "train_loss": 1.6634836673736573,
+    "validation_map_at_10": null,
+    "seconds": 5.916394250001758
+  },
+  {
+    "epoch": 30,
+    "train_loss": 1.6349799013137818,
+    "validation_map_at_10": 0.16565873015873017,
+    "seconds": 5.298600249923766
+  }
+]

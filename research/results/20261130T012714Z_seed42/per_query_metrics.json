@@ -1,0 +1,3430 @@
+{
+  "random_ranking": [
+    {
+      "id": "NLolkU3ZfyOlZQih",
+      "artist_group": "artist:liam payne",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.125,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "RXZisn9oZYg6hNhK",
+      "artist_group": "artist:beach bunny",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "A8iPCCflfcEbqnCg",
+      "artist_group": "artist:cnco",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.05,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ylgi7ccon1svhLuT",
+      "artist_group": "artist:rhys lewis",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "HwO3sy1EyMgeJQ5h",
+      "artist_group": "artist:ub40",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "PHSl9atW7h2v5VTE",
+      "artist_group": "artist:sia",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ad8dc8kZVoaNLbwa",
+      "artist_group": "artist:pereza",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "tq11PhWt9IiJnD0Q",
+      "artist_group": "artist:david bowie",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "wFlcF4tZyapXPXvz",
+      "artist_group": "artist:bryan ferry",
+      "genre": "pop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "H1BeXyX2P5g6ZVJZ",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "yruqkezbERogpi3F",
+      "artist_group": "artist:zedd",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "HBAdFFQjTWtYGrgQ",
+      "artist_group": "artist:gotye",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "XE7NHpXe3qOTimZm",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "FO1Q9q4LGUFuccvd",
+      "artist_group": "artist:felix jaehn",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hAkFH1cGy1fLhCUr",
+      "artist_group": "artist:bea miller",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.045,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "UTmsXsL4d23IZLyJ",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "Uj77vqQXKfPFNpzU",
+      "artist_group": "artist:peking duk",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.13333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "mTzmauBztfETSo0w",
+      "artist_group": "artist:the blaze",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.09166666666666665,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "x34GAHtPhxEn0cxU",
+      "artist_group": "artist:bicep",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "0bk8YQWUgk7oTOJg",
+      "artist_group": "artist:vancouver sleep clinic",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hP05XX7VvrgQwET1",
+      "artist_group": "artist:empire of the sun",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "A62MXDuwkeNt6AyH",
+      "artist_group": "artist:clmd",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "LGZtHZOE0hYNI6JD",
+      "artist_group": "artist:korn",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.15,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ExRSnP5SYEPqKqf3",
+      "artist_group": "artist:hollywood undead",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "b2kMs5HnSQkibRpf",
+      "artist_group": "artist:joywave",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "rL996LnHdQpm5Wz0",
+      "artist_group": "artist:pendulum",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ksOL6QlyOpTHsM6S",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "puJFIu3Of2SFgsiu",
+      "artist_group": "artist:feed me",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "xXPmQYlBPrFZU6h7",
+      "artist_group": "artist:neon indian",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "J9hGIQL3giS43Mu4",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.075,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "LjhJfJ4nvbl0QXMX",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.2,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "SIVIHbRfyzi9mDzP",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "pL1Qnfj8IPjKrzXu",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "9ljHD9WoNHl4rmzk",
+      "artist_group": "artist:andrew combs",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "jcV56LDi3sqXJgbl",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.11499999999999999,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "AZQpLE5mgsNAWPte",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.13999999999999999,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "wSuzadRKKaUEAOPz",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "2FHkgbZn0ZQkM4x5",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "EMk8hdV9zpyiy5iJ",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mhs0vZrFAuq0WkXR",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "n0tH4tmOB9kf0eaA",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.09166666666666665,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "xtMZ9ONNjQD03fE9",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04857142857142857,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "P7wntB3K9prI27Kh",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "iKRARYtEb7QgMfFW",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "qb7bz8swoLzCDqzs",
+      "artist_group": "artist:matu\u00ea",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "v8CxMxQM2jlfkWRQ",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07222222222222222,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "6NFRSaGE4q9fQ41h",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "vDbAmZgGFVLzAyr4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "2r4Aa7F27fuD5nqZ",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "4BHY1Hg5QlrqTaJ2",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "C6xuZ7KYA4E7kXPd",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mi9PdVWJimc8YEPi",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "icGM98vLlCPFCfeL",
+      "artist_group": "artist:lil' kim",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.039285714285714285,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "1QMAtB8I4W61p9F8",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "MMQGBiVAdE7NSnwY",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "zeFkrDqTbAAfKNnN",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "G4VU810Wqh1dlwb2",
+      "artist_group": "artist:neil diamond",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "23yY0vEsU1y1o0iA",
+      "artist_group": "artist:m\u00f6tley cr\u00fce",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "5SScP13qiwlcNs58",
+      "artist_group": "artist:the kinks",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06190476190476191,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "EWrlkIdnEFwAt2mM",
+      "artist_group": "artist:blink 182",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.06928571428571428,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "JQNopUa8kG2QDbBh",
+      "artist_group": "artist:talking heads",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hbcO8bNscxjj3Rkc",
+      "artist_group": "artist:interpol",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "3WzY2boz2RCGFZLK",
+      "artist_group": "artist:lauryn hill",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "9Fcf7Zm9jWEvUalE",
+      "artist_group": "artist:jackie wilson",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.16190476190476188,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "vpctu5DXKPS5X9OF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "ZLW9m5VzdWPN3EuF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.0919047619047619,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "AtVf0xx3Yy3EAsYk",
+      "artist_group": "artist:sia",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.075,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "Vw8C6ZEenKt00FS4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "mTHU4LSWbDZFyHBR",
+      "artist_group": "artist:eddie floyd",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "TEcJUi9snd89gq3h",
+      "artist_group": "artist:prep",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "lM9NRKngmBA40jXN",
+      "artist_group": "artist:barry white",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.13999999999999999,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "qz1O9FCKIGHYutNJ",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "BhE4sV3hBP4fWRIh",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.09166666666666665,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "AQB88LaysVOVlMxc",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "ZkL9ypiWw4QaXILO",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "gPEXDeJxwSOnPRWs",
+      "artist_group": "artist:perry como",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.11666666666666665,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "lZLoqJi4I1n6M8rh",
+      "artist_group": "artist:madlib",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "pFM1oc4OMDYNIMiC",
+      "artist_group": "artist:shirley bassey",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07857142857142857,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "4DMrJDFiI7zMRkFt",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.18047619047619048,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hoGHoQ0xcj91WLpO",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "y6LbAxfPgY0PI3cV",
+      "artist_group": "artist:michel legrand",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "APKvNoWBAkt74yXP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "gDAKRVu7nPRHMKOC",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.065,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lYYaBzvALQ0ZNcsR",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "p20BlZEf11GOTrqP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lJyLZwupjrRQ6Ip3",
+      "artist_group": "artist:iron maiden",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "jUrvW369Ve2l0BLi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06190476190476191,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "v8k67gB0EFLolQjQ",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "ZqydFxq4jKqa4lJi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07222222222222222,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "EZ9BTCw4STBWvPJ4",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.08333333333333333,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "GscFlybDiRtAda8X",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "Xkx0xgFLulIXnmnJ",
+      "artist_group": "artist:cradle of filth",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "C8yCJGkFox1OPXb9",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05357142857142857,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "xRoBaPhc0eKJJJuN",
+      "artist_group": "artist:opeth",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "HFlSLHdjEjzkDJgu",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.034722222222222224,
+      "relevant_candidates": 101
+    }
+  ],
+  "handcrafted": [
+    {
+      "id": "NLolkU3ZfyOlZQih",
+      "artist_group": "artist:liam payne",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "RXZisn9oZYg6hNhK",
+      "artist_group": "artist:beach bunny",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "A8iPCCflfcEbqnCg",
+      "artist_group": "artist:cnco",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.17083333333333334,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ylgi7ccon1svhLuT",
+      "artist_group": "artist:rhys lewis",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "HwO3sy1EyMgeJQ5h",
+      "artist_group": "artist:ub40",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "PHSl9atW7h2v5VTE",
+      "artist_group": "artist:sia",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.05,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ad8dc8kZVoaNLbwa",
+      "artist_group": "artist:pereza",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "tq11PhWt9IiJnD0Q",
+      "artist_group": "artist:david bowie",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "wFlcF4tZyapXPXvz",
+      "artist_group": "artist:bryan ferry",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06666666666666667,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "H1BeXyX2P5g6ZVJZ",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "yruqkezbERogpi3F",
+      "artist_group": "artist:zedd",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "HBAdFFQjTWtYGrgQ",
+      "artist_group": "artist:gotye",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.12222222222222223,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "XE7NHpXe3qOTimZm",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "FO1Q9q4LGUFuccvd",
+      "artist_group": "artist:felix jaehn",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.10952380952380951,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hAkFH1cGy1fLhCUr",
+      "artist_group": "artist:bea miller",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "UTmsXsL4d23IZLyJ",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "Uj77vqQXKfPFNpzU",
+      "artist_group": "artist:peking duk",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.10222222222222221,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "mTzmauBztfETSo0w",
+      "artist_group": "artist:the blaze",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "x34GAHtPhxEn0cxU",
+      "artist_group": "artist:bicep",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "0bk8YQWUgk7oTOJg",
+      "artist_group": "artist:vancouver sleep clinic",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hP05XX7VvrgQwET1",
+      "artist_group": "artist:empire of the sun",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "A62MXDuwkeNt6AyH",
+      "artist_group": "artist:clmd",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "LGZtHZOE0hYNI6JD",
+      "artist_group": "artist:korn",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ExRSnP5SYEPqKqf3",
+      "artist_group": "artist:hollywood undead",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "b2kMs5HnSQkibRpf",
+      "artist_group": "artist:joywave",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04722222222222222,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "rL996LnHdQpm5Wz0",
+      "artist_group": "artist:pendulum",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ksOL6QlyOpTHsM6S",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "puJFIu3Of2SFgsiu",
+      "artist_group": "artist:feed me",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "xXPmQYlBPrFZU6h7",
+      "artist_group": "artist:neon indian",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "J9hGIQL3giS43Mu4",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "LjhJfJ4nvbl0QXMX",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08833333333333333,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "SIVIHbRfyzi9mDzP",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04857142857142857,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "pL1Qnfj8IPjKrzXu",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "9ljHD9WoNHl4rmzk",
+      "artist_group": "artist:andrew combs",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.2,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "jcV56LDi3sqXJgbl",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08273809523809524,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "AZQpLE5mgsNAWPte",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.17083333333333334,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "wSuzadRKKaUEAOPz",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03666666666666667,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "2FHkgbZn0ZQkM4x5",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.35583333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "EMk8hdV9zpyiy5iJ",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.4822222222222222,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mhs0vZrFAuq0WkXR",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03888888888888888,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "n0tH4tmOB9kf0eaA",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.155,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "xtMZ9ONNjQD03fE9",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.16749999999999998,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "P7wntB3K9prI27Kh",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "iKRARYtEb7QgMfFW",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.16607142857142856,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "qb7bz8swoLzCDqzs",
+      "artist_group": "artist:matu\u00ea",
+      "genre": "hip-hop",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.44416666666666665,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "v8CxMxQM2jlfkWRQ",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "6NFRSaGE4q9fQ41h",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.4196428571428571,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "vDbAmZgGFVLzAyr4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.2544444444444444,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "2r4Aa7F27fuD5nqZ",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "4BHY1Hg5QlrqTaJ2",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.14666666666666667,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "C6xuZ7KYA4E7kXPd",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mi9PdVWJimc8YEPi",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.6915476190476191,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "icGM98vLlCPFCfeL",
+      "artist_group": "artist:lil' kim",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.17063492063492064,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "1QMAtB8I4W61p9F8",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "MMQGBiVAdE7NSnwY",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "zeFkrDqTbAAfKNnN",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.125,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "G4VU810Wqh1dlwb2",
+      "artist_group": "artist:neil diamond",
+      "genre": "rock",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.24166666666666664,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "23yY0vEsU1y1o0iA",
+      "artist_group": "artist:m\u00f6tley cr\u00fce",
+      "genre": "rock",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.18333333333333332,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "5SScP13qiwlcNs58",
+      "artist_group": "artist:the kinks",
+      "genre": "rock",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.18777777777777777,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "EWrlkIdnEFwAt2mM",
+      "artist_group": "artist:blink 182",
+      "genre": "rock",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19666666666666666,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "JQNopUa8kG2QDbBh",
+      "artist_group": "artist:talking heads",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hbcO8bNscxjj3Rkc",
+      "artist_group": "artist:interpol",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "3WzY2boz2RCGFZLK",
+      "artist_group": "artist:lauryn hill",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.3,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "9Fcf7Zm9jWEvUalE",
+      "artist_group": "artist:jackie wilson",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "vpctu5DXKPS5X9OF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.06928571428571428,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "ZLW9m5VzdWPN3EuF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.05,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "AtVf0xx3Yy3EAsYk",
+      "artist_group": "artist:sia",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "Vw8C6ZEenKt00FS4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "mTHU4LSWbDZFyHBR",
+      "artist_group": "artist:eddie floyd",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "TEcJUi9snd89gq3h",
+      "artist_group": "artist:prep",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08555555555555557,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "lM9NRKngmBA40jXN",
+      "artist_group": "artist:barry white",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "qz1O9FCKIGHYutNJ",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.4314285714285714,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "BhE4sV3hBP4fWRIh",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.095,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "AQB88LaysVOVlMxc",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.6283333333333334,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "ZkL9ypiWw4QaXILO",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.34174603174603174,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "gPEXDeJxwSOnPRWs",
+      "artist_group": "artist:perry como",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "lZLoqJi4I1n6M8rh",
+      "artist_group": "artist:madlib",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.06928571428571428,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "pFM1oc4OMDYNIMiC",
+      "artist_group": "artist:shirley bassey",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "4DMrJDFiI7zMRkFt",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.4422222222222222,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hoGHoQ0xcj91WLpO",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.6125396825396825,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "y6LbAxfPgY0PI3cV",
+      "artist_group": "artist:michel legrand",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.3211111111111111,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "APKvNoWBAkt74yXP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.6842063492063492,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "gDAKRVu7nPRHMKOC",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.325079365079365,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lYYaBzvALQ0ZNcsR",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "p20BlZEf11GOTrqP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "ap_at_10": 0.8521031746031748,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lJyLZwupjrRQ6Ip3",
+      "artist_group": "artist:iron maiden",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.4916666666666667,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "jUrvW369Ve2l0BLi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.5107142857142857,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "v8k67gB0EFLolQjQ",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.9,
+      "ap_at_10": 0.8521031746031748,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "ZqydFxq4jKqa4lJi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.5430952380952381,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "EZ9BTCw4STBWvPJ4",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.23174603174603173,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "GscFlybDiRtAda8X",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06666666666666667,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "Xkx0xgFLulIXnmnJ",
+      "artist_group": "artist:cradle of filth",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.5714285714285714,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "C8yCJGkFox1OPXb9",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.3196428571428571,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "xRoBaPhc0eKJJJuN",
+      "artist_group": "artist:opeth",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.40809523809523807,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "HFlSLHdjEjzkDJgu",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03428571428571429,
+      "relevant_candidates": 101
+    }
+  ],
+  "untrained_cnn": [
+    {
+      "id": "NLolkU3ZfyOlZQih",
+      "artist_group": "artist:liam payne",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "RXZisn9oZYg6hNhK",
+      "artist_group": "artist:beach bunny",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "A8iPCCflfcEbqnCg",
+      "artist_group": "artist:cnco",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ylgi7ccon1svhLuT",
+      "artist_group": "artist:rhys lewis",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "HwO3sy1EyMgeJQ5h",
+      "artist_group": "artist:ub40",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "PHSl9atW7h2v5VTE",
+      "artist_group": "artist:sia",
+      "genre": "pop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.36269841269841263,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ad8dc8kZVoaNLbwa",
+      "artist_group": "artist:pereza",
+      "genre": "pop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.065,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "tq11PhWt9IiJnD0Q",
+      "artist_group": "artist:david bowie",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "wFlcF4tZyapXPXvz",
+      "artist_group": "artist:bryan ferry",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "H1BeXyX2P5g6ZVJZ",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "yruqkezbERogpi3F",
+      "artist_group": "artist:zedd",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.12,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "HBAdFFQjTWtYGrgQ",
+      "artist_group": "artist:gotye",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "XE7NHpXe3qOTimZm",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "FO1Q9q4LGUFuccvd",
+      "artist_group": "artist:felix jaehn",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.3319444444444445,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hAkFH1cGy1fLhCUr",
+      "artist_group": "artist:bea miller",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "UTmsXsL4d23IZLyJ",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "Uj77vqQXKfPFNpzU",
+      "artist_group": "artist:peking duk",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.05,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "mTzmauBztfETSo0w",
+      "artist_group": "artist:the blaze",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.14384920634920634,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "x34GAHtPhxEn0cxU",
+      "artist_group": "artist:bicep",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.15833333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "0bk8YQWUgk7oTOJg",
+      "artist_group": "artist:vancouver sleep clinic",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hP05XX7VvrgQwET1",
+      "artist_group": "artist:empire of the sun",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "A62MXDuwkeNt6AyH",
+      "artist_group": "artist:clmd",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "LGZtHZOE0hYNI6JD",
+      "artist_group": "artist:korn",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03888888888888888,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ExRSnP5SYEPqKqf3",
+      "artist_group": "artist:hollywood undead",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "b2kMs5HnSQkibRpf",
+      "artist_group": "artist:joywave",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.08333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "rL996LnHdQpm5Wz0",
+      "artist_group": "artist:pendulum",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ksOL6QlyOpTHsM6S",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "puJFIu3Of2SFgsiu",
+      "artist_group": "artist:feed me",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.17619047619047618,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "xXPmQYlBPrFZU6h7",
+      "artist_group": "artist:neon indian",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03666666666666667,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "J9hGIQL3giS43Mu4",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.24714285714285716,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "LjhJfJ4nvbl0QXMX",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05357142857142857,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "SIVIHbRfyzi9mDzP",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "pL1Qnfj8IPjKrzXu",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.7,
+      "ap_at_10": 0.5658333333333333,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "9ljHD9WoNHl4rmzk",
+      "artist_group": "artist:andrew combs",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.05,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "jcV56LDi3sqXJgbl",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.12333333333333334,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "AZQpLE5mgsNAWPte",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.3208333333333333,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "wSuzadRKKaUEAOPz",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.11833333333333333,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "2FHkgbZn0ZQkM4x5",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19285714285714287,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "EMk8hdV9zpyiy5iJ",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.042222222222222223,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mhs0vZrFAuq0WkXR",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.20666666666666664,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "n0tH4tmOB9kf0eaA",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.12857142857142856,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "xtMZ9ONNjQD03fE9",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.065,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "P7wntB3K9prI27Kh",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "iKRARYtEb7QgMfFW",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "qb7bz8swoLzCDqzs",
+      "artist_group": "artist:matu\u00ea",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "v8CxMxQM2jlfkWRQ",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "6NFRSaGE4q9fQ41h",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "vDbAmZgGFVLzAyr4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.12857142857142856,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "2r4Aa7F27fuD5nqZ",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.034722222222222224,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "4BHY1Hg5QlrqTaJ2",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "C6xuZ7KYA4E7kXPd",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mi9PdVWJimc8YEPi",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "icGM98vLlCPFCfeL",
+      "artist_group": "artist:lil' kim",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08357142857142856,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "1QMAtB8I4W61p9F8",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.14285714285714285,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "MMQGBiVAdE7NSnwY",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "zeFkrDqTbAAfKNnN",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "G4VU810Wqh1dlwb2",
+      "artist_group": "artist:neil diamond",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "23yY0vEsU1y1o0iA",
+      "artist_group": "artist:m\u00f6tley cr\u00fce",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.12222222222222223,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "5SScP13qiwlcNs58",
+      "artist_group": "artist:the kinks",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.05333333333333333,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "EWrlkIdnEFwAt2mM",
+      "artist_group": "artist:blink 182",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "JQNopUa8kG2QDbBh",
+      "artist_group": "artist:talking heads",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hbcO8bNscxjj3Rkc",
+      "artist_group": "artist:interpol",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "3WzY2boz2RCGFZLK",
+      "artist_group": "artist:lauryn hill",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "9Fcf7Zm9jWEvUalE",
+      "artist_group": "artist:jackie wilson",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "vpctu5DXKPS5X9OF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "ZLW9m5VzdWPN3EuF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.039285714285714285,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "AtVf0xx3Yy3EAsYk",
+      "artist_group": "artist:sia",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "Vw8C6ZEenKt00FS4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "mTHU4LSWbDZFyHBR",
+      "artist_group": "artist:eddie floyd",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "TEcJUi9snd89gq3h",
+      "artist_group": "artist:prep",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.039285714285714285,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "lM9NRKngmBA40jXN",
+      "artist_group": "artist:barry white",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.045,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "qz1O9FCKIGHYutNJ",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.0665079365079365,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "BhE4sV3hBP4fWRIh",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "AQB88LaysVOVlMxc",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.041666666666666664,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "ZkL9ypiWw4QaXILO",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "gPEXDeJxwSOnPRWs",
+      "artist_group": "artist:perry como",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "lZLoqJi4I1n6M8rh",
+      "artist_group": "artist:madlib",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "pFM1oc4OMDYNIMiC",
+      "artist_group": "artist:shirley bassey",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "4DMrJDFiI7zMRkFt",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hoGHoQ0xcj91WLpO",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "y6LbAxfPgY0PI3cV",
+      "artist_group": "artist:michel legrand",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "APKvNoWBAkt74yXP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.045,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "gDAKRVu7nPRHMKOC",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.2595238095238095,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lYYaBzvALQ0ZNcsR",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.09,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "p20BlZEf11GOTrqP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.125,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lJyLZwupjrRQ6Ip3",
+      "artist_group": "artist:iron maiden",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.11333333333333333,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "jUrvW369Ve2l0BLi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.11333333333333333,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "v8k67gB0EFLolQjQ",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06999999999999999,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "ZqydFxq4jKqa4lJi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.4041666666666666,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "EZ9BTCw4STBWvPJ4",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.01111111111111111,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "GscFlybDiRtAda8X",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.14952380952380953,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "Xkx0xgFLulIXnmnJ",
+      "artist_group": "artist:cradle of filth",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "C8yCJGkFox1OPXb9",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.125,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "xRoBaPhc0eKJJJuN",
+      "artist_group": "artist:opeth",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.06666666666666667,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "HFlSLHdjEjzkDJgu",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.22999999999999998,
+      "relevant_candidates": 101
+    }
+  ],
+  "contrastive_cnn": [
+    {
+      "id": "NLolkU3ZfyOlZQih",
+      "artist_group": "artist:liam payne",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "RXZisn9oZYg6hNhK",
+      "artist_group": "artist:beach bunny",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "A8iPCCflfcEbqnCg",
+      "artist_group": "artist:cnco",
+      "genre": "pop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.25,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ylgi7ccon1svhLuT",
+      "artist_group": "artist:rhys lewis",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "HwO3sy1EyMgeJQ5h",
+      "artist_group": "artist:ub40",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "PHSl9atW7h2v5VTE",
+      "artist_group": "artist:sia",
+      "genre": "pop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.27666666666666667,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "Ad8dc8kZVoaNLbwa",
+      "artist_group": "artist:pereza",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03666666666666667,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "tq11PhWt9IiJnD0Q",
+      "artist_group": "artist:david bowie",
+      "genre": "pop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "wFlcF4tZyapXPXvz",
+      "artist_group": "artist:bryan ferry",
+      "genre": "pop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 105
+    },
+    {
+      "id": "H1BeXyX2P5g6ZVJZ",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "yruqkezbERogpi3F",
+      "artist_group": "artist:zedd",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.042222222222222223,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "HBAdFFQjTWtYGrgQ",
+      "artist_group": "artist:gotye",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "XE7NHpXe3qOTimZm",
+      "artist_group": "artist:calvin harris",
+      "genre": "electronic",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.33214285714285713,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "FO1Q9q4LGUFuccvd",
+      "artist_group": "artist:felix jaehn",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.15,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hAkFH1cGy1fLhCUr",
+      "artist_group": "artist:bea miller",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.1595238095238095,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "UTmsXsL4d23IZLyJ",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "Uj77vqQXKfPFNpzU",
+      "artist_group": "artist:peking duk",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.12333333333333334,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "mTzmauBztfETSo0w",
+      "artist_group": "artist:the blaze",
+      "genre": "electronic",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.33214285714285713,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "x34GAHtPhxEn0cxU",
+      "artist_group": "artist:bicep",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "0bk8YQWUgk7oTOJg",
+      "artist_group": "artist:vancouver sleep clinic",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "hP05XX7VvrgQwET1",
+      "artist_group": "artist:empire of the sun",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "A62MXDuwkeNt6AyH",
+      "artist_group": "artist:clmd",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.31666666666666665,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "LGZtHZOE0hYNI6JD",
+      "artist_group": "artist:korn",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ExRSnP5SYEPqKqf3",
+      "artist_group": "artist:hollywood undead",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "b2kMs5HnSQkibRpf",
+      "artist_group": "artist:joywave",
+      "genre": "electronic",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.3980952380952381,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "rL996LnHdQpm5Wz0",
+      "artist_group": "artist:pendulum",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "ksOL6QlyOpTHsM6S",
+      "artist_group": "artist:eden",
+      "genre": "electronic",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "puJFIu3Of2SFgsiu",
+      "artist_group": "artist:feed me",
+      "genre": "electronic",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.12222222222222223,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "xXPmQYlBPrFZU6h7",
+      "artist_group": "artist:neon indian",
+      "genre": "electronic",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19,
+      "relevant_candidates": 84
+    },
+    {
+      "id": "J9hGIQL3giS43Mu4",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.21111111111111108,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "LjhJfJ4nvbl0QXMX",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.03111111111111111,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "SIVIHbRfyzi9mDzP",
+      "artist_group": "artist:chris stapleton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "pL1Qnfj8IPjKrzXu",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.1875,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "9ljHD9WoNHl4rmzk",
+      "artist_group": "artist:andrew combs",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "jcV56LDi3sqXJgbl",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.11666666666666665,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "AZQpLE5mgsNAWPte",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.24285714285714283,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "wSuzadRKKaUEAOPz",
+      "artist_group": "artist:dolly parton",
+      "genre": "country",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.17619047619047618,
+      "relevant_candidates": 108
+    },
+    {
+      "id": "2FHkgbZn0ZQkM4x5",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.042222222222222223,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "EMk8hdV9zpyiy5iJ",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.10833333333333332,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mhs0vZrFAuq0WkXR",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.0919047619047619,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "n0tH4tmOB9kf0eaA",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "xtMZ9ONNjQD03fE9",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.1775,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "P7wntB3K9prI27Kh",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.8,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "iKRARYtEb7QgMfFW",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "qb7bz8swoLzCDqzs",
+      "artist_group": "artist:matu\u00ea",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19999999999999998,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "v8CxMxQM2jlfkWRQ",
+      "artist_group": "artist:2pac",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.1,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "6NFRSaGE4q9fQ41h",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "vDbAmZgGFVLzAyr4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.04857142857142857,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "2r4Aa7F27fuD5nqZ",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "hip-hop",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.17666666666666667,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "4BHY1Hg5QlrqTaJ2",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.0919047619047619,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "C6xuZ7KYA4E7kXPd",
+      "artist_group": "artist:nf",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.03333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "mi9PdVWJimc8YEPi",
+      "artist_group": "artist:j. cole",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.014285714285714285,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "icGM98vLlCPFCfeL",
+      "artist_group": "artist:lil' kim",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.13999999999999999,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "1QMAtB8I4W61p9F8",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.034722222222222224,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "MMQGBiVAdE7NSnwY",
+      "artist_group": "artist:brockhampton",
+      "genre": "hip-hop",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.07333333333333333,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "zeFkrDqTbAAfKNnN",
+      "artist_group": "artist:hollywood undead",
+      "genre": "hip-hop",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.025,
+      "relevant_candidates": 92
+    },
+    {
+      "id": "G4VU810Wqh1dlwb2",
+      "artist_group": "artist:neil diamond",
+      "genre": "rock",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.1406349206349206,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "23yY0vEsU1y1o0iA",
+      "artist_group": "artist:m\u00f6tley cr\u00fce",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "5SScP13qiwlcNs58",
+      "artist_group": "artist:the kinks",
+      "genre": "rock",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.11666666666666665,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "EWrlkIdnEFwAt2mM",
+      "artist_group": "artist:blink 182",
+      "genre": "rock",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.1733333333333333,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "JQNopUa8kG2QDbBh",
+      "artist_group": "artist:talking heads",
+      "genre": "rock",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hbcO8bNscxjj3Rkc",
+      "artist_group": "artist:interpol",
+      "genre": "rock",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.2571428571428571,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "3WzY2boz2RCGFZLK",
+      "artist_group": "artist:lauryn hill",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "9Fcf7Zm9jWEvUalE",
+      "artist_group": "artist:jackie wilson",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.25,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "vpctu5DXKPS5X9OF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.0125,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "ZLW9m5VzdWPN3EuF",
+      "artist_group": "artist:the jackson 5",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.2,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "AtVf0xx3Yy3EAsYk",
+      "artist_group": "artist:sia",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.016666666666666666,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "Vw8C6ZEenKt00FS4",
+      "artist_group": "artist:kendrick lamar",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.11666666666666665,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "mTHU4LSWbDZFyHBR",
+      "artist_group": "artist:eddie floyd",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.15,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "TEcJUi9snd89gq3h",
+      "artist_group": "artist:prep",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "lM9NRKngmBA40jXN",
+      "artist_group": "artist:barry white",
+      "genre": "rnb-soul",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.065,
+      "relevant_candidates": 102
+    },
+    {
+      "id": "qz1O9FCKIGHYutNJ",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.4980952380952381,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "BhE4sV3hBP4fWRIh",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.0,
+      "ap_at_10": 0.0,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "AQB88LaysVOVlMxc",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.24,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "ZkL9ypiWw4QaXILO",
+      "artist_group": "artist:norah jones",
+      "genre": "jazz",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.25666666666666665,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "gPEXDeJxwSOnPRWs",
+      "artist_group": "artist:perry como",
+      "genre": "jazz",
+      "precision_at_5": 1.0,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.5857142857142857,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "lZLoqJi4I1n6M8rh",
+      "artist_group": "artist:madlib",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "pFM1oc4OMDYNIMiC",
+      "artist_group": "artist:shirley bassey",
+      "genre": "jazz",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.12333333333333334,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "4DMrJDFiI7zMRkFt",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.5,
+      "ap_at_10": 0.2726984126984127,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "hoGHoQ0xcj91WLpO",
+      "artist_group": "artist:tony bennett",
+      "genre": "jazz",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.6,
+      "ap_at_10": 0.4530952380952381,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "y6LbAxfPgY0PI3cV",
+      "artist_group": "artist:michel legrand",
+      "genre": "jazz",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.075,
+      "relevant_candidates": 104
+    },
+    {
+      "id": "APKvNoWBAkt74yXP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.09619047619047619,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "gDAKRVu7nPRHMKOC",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.13583333333333333,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lYYaBzvALQ0ZNcsR",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.11666666666666665,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "p20BlZEf11GOTrqP",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.1,
+      "ap_at_10": 0.02,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "lJyLZwupjrRQ6Ip3",
+      "artist_group": "artist:iron maiden",
+      "genre": "metal",
+      "precision_at_5": 0.0,
+      "precision_at_10": 0.2,
+      "ap_at_10": 0.039285714285714285,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "jUrvW369Ve2l0BLi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.21714285714285714,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "v8k67gB0EFLolQjQ",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.6708730158730158,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "ZqydFxq4jKqa4lJi",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.6,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.27666666666666667,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "EZ9BTCw4STBWvPJ4",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.22999999999999998,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "GscFlybDiRtAda8X",
+      "artist_group": "artist:slipknot",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.355,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "Xkx0xgFLulIXnmnJ",
+      "artist_group": "artist:cradle of filth",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.4,
+      "ap_at_10": 0.27380952380952384,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "C8yCJGkFox1OPXb9",
+      "artist_group": "artist:dream theater",
+      "genre": "metal",
+      "precision_at_5": 0.8,
+      "precision_at_10": 0.8,
+      "ap_at_10": 0.7161111111111111,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "xRoBaPhc0eKJJJuN",
+      "artist_group": "artist:opeth",
+      "genre": "metal",
+      "precision_at_5": 0.2,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.08666666666666667,
+      "relevant_candidates": 101
+    },
+    {
+      "id": "HFlSLHdjEjzkDJgu",
+      "artist_group": "artist:korn",
+      "genre": "metal",
+      "precision_at_5": 0.4,
+      "precision_at_10": 0.3,
+      "ap_at_10": 0.19285714285714287,
+      "relevant_candidates": 101
+    }
+  ]
+}

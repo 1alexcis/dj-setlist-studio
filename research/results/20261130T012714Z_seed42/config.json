@@ -1,0 +1,43 @@
+{
+  "seed": 42,
+  "epochs": 30,
+  "batch_size": 32,
+  "learning_rate": 0.0003,
+  "weight_decay": 0.0001,
+  "temperature": 0.2,
+  "training_crop_seconds": 5,
+  "sample_rate": 16000,
+  "evaluation_crops": "three evenly spaced crops; mean of normalized encoder outputs",
+  "validation_interval_epochs": 5,
+  "checkpoint_selection": "maximum validation weak-genre mAP@10",
+  "device": "cpu",
+  "genre_labels_used_for_contrastive_training": false,
+  "metadata_features_used": false,
+  "augmentation": "independent time crops, per-crop DC removal/RMS scaling, gain 0.5\u20131.0, Gaussian noise std 0.003; no pitch/time shifts",
+  "git_commit": "a594457b3f5507c3bbfa15c2d5501f24d59eadf6",
+  "git_worktree_dirty": true,
+  "code_sha256": {
+    "audio_ml.py": "3f15b994a8d83df09d25ca7e5c81abc2a22e2a6b14eb25f85a4af56ae283c6ee",
+    "contrastive.py": "502be1684f85fabf3fce2ebd68ab573407f64eb150cd687a941303534ea31832",
+    "run_experiment.py": "9a5e848c1edd90ea10e0cff2b6f0d9065281afa6acdaefae183fddae7d6acdca"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "soundfile": "0.14.0",
+    "librosa": "1.0.1",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "python": "3.13.7",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
+  "tracks": 1000,
+  "feature_dimensions": 232,
+  "split_counts": {
+    "train": 800,
+    "test": 95,
+    "validation": 105
+  }
+}

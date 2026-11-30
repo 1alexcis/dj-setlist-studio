@@ -118,6 +118,7 @@ def main():
     parser.add_argument("--workers", type=int, default=8)
     parser.add_argument("--raw", type=Path, default=Path("research/data/raw/music4all"))
     parser.add_argument("--output", type=Path, default=Path("research/data/music4all"))
+    parser.add_argument("--snapshot", type=Path, help="Reproduce a frozen cohort of IDs, audio hashes, and partitions")
     args = parser.parse_args()
     args.raw.mkdir(parents=True, exist_ok=True)
     args.output.mkdir(parents=True, exist_ok=True)
@@ -132,7 +133,26 @@ def main():
     write_jsonl(args.output / "catalog.jsonl", ({**row, "audio_available_in_mirror": row["id"] in available} for row in catalog))
     exclusions_path = args.output / "quality_exclusions.json"
     exclusions = json.loads(exclusions_path.read_text()) if exclusions_path.exists() else {}
-    selected = select_pilot([row for row in catalog if row["id"] not in exclusions], index, args.count)
+    snapshot = json.loads(args.snapshot.read_text()) if args.snapshot else None
+    if snapshot:
+        if snapshot["metadata_revision"] != METADATA_REVISION or snapshot["audio_revision"] != AUDIO_REVISION:
+            raise ValueError("Snapshot and collector source revisions differ")
+        by_id = {row["id"]: row for row in catalog}
+        audio_by_id = {Path(item["path"]).stem: item for item in index}
+        records = snapshot["records"]
+        if len({row["id"] for row in records}) != len(records):
+            raise ValueError("Duplicate IDs in frozen snapshot")
+        selected = []
+        for record in records:
+            row = by_id[record["id"]]
+            remote = audio_by_id[record["id"]]
+            if remote.get("lfs", {}).get("oid") != record["audio_sha256"]:
+                raise ValueError(f"Frozen audio hash mismatch: {record['id']}")
+            selected.append({**row, "sampling_genre": record["sampling_genre"], "remote_audio": remote})
+        args.count = len(selected)
+        exclusions.update(snapshot.get("quality_exclusions", {}))
+    else:
+        selected = select_pilot([row for row in catalog if row["id"] not in exclusions], index, args.count)
     write_jsonl(args.output / "selected.jsonl", selected)
     print(f"Catalog: {len(catalog)}; mirror audio: {len(available)}; selected: {len(selected)}", flush=True)
     rows, failures = [], []
@@ -148,6 +168,10 @@ def main():
                 print(f"Processed {completed}/{len(selected)}; valid {len(rows)}; failures {len(failures)}", flush=True)
     rows.sort(key=lambda row: (list(GENRES).index(row["sampling_genre"]), -(row["historical_popularity"] or 0), row["id"]))
     rows = assign_splits(rows)
+    if snapshot:
+        expected = {row["id"]: row["split"] for row in snapshot["records"]}
+        if any(row["split"] != expected[row["id"]] for row in rows):
+            raise ValueError("Recomputed partitions differ from frozen snapshot")
     write_jsonl(args.output / "pilot.jsonl", rows)
     for split in ("train", "validation", "test"):
         # Training inputs intentionally exclude Spotify-derived metadata.
