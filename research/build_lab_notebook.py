@@ -359,6 +359,45 @@ if pretrained_pointer.exists():
     display(Image(filename=str(PRETRAINED / "figures/10_pretrained_reference.png")))
 else:
     print("Optional benchmark: install requirements-pretrained.txt, then run research/benchmark_pretrained.py --download.")''')
+    md('''## 12. Model improvements and live browser demo
+
+The next experiment tests a longer temporal receptive field, mean/std pooling,
+and optional teacher supervision. The original waveform frontend has a local
+receptive field of about 0.30 seconds. Four residual dilated layers extend it to
+about 4.14 seconds before pooling. One student uses only the contrastive objective.
+The other also aligns with a train-centered frozen PANNs embedding, using
+`NT-Xent + 3 × cosine distillation loss`. That student inherits external teacher
+supervision and is not purely self-supervised.
+
+The fixed eight-candidate comparison also tests train-only centering/PCA and
+fixed-weight fusion of pretrained and handcrafted representations. All fitting
+uses 800 training songs. The 105 validation songs select checkpoints and the
+served model. Original test songs remain excluded. These are exploratory,
+selection-biased development measurements and require independent follow-up.
+
+The browser demo uses real local song files and cached model vectors. Launch
+**Start Sound Lab.command** at the repository root, or run
+`bash scripts/start_live_demo.sh`. It supports library search, audio playback,
+local file input, artist exclusion, and seven model choices. Its full 905-song
+search index differs from the 800-song gallery used in the reports.
+''')
+    code('''improvement_pointer = ROOT / "research/results/improvement_latest.json"
+if improvement_pointer.exists():
+    IMPROVEMENTS = ROOT / json.loads(improvement_pointer.read_text())["report"]
+    improvements = json.loads((IMPROVEMENTS / "metrics.json").read_text())
+    improvement_config = json.loads((IMPROVEMENTS / "config.json").read_text())
+    print("Selected demo model:", improvements["selected"])
+    print("Original test evaluated:", improvement_config["test_evaluated"])
+    lines = ["| Model | Development P@10 | Development mAP@10 |", "|---|---:|---:|"]
+    for name, score in improvements["validation"].items():
+        lines.append(f"| {name} | {score['precision_at_10']:.3f} | {score['map_at_10']:.3f} |")
+    display(Markdown("\\n".join(lines)))
+    for filename in ("11_model_improvements.png", "12_context_training.png"):
+        display(Image(filename=str(IMPROVEMENTS / "figures" / filename)))
+    display(Markdown((IMPROVEMENTS / "presentation_notes.md").read_text()))
+    print("Live demo: http://127.0.0.1:8879 (start the local launcher first)")
+else:
+    print("Run research/improve_models.py to reproduce the additional development experiment.")''')
     md('''## Session verification
 
 This test record includes the additional representation, beat-window, and listening

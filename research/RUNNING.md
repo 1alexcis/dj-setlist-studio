@@ -78,6 +78,21 @@ have been invented or filled automatically.
 
 ## Development models and musical analysis
 
+For the later contextual CNN, teacher-student, and train-fitted embedding
+experiments, run `.venv/bin/python research/improve_models.py --epochs 30` after
+the earlier development and pretrained benchmarks. It preserves those runs and
+the archived test, writing separate `improvement_latest.json` pointers. Query the
+new results with `--model improved`, `--model context_scratch`, or
+`--model context_distilled` (up to 12 results). Notebook section 12 records the
+experiment and its limitations. The student teacher uses external supervised
+pretraining, while the contextual contrastive-only encoder does not use genre
+labels in its training objective.
+
+The local browser app launches with `bash scripts/start_live_demo.sh`; see
+`docs/live-demo/README.md` for usage and verification. It serves saved vectors
+for library queries and actual model inference for file inputs. It does not
+perform training during the demo.
+
 The archived test results remain unchanged. The follow-up experiment adds two
 30-epoch CNN training seeds, feature ablations, PCA whitening, a supervised genre
 control, feature/CNN fusion, and cross-section song matching. It uses the 800

@@ -2,6 +2,11 @@
 
 ## Data science workspace — start here
 
+**Live browser demo:** double-click **Start Sound Lab.command** or run
+`bash scripts/start_live_demo.sh`. Open <http://127.0.0.1:8879> to search real
+songs, play clips, upload local audio, and compare seven actual model variants.
+See [the live demo guide](docs/live-demo/README.md). This runs entirely locally.
+
 **For the presentation:** start with [the presenter guide](presentation/README.md)
 and [PRESENTATION_DEMO.ipynb](PRESENTATION_DEMO.ipynb). The kit includes editable
 slides, speaker notes, a working offline demo, evidence links, and likely Q&A.

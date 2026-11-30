@@ -1,0 +1,113 @@
+{
+  "run_id": "20261130T234020Z_improvements",
+  "selected": "centered_hc_50",
+  "validation": {
+    "previous_hybrid": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.33904761904761904,
+      "precision_at_10": 0.3342857142857143,
+      "map_at_10": 0.21331972789115647,
+      "precision_at_10_ci95": [
+        0.27979848130841123,
+        0.39346192085901766
+      ]
+    },
+    "pretrained_raw": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.40571428571428575,
+      "precision_at_10": 0.38857142857142857,
+      "map_at_10": 0.2769077853363568,
+      "precision_at_10_ci95": [
+        0.3222837212828873,
+        0.45900937500000005
+      ]
+    },
+    "pretrained_centered": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.4247619047619048,
+      "precision_at_10": 0.40476190476190477,
+      "map_at_10": 0.29639002267573694,
+      "precision_at_10_ci95": [
+        0.336446474086661,
+        0.47765983267919854
+      ]
+    },
+    "pretrained_pca64": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.36761904761904757,
+      "precision_at_10": 0.34380952380952384,
+      "map_at_10": 0.23523431594860167,
+      "precision_at_10_ci95": [
+        0.28348649129043724,
+        0.4085129261038664
+      ]
+    },
+    "centered_hc_50": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.4171428571428571,
+      "precision_at_10": 0.4171428571428571,
+      "map_at_10": 0.29960846560846566,
+      "precision_at_10_ci95": [
+        0.3478885493591375,
+        0.4844585264352596
+      ]
+    },
+    "centered_hc_75": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.41904761904761906,
+      "precision_at_10": 0.4038095238095238,
+      "map_at_10": 0.2978356009070295,
+      "precision_at_10_ci95": [
+        0.33716566219102834,
+        0.4720229166666666
+      ]
+    },
+    "context_scratch": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.30095238095238097,
+      "precision_at_10": 0.30952380952380953,
+      "map_at_10": 0.19344331065759635,
+      "precision_at_10_ci95": [
+        0.25881928733031684,
+        0.3647218986604541
+      ]
+    },
+    "context_distilled": {
+      "queries": 105,
+      "gallery": 800,
+      "queries_without_relevant_candidates": 0,
+      "precision_at_5": 0.29904761904761906,
+      "precision_at_10": 0.3133333333333333,
+      "map_at_10": 0.19588851095993956,
+      "precision_at_10_ci95": [
+        0.2571106821106821,
+        0.369175189560924
+      ]
+    }
+  },
+  "best_epochs": {
+    "context_scratch": 30,
+    "context_distilled": 30
+  },
+  "elapsed_seconds": 536.2686087910552,
+  "limitations": [
+    "Development-only selected scores, not an independent test or listener validation.",
+    "Only one seed for the new architecture and distilled student.",
+    "External teacher uses supervised pretraining and unknown recording overlap.",
+    "No source metadata enters the student encoder; noisy genre labels select checkpoints."
+  ]
+}

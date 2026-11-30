@@ -17,8 +17,27 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def query(song=None, artist=None, audio=None, model="baseline", k=5, exclude_artist=False, run=None):
-    if model not in ("baseline", "cnn", "hybrid", "pretrained") or k < 1 or (song is None) == (audio is None):
+    if model not in ("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled") or k < 1 or (song is None) == (audio is None):
         raise ValueError("Choose exactly one song/audio, a supported model, and positive k")
+    if model in ("improved", "context_scratch", "context_distilled"):
+        from demo_engine import DemoEngine
+        engine = DemoEngine()
+        if model not in engine.models:
+            raise FileNotFoundError("Run research/improve_models.py to build the new models first")
+        if run is not None:
+            raise ValueError("The new model routes use improvement_latest.json; omit --run")
+        if audio is not None:
+            result = engine.recommend(model=model, samples=read_audio(audio), audio_hash=hashlib.sha256(Path(audio).read_bytes()).hexdigest(), k=k)
+            selected = str(audio)
+        else:
+            exact = [row for row in engine.rows if (row["id"] == song or row["title"].casefold() == song.casefold()) and (not artist or artist.casefold() in row["artist"].casefold())]
+            matches = exact or [row for row in engine.rows if song.casefold() in row["title"].casefold() and (not artist or artist.casefold() in row["artist"].casefold())]
+            if len(matches) != 1:
+                raise ValueError(f"Expected one development-library song; found {len(matches)}. Add artist or use an ID.")
+            result = engine.recommend(model=model, track_id=matches[0]["id"], exclude_artist=exclude_artist, k=k)
+            selected = {key: result["query"][key] for key in ("id", "artist", "title")}
+        return {"model": model, "query": selected, "score_note": result["score_note"],
+                "matches": [{"id": row["id"], "artist": row["artist"], "title": row["title"], "source_genres": row["genres"], "cosine_similarity": row["score"]} for row in result["matches"]]}
     if model == "pretrained":
         return query_pretrained(song, artist, audio, k, exclude_artist, run)
     if model == "hybrid":
@@ -137,7 +156,7 @@ if __name__ == "__main__":
     selector.add_argument("--song")
     selector.add_argument("--audio", type=Path)
     parser.add_argument("--artist")
-    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid", "pretrained"), default="baseline")
+    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled"), default="baseline")
     parser.add_argument("--k", type=int, default=5)
     parser.add_argument("--exclude-artist", action="store_true")
     parser.add_argument("--run", type=Path)

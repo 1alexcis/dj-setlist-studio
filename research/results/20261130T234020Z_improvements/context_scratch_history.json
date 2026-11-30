@@ -1,0 +1,242 @@
+[
+  {
+    "epoch": 1,
+    "loss": 3.891939039230347,
+    "contrastive_loss": 3.891939039230347,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.09946938775510206,
+    "seconds": 5.2415847920347005
+  },
+  {
+    "epoch": 2,
+    "loss": 3.495364255905151,
+    "contrastive_loss": 3.495364255905151,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.326645125169307
+  },
+  {
+    "epoch": 3,
+    "loss": 3.078778123855591,
+    "contrastive_loss": 3.078778123855591,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.500792708946392
+  },
+  {
+    "epoch": 4,
+    "loss": 2.8551893615722657,
+    "contrastive_loss": 2.8551893615722657,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.292359709041193
+  },
+  {
+    "epoch": 5,
+    "loss": 2.647380313873291,
+    "contrastive_loss": 2.647380313873291,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.13701171579743007,
+    "seconds": 5.325231875060126
+  },
+  {
+    "epoch": 6,
+    "loss": 2.5747049713134764,
+    "contrastive_loss": 2.5747049713134764,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.775681541999802
+  },
+  {
+    "epoch": 7,
+    "loss": 2.5632614135742187,
+    "contrastive_loss": 2.5632614135742187,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.635047124931589
+  },
+  {
+    "epoch": 8,
+    "loss": 2.442339925765991,
+    "contrastive_loss": 2.442339925765991,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.592885708902031
+  },
+  {
+    "epoch": 9,
+    "loss": 2.3160013437271116,
+    "contrastive_loss": 2.3160013437271116,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.091926500201225
+  },
+  {
+    "epoch": 10,
+    "loss": 2.2882895994186403,
+    "contrastive_loss": 2.2882895994186403,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.1578730158730159,
+    "seconds": 5.092847374966368
+  },
+  {
+    "epoch": 11,
+    "loss": 2.3664573431015015,
+    "contrastive_loss": 2.3664573431015015,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.163545333780348
+  },
+  {
+    "epoch": 12,
+    "loss": 2.1997498655319214,
+    "contrastive_loss": 2.1997498655319214,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.059767625061795
+  },
+  {
+    "epoch": 13,
+    "loss": 2.0698267364501954,
+    "contrastive_loss": 2.0698267364501954,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.208149750018492
+  },
+  {
+    "epoch": 14,
+    "loss": 2.052450704574585,
+    "contrastive_loss": 2.052450704574585,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.0304618331138045
+  },
+  {
+    "epoch": 15,
+    "loss": 2.098474941253662,
+    "contrastive_loss": 2.098474941253662,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.1680684051398337,
+    "seconds": 5.117022167192772
+  },
+  {
+    "epoch": 16,
+    "loss": 2.006110820770264,
+    "contrastive_loss": 2.006110820770264,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.207894082879648
+  },
+  {
+    "epoch": 17,
+    "loss": 1.9374745559692383,
+    "contrastive_loss": 1.9374745559692383,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.33823895896785
+  },
+  {
+    "epoch": 18,
+    "loss": 1.9880798435211182,
+    "contrastive_loss": 1.9880798435211182,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.213066208176315
+  },
+  {
+    "epoch": 19,
+    "loss": 1.852869644165039,
+    "contrastive_loss": 1.852869644165039,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.351736125070602
+  },
+  {
+    "epoch": 20,
+    "loss": 1.8882179403305053,
+    "contrastive_loss": 1.8882179403305053,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.17719690098261526,
+    "seconds": 5.210019499994814
+  },
+  {
+    "epoch": 21,
+    "loss": 1.8886484003067017,
+    "contrastive_loss": 1.8886484003067017,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.241247625090182
+  },
+  {
+    "epoch": 22,
+    "loss": 1.829943799972534,
+    "contrastive_loss": 1.829943799972534,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.0933753750287
+  },
+  {
+    "epoch": 23,
+    "loss": 1.8665005779266357,
+    "contrastive_loss": 1.8665005779266357,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.096841542050242
+  },
+  {
+    "epoch": 24,
+    "loss": 1.7836130571365356,
+    "contrastive_loss": 1.7836130571365356,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.123455916997045
+  },
+  {
+    "epoch": 25,
+    "loss": 1.8124971580505371,
+    "contrastive_loss": 1.8124971580505371,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.18708087679516253,
+    "seconds": 5.075868832878768
+  },
+  {
+    "epoch": 26,
+    "loss": 1.7323276948928834,
+    "contrastive_loss": 1.7323276948928834,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.121054083108902
+  },
+  {
+    "epoch": 27,
+    "loss": 1.7569346570968627,
+    "contrastive_loss": 1.7569346570968627,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.173549999948591
+  },
+  {
+    "epoch": 28,
+    "loss": 1.7577196407318114,
+    "contrastive_loss": 1.7577196407318114,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.194924375042319
+  },
+  {
+    "epoch": 29,
+    "loss": 1.7134386682510376,
+    "contrastive_loss": 1.7134386682510376,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": null,
+    "seconds": 5.267313542077318
+  },
+  {
+    "epoch": 30,
+    "loss": 1.6792960929870606,
+    "contrastive_loss": 1.6792960929870606,
+    "distillation_loss": 0.0,
+    "validation_map_at_10": 0.19344331065759635,
+    "seconds": 5.428539459127933
+  }
+]

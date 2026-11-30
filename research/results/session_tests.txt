@@ -4,9 +4,13 @@ test_resampling_crop_is_reproducible_and_preserves_pitch (test_audio_views.Audio
 test_short_audio_is_flagged_as_padded_and_silence_rejected (test_audio_views.AudioViewTests.test_short_audio_is_flagged_as_padded_and_silence_rejected) ... ok
 test_export_preserves_selected_pcm_and_does_not_overwrite (test_catalog.SegmentExportTests.test_export_preserves_selected_pcm_and_does_not_overwrite) ... ok
 test_insufficient_beats_do_not_generate_fake_segment (test_catalog.SegmentExportTests.test_insufficient_beats_do_not_generate_fake_segment) ... ok
+test_embedding_transform_roundtrip_and_train_only_mean (test_context_encoder.ContextTests.test_embedding_transform_roundtrip_and_train_only_mean) ... ok
+test_student_gradients_and_teacher_detachment (test_context_encoder.ContextTests.test_student_gradients_and_teacher_detachment) ... ok
 test_bad_and_duplicate_votes_rejected (test_listening_study.ListeningTests.test_bad_and_duplicate_votes_rejected) ... ok
 test_blind_arm_mapping_and_pair_differences (test_listening_study.ListeningTests.test_blind_arm_mapping_and_pair_differences) ... ok
 test_empty_ratings_do_not_become_results (test_listening_study.ListeningTests.test_empty_ratings_do_not_become_results) ... ok
+test_browser_seeking_and_suffix_ranges (test_live_demo.AudioRangeTests.test_browser_seeking_and_suffix_ranges) ... ok
+test_invalid_or_multirange_requests_rejected (test_live_demo.AudioRangeTests.test_invalid_or_multirange_requests_rejected) ... ok
 test_encoder_trains_and_checkpoint_roundtrips (test_models.ContrastiveTests.test_encoder_trains_and_checkpoint_roundtrips) ... ok
 test_positive_pairs_outperform_misaligned_pairs (test_models.ContrastiveTests.test_positive_pairs_outperform_misaligned_pairs) ... ok
 test_ap_and_precision_use_correct_denominators (test_models.RetrievalTests.test_ap_and_precision_use_correct_denominators) ... ok
@@ -33,6 +37,6 @@ test_fusion_is_weighted_cosine_sum (test_representations.RepresentationTests.tes
 test_train_only_transform_and_roundtrip (test_representations.RepresentationTests.test_train_only_transform_and_roundtrip) ... ok
 
 ----------------------------------------------------------------------
-Ran 33 tests in 0.935s
+Ran 37 tests in 0.764s
 
 OK

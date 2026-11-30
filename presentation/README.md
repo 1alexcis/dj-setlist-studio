@@ -2,6 +2,13 @@
 
 ## Open these first
 
+**New local browser option:** double-click **Start Sound Lab.command** at the
+repository root, then use <http://127.0.0.1:8879>. It adds song search, playback,
+audio uploads, and model comparisons by switching the selector.
+See [the live demo guide](../docs/live-demo/README.md). The slide deck and short
+notebook below preserve the earlier presentation checkpoint. New experiments
+appear separately in lab-notebook section 12.
+
 1. **[music-similarity-presentation.pptx](output/music-similarity-presentation.pptx)**: editable offline slides with speaker notes.
    The saved live deck is also available in this chat. There are 14 main slides
    and four optional technical backup slides.

@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "songs": 905,
+  "models": {
+    "baseline": {
+      "seconds": 0.0066,
+      "matches": 6
+    },
+    "cnn": {
+      "seconds": 0.0018,
+      "matches": 6
+    },
+    "hybrid": {
+      "seconds": 0.0015,
+      "matches": 6
+    },
+    "pretrained": {
+      "seconds": 0.0017,
+      "matches": 6
+    },
+    "improved": {
+      "seconds": 0.002,
+      "matches": 6
+    },
+    "context_scratch": {
+      "seconds": 0.0017,
+      "matches": 6
+    },
+    "context_distilled": {
+      "seconds": 0.0017,
+      "matches": 6
+    }
+  },
+  "checks": {
+    "library_search": true,
+    "same_song_excluded": true,
+    "artist_filter": true,
+    "audio_byte_ranges": true,
+    "real_file_upload_inference": true,
+    "uploaded_audio_playback": true,
+    "malformed_upload_rejected": true,
+    "unknown_paths_rejected": true
+  },
+  "default_upload_model": "improved",
+  "upload_seconds": 1.281,
+  "note": "Local functional verification, not a listener study or model-quality benchmark."
+}

@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sound Lab · DJ Setlist Studio</title><link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/" aria-label="DJ Setlist Studio home"><span class="brand-mark" aria-hidden="true">≋</span><span>DJ Setlist Studio <span class="brand-separator">/</span> <strong>Sound Lab</strong></span></a><span class="local-status"><span></span> Running on your Mac</span></header>
+  <main>
+    <section class="intro"><div><p class="eyebrow">REAL SONGS. AUDIO-BASED DISCOVERY.</p><h1>Follow the sound.</h1><p class="intro-copy">Start with a song you know. Find what sounds related.</p></div><div class="library-stats"><strong id="song-count">—</strong><span>song excerpts<br>across <b id="genre-count">8</b> genres</span></div></section>
+    <div id="alert" class="alert" role="alert" hidden></div>
+    <div class="workspace">
+      <aside class="library-panel" aria-label="Song library">
+        <div class="panel-heading"><h2>Your starting point</h2><span class="small-label">THE LIBRARY</span></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search a song or artist" aria-label="Search a song or artist" autocomplete="off"></label>
+        <label class="sr-only" for="genre">Filter by genre</label><select id="genre"><option value="">All genres</option></select>
+        <div class="library-meta"><span id="library-total">Loading library…</span><button id="clear-search" class="text-button" hidden>Clear</button></div>
+        <div id="library" class="song-list" aria-live="polite"></div>
+        <div class="upload-area"><span class="upload-icon" aria-hidden="true">↑</span><h3>Bring your own sound</h3><p>Try a clip from your music collection.</p><label class="upload-button" for="upload">Choose an audio file</label><input id="upload" type="file" accept=".wav,.flac,.mp3,.m4a,.ogg" class="sr-only"><small>WAV, FLAC, MP3, M4A, OGG · up to 25 MB<br>Files stay on your Mac during this session.</small></div>
+      </aside>
+      <section class="discovery-panel" aria-label="Audio similarity discovery">
+        <section id="query-card" class="query-card" aria-label="Selected song"><p class="eyebrow">NOW EXPLORING</p><div id="query-content"><h2>Pick a song to begin</h2><p>Choose from the library or try your own audio.</p></div><div id="waveform" class="waveform" aria-hidden="true"></div><div id="query-player"></div></section>
+        <div class="discovery-controls"><div class="model-control"><label for="model">Find matches with</label><select id="model" aria-label="Retrieval model"></select><p id="model-note"></p></div><label class="checkbox"><input id="exclude-artist" type="checkbox" checked><span>Explore other artists</span></label></div>
+        <div class="results-heading"><div><p class="eyebrow">EXPLORE THE CONNECTIONS</p><h2>Sounds to try next</h2></div><span id="result-status" role="status" aria-live="polite">Select a song</span></div>
+        <div id="results" class="results"><div class="empty"><span aria-hidden="true">♫</span><h3>A different route through your music</h3><p>Your matches will appear here, ready to play.</p></div></div>
+        <p id="score-note" class="score-note">Similarity scores help order the results. Your ears decide what works.</p>
+      </section>
+    </div>
+    <details class="about"><summary>What is this demo measuring?</summary><div><p>This research demo compares audio representations from real, short song excerpts. It excludes the original test songs from its searchable library. Library suggestions use the full development library, while quantitative reports use an 800-song training gallery.</p><p>Cosine similarity is a ranking score, not a confidence percentage or a human similarity rating. Genres are broad historical source tags. Tempo and key are uncertain estimates for the excerpt. The pretrained reference and teacher-trained student use external supervised pretraining with unknown source overlap.</p><p>Song excerpts, uploads, and models remain on this computer. Uploads are temporary for this demo session. The older setlist-planning prototype is a separate app.</p><div id="run-info"></div></div></details>
+    <footer><span>DJ Setlist Studio · Music Similarity Through Audio Representation Learning</span><span>Listen, compare, discover.</span></footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>

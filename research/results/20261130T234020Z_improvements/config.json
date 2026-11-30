@@ -1,0 +1,47 @@
+{
+  "run_id": "20261130T234020Z_improvements",
+  "epochs": 30,
+  "seed": 42,
+  "test_evaluated": false,
+  "training_recordings": 800,
+  "validation_recordings": 105,
+  "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
+  "development_manifest_sha256": "f5ff7da47c8e73f22bb35fedc5deda54770919ec8629ffcb173db3a70c145a24",
+  "architecture": "Original waveform frontend plus four residual dilated temporal convolutions (1,2,4,8), mean/std pooling, 128-D encoder, 64-D contrastive head",
+  "context_receptive_field_samples": 66272,
+  "context_receptive_field_seconds": 4.142,
+  "original_receptive_field_samples": 4832,
+  "original_receptive_field_seconds": 0.302,
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.0001,
+    "batch_size": 32,
+    "temperature": 0.2,
+    "distilled_loss": "NT-Xent + 3 * mean cosine distance to a detached centered frozen PANNs full-recording embedding; no manual genre training labels"
+  },
+  "teacher_origin": "External supervised AudioSet pretraining, possible source overlap unknown; student is not purely self-supervised",
+  "selection": "Maximum validation weak-genre mAP@10; fixed candidate set below. No original test inference or labels.",
+  "candidates": [
+    "previous_hybrid",
+    "pretrained_raw",
+    "pretrained_centered",
+    "pretrained_pca64",
+    "centered_hc_50",
+    "centered_hc_75",
+    "context_scratch",
+    "context_distilled"
+  ],
+  "source_runs": {
+    "original": "research/runs/20261130T012714Z_seed42",
+    "development": "research/runs/20261130T013843Z_development",
+    "pretrained": "research/runs/20261130T092849Z_pretrained"
+  },
+  "git_commit": "8964b5060504216294972d519e3ee8c63f117483",
+  "code_sha256": {
+    "context_encoder.py": "7280d66057f94409aaa73e6357247a90f424fcc6da16a2afa311d926e56e9818",
+    "improve_models.py": "47e9239aa4625d8cbc5348e89e608b1a78aab8f037b7e404a92786b7457534c4",
+    "audio_ml.py": "3f15b994a8d83df09d25ca7e5c81abc2a22e2a6b14eb25f85a4af56ae283c6ee",
+    "contrastive.py": "502be1684f85fabf3fce2ebd68ab573407f64eb150cd687a941303534ea31832"
+  }
+}

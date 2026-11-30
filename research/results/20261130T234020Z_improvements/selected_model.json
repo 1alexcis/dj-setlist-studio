@@ -1,0 +1,5 @@
+{
+  "name": "centered_hc_50",
+  "type": "pretrained_feature_fusion",
+  "feature_weight": 0.5
+}
