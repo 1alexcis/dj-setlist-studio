@@ -1,0 +1,452 @@
+{
+  "run_id": "20261130T092849Z_pretrained",
+  "validation": {
+    "queries": 105,
+    "gallery": 800,
+    "queries_without_relevant_candidates": 0,
+    "precision_at_5": 0.40571428571428575,
+    "precision_at_10": 0.38857142857142857,
+    "map_at_10": 0.2769077853363568,
+    "precision_at_10_ci95": [
+      0.3222837212828873,
+      0.45900937500000005
+    ]
+  },
+  "identification": {
+    "queries": 105,
+    "gallery": 105,
+    "recall_at_1": 0.4666666666666667,
+    "recall_at_5": 0.6095238095238096,
+    "median_rank": 2.0,
+    "mean_reciprocal_rank": 0.5435429219222518,
+    "per_query": [
+      {
+        "id": "mxcI8QOSACRP0d7K",
+        "rank": 21
+      },
+      {
+        "id": "aByqyu8ECMuUpzBI",
+        "rank": 3
+      },
+      {
+        "id": "T4WHHoJbkSWv815L",
+        "rank": 3
+      },
+      {
+        "id": "iSV5fFNg855T2MsH",
+        "rank": 33
+      },
+      {
+        "id": "1he9q2WXaoQBBhxf",
+        "rank": 6
+      },
+      {
+        "id": "HhR8lZuVIGJFzWJU",
+        "rank": 1
+      },
+      {
+        "id": "6q82iduttMTsOFW9",
+        "rank": 1
+      },
+      {
+        "id": "786hAYhN55bOKUdC",
+        "rank": 38
+      },
+      {
+        "id": "aFftXOO19z6W9qT9",
+        "rank": 1
+      },
+      {
+        "id": "MGJyRiJKYOQ0DouB",
+        "rank": 1
+      },
+      {
+        "id": "uP7YnupxzPc2Zc1x",
+        "rank": 11
+      },
+      {
+        "id": "T1oA2ELFhMpLH3sC",
+        "rank": 1
+      },
+      {
+        "id": "mx2xyN8PtcCbQEg3",
+        "rank": 1
+      },
+      {
+        "id": "nAEznd0cnSbfTKfb",
+        "rank": 33
+      },
+      {
+        "id": "SZI6pFbowlUQvZ2r",
+        "rank": 9
+      },
+      {
+        "id": "wmQAeNc7epXlaAzB",
+        "rank": 1
+      },
+      {
+        "id": "SxEQYkZ0ZAreDrng",
+        "rank": 20
+      },
+      {
+        "id": "1482T1UBLuh6Fg3K",
+        "rank": 6
+      },
+      {
+        "id": "jFUXPIPLKATy1MMg",
+        "rank": 2
+      },
+      {
+        "id": "CoaIJubOumUAwBdU",
+        "rank": 60
+      },
+      {
+        "id": "i9VU3HjsLHEVcM3T",
+        "rank": 1
+      },
+      {
+        "id": "j511ou6XIEaFV2Ol",
+        "rank": 1
+      },
+      {
+        "id": "flZSkamgHdeoqUg0",
+        "rank": 1
+      },
+      {
+        "id": "AZBVWao2R74fCGIs",
+        "rank": 1
+      },
+      {
+        "id": "DrY41Ts1NFimQ7SQ",
+        "rank": 1
+      },
+      {
+        "id": "gZskIJmTRh1Y7am4",
+        "rank": 1
+      },
+      {
+        "id": "GBLhyyFqvCmIN5sR",
+        "rank": 77
+      },
+      {
+        "id": "NNH9ImbH7f6jsdl0",
+        "rank": 3
+      },
+      {
+        "id": "oAEkNb12JmGgVEwH",
+        "rank": 1
+      },
+      {
+        "id": "qAoQssEPycUJUW0q",
+        "rank": 2
+      },
+      {
+        "id": "zxyUpuihg9yw7Y3u",
+        "rank": 1
+      },
+      {
+        "id": "7G9IqL1VPeEgmpC0",
+        "rank": 44
+      },
+      {
+        "id": "zxnP37GR45qisBes",
+        "rank": 41
+      },
+      {
+        "id": "5kY5oeOS1BHST1B5",
+        "rank": 51
+      },
+      {
+        "id": "28P8jEHLZY3lBXJn",
+        "rank": 24
+      },
+      {
+        "id": "sevgXTKcItUs8ZDY",
+        "rank": 1
+      },
+      {
+        "id": "HSwzl8RzROk9bk0U",
+        "rank": 4
+      },
+      {
+        "id": "bV8NArWItH1DecC7",
+        "rank": 34
+      },
+      {
+        "id": "SuT91XJEtJRsPohS",
+        "rank": 1
+      },
+      {
+        "id": "kKZrtBb8VcRgi9cz",
+        "rank": 1
+      },
+      {
+        "id": "DomDH6MSYBoLDC46",
+        "rank": 1
+      },
+      {
+        "id": "TlDpRXqH3vXZvU1s",
+        "rank": 1
+      },
+      {
+        "id": "9Vyh7gIzM5laPL1r",
+        "rank": 1
+      },
+      {
+        "id": "BlyUBjyyZ8wEC4Lg",
+        "rank": 38
+      },
+      {
+        "id": "GqkAKeka9w7jrbXs",
+        "rank": 1
+      },
+      {
+        "id": "2391FcvBEQ7GykgD",
+        "rank": 1
+      },
+      {
+        "id": "8QtIaG8jLfXXWH5f",
+        "rank": 1
+      },
+      {
+        "id": "MGdl79h8fjmXroOk",
+        "rank": 16
+      },
+      {
+        "id": "s6LVqNPHh0iUb9so",
+        "rank": 1
+      },
+      {
+        "id": "3BLMuKJuyoYjilDV",
+        "rank": 1
+      },
+      {
+        "id": "JvGsit0Dhslv9Oqm",
+        "rank": 36
+      },
+      {
+        "id": "PRl5rLGE4JUYMYGg",
+        "rank": 62
+      },
+      {
+        "id": "CVLy0VaZgP0noy8w",
+        "rank": 21
+      },
+      {
+        "id": "6I4Yd9XMdwdbumsp",
+        "rank": 11
+      },
+      {
+        "id": "Nt8Nkekq16ogr2Nr",
+        "rank": 1
+      },
+      {
+        "id": "ikZvYLiaT04EBsEO",
+        "rank": 18
+      },
+      {
+        "id": "8WnHV12FDAeaQwkd",
+        "rank": 17
+      },
+      {
+        "id": "FYkef03Zi9m6cCvV",
+        "rank": 1
+      },
+      {
+        "id": "j8qrlsfqWAPqzqD9",
+        "rank": 18
+      },
+      {
+        "id": "nQlsSWoUVEfTHfCu",
+        "rank": 59
+      },
+      {
+        "id": "0MsogDqbmJNTohet",
+        "rank": 30
+      },
+      {
+        "id": "tFF7SJ3fkX4xJj8n",
+        "rank": 2
+      },
+      {
+        "id": "2wZRM68h8nI7Ypss",
+        "rank": 25
+      },
+      {
+        "id": "XZ4a77q8xNaGteSg",
+        "rank": 3
+      },
+      {
+        "id": "vl97j88dTLilICmG",
+        "rank": 1
+      },
+      {
+        "id": "109IXnS5xSfF7I3I",
+        "rank": 1
+      },
+      {
+        "id": "d1Upd1XDtQcv0yQw",
+        "rank": 1
+      },
+      {
+        "id": "sDW3k0dyIOqeDpev",
+        "rank": 1
+      },
+      {
+        "id": "Se81dEmc4JHXvjS9",
+        "rank": 1
+      },
+      {
+        "id": "Y9tl43bwaxvPqJIF",
+        "rank": 32
+      },
+      {
+        "id": "jzmkPb4SbKETulDI",
+        "rank": 7
+      },
+      {
+        "id": "QD6j0WR30nwHBj2b",
+        "rank": 1
+      },
+      {
+        "id": "fBjUOOTgz9NBQdBe",
+        "rank": 3
+      },
+      {
+        "id": "ydUpbrLSk9cwt97V",
+        "rank": 1
+      },
+      {
+        "id": "deMyVmPGgmwKBXfu",
+        "rank": 1
+      },
+      {
+        "id": "jGgt45gnlk0RKPql",
+        "rank": 52
+      },
+      {
+        "id": "kMzQe7GR8wFJq4la",
+        "rank": 16
+      },
+      {
+        "id": "PNBOOlzLcI7nQXZx",
+        "rank": 1
+      },
+      {
+        "id": "qmQU48axM5ulYjAX",
+        "rank": 2
+      },
+      {
+        "id": "i4w99l9Egwb8Tjvi",
+        "rank": 11
+      },
+      {
+        "id": "uK7rqlin3moMOK9L",
+        "rank": 50
+      },
+      {
+        "id": "SM65YSorR54F70ML",
+        "rank": 10
+      },
+      {
+        "id": "m789xc6hGaqTdGSV",
+        "rank": 1
+      },
+      {
+        "id": "rlI0JfjOblN9TW4x",
+        "rank": 1
+      },
+      {
+        "id": "KJSJ1BNKUGEZMUuz",
+        "rank": 1
+      },
+      {
+        "id": "xio2irTmQljX6ipz",
+        "rank": 1
+      },
+      {
+        "id": "yWVLiOXZ7d75HmDr",
+        "rank": 1
+      },
+      {
+        "id": "jaiBwtq2wWgQi7vI",
+        "rank": 1
+      },
+      {
+        "id": "9suZM6tb1uSGfbNi",
+        "rank": 1
+      },
+      {
+        "id": "yRWnMBqpoo1GBhhN",
+        "rank": 11
+      },
+      {
+        "id": "fmxsFK9L4anajOT9",
+        "rank": 11
+      },
+      {
+        "id": "kyfi2L9f1A3ctrFv",
+        "rank": 1
+      },
+      {
+        "id": "TAMnNPdUxK5ORdmw",
+        "rank": 5
+      },
+      {
+        "id": "DmL6Jrhlg4DeJDgR",
+        "rank": 1
+      },
+      {
+        "id": "oEgQJR6OGFnzsAOL",
+        "rank": 1
+      },
+      {
+        "id": "IklN1BmdUiRYEc9A",
+        "rank": 1
+      },
+      {
+        "id": "NMs4iI2bdljqBZgB",
+        "rank": 85
+      },
+      {
+        "id": "HHXw5X0tFmY8eBCC",
+        "rank": 15
+      },
+      {
+        "id": "iCDgjYVrdxURvaIP",
+        "rank": 3
+      },
+      {
+        "id": "ZNa38KEncQOJQDPi",
+        "rank": 1
+      },
+      {
+        "id": "VyYxMjPfdn2roFsz",
+        "rank": 2
+      },
+      {
+        "id": "EuNmP5GvjOO1BZQx",
+        "rank": 4
+      },
+      {
+        "id": "qqeivEG6ZPKrQrYu",
+        "rank": 7
+      },
+      {
+        "id": "9CRz7IAJrXOWeWEi",
+        "rank": 12
+      },
+      {
+        "id": "UbD9RW0kPq4TmWvy",
+        "rank": 2
+      }
+    ]
+  },
+  "elapsed_seconds": 129.34198458399624,
+  "limitations": [
+    "Validation-only descriptive comparison, not an independent final test.",
+    "Externally supervised pretraining and a different frontend/architecture make this a transfer-learning reference, not a controlled contrastive-objective ablation.",
+    "External pretraining overlap with these songs is unknown.",
+    "Does not replace the selected development model or change the blinded listening study."
+  ]
+}

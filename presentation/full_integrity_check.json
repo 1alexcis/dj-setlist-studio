@@ -1,0 +1,48 @@
+{
+  "status": "ready",
+  "tracks": 1000,
+  "splits": {
+    "train": 800,
+    "test": 95,
+    "validation": 105
+  },
+  "deck": {
+    "slides": 18,
+    "speaker_note_pages": 18,
+    "source_reports_unchanged": true
+  },
+  "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
+  "audio_hashes_verified": true,
+  "models": {
+    "latest": {
+      "index_recordings": 1000,
+      "run": "20261130T012714Z_seed42"
+    },
+    "development_latest": {
+      "index_recordings": 905,
+      "run": "20261130T013843Z_development"
+    },
+    "pretrained_latest": {
+      "index_recordings": 905,
+      "run": "20261130T092849Z_pretrained"
+    }
+  },
+  "notebooks": {
+    "LAB_NOTEBOOK.ipynb": {
+      "executed_code_cells": 14,
+      "errors": 0,
+      "embedded_audio": false
+    },
+    "PRESENTATION_DEMO.ipynb": {
+      "executed_code_cells": 5,
+      "errors": 0,
+      "embedded_audio": false
+    }
+  },
+  "human_ratings_completed": 0,
+  "limitations": [
+    "Ready means the local prerequisites and saved notebooks passed checks, not that human similarity is validated.",
+    "Playback hardware, projector connection, and presentation timing still need a personal rehearsal."
+  ],
+  "elapsed_seconds": 3.424140583956614
+}

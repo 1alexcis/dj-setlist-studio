@@ -1,0 +1,2 @@
+-r requirements-model.txt
+torchlibrosa==0.1.0

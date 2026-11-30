@@ -25,12 +25,14 @@ test_preserves_splits_and_reports_artist_overlap (test_prepare_fma.PrepareFmaTes
 test_rejects_duplicate_ids (test_prepare_fma.PrepareFmaTests.test_rejects_duplicate_ids) ... ok
 test_rejects_empty_or_wrong_metadata (test_prepare_fma.PrepareFmaTests.test_rejects_empty_or_wrong_metadata) ... ok
 test_rejects_unknown_split (test_prepare_fma.PrepareFmaTests.test_rejects_unknown_split) ... ok
+test_short_input_is_rejected_instead_of_silently_padded (test_pretrained_audio.PretrainedFrontendTests.test_short_input_is_rejected_instead_of_silently_padded) ... ok
+test_views_have_reference_rate_and_unchanged_content_positions (test_pretrained_audio.PretrainedFrontendTests.test_views_have_reference_rate_and_unchanged_content_positions) ... ok
 test_blocks_partition_all_features (test_representations.RepresentationTests.test_blocks_partition_all_features) ... ok
 test_cross_section_identification_has_aligned_targets (test_representations.RepresentationTests.test_cross_section_identification_has_aligned_targets) ... ok
 test_fusion_is_weighted_cosine_sum (test_representations.RepresentationTests.test_fusion_is_weighted_cosine_sum) ... ok
 test_train_only_transform_and_roundtrip (test_representations.RepresentationTests.test_train_only_transform_and_roundtrip) ... ok
 
 ----------------------------------------------------------------------
-Ran 31 tests in 1.002s
+Ran 33 tests in 0.935s
 
 OK

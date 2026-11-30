@@ -1,0 +1,54 @@
+{
+  "run_id": "20261130T092849Z_pretrained",
+  "model": "PANNs Cnn6",
+  "reference": {
+    "name": "PANNs Cnn6 AudioSet checkpoint",
+    "paper": "https://arxiv.org/abs/1912.10211",
+    "record": "https://zenodo.org/records/3987831",
+    "repository": "https://github.com/qiuqiangkong/audioset_tagging_cnn",
+    "revision": "d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4",
+    "files": {
+      "source_models.py": {
+        "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/pytorch/models.py",
+        "sha256": "7f9af440395ace5160bbb51d654a0dc35fb887fbf5edecb12da61ff6efb306d9"
+      },
+      "pytorch_utils.py": {
+        "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/pytorch/pytorch_utils.py",
+        "sha256": "1464fcfbfc0fe4c55f690f6b39e1c80eeed5de1e7fd1b7fd30334d304de7dbe9"
+      },
+      "LICENSE.MIT": {
+        "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/LICENSE.MIT",
+        "sha256": "7e540655d851d9737fafaa9f0cbd064c3a29bdfe5e937ee07a09360f85161975"
+      },
+      "Cnn6.pth": {
+        "url": "https://zenodo.org/records/3987831/files/Cnn6_mAP%3D0.343.pth?download=1",
+        "sha256": "8a17541944f2623a2a0164e072ac2f915dcedca99968083cc44bfbc7eb682275",
+        "zenodo_md5": "e25e26b84585b14c7754c91e48efc9be"
+      }
+    }
+  },
+  "encoder_frozen": true,
+  "fine_tuned": false,
+  "model_selection": false,
+  "test_evaluated": false,
+  "pretraining": "External supervised AudioSet sound-event labels, unlike our self-supervised music encoder",
+  "possible_pretraining_overlap": "Unknown. No claim of disjointness between AudioSet pretraining and Music4All recordings.",
+  "protocol": "Same 800-song training gallery and 105 validation queries; three evenly spaced 5-second crops; 512-D normalized mean embedding; cosine ranking; fixed configuration",
+  "frontend": "Original 16 kHz cache resampled to the reference 32 kHz frontend; no high-frequency information is restored. PANNs uses its original log-mel frontend and raw sample scaling, unlike the RMS-normalized waveform CNN.",
+  "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
+  "development_manifest_sha256": "f5ff7da47c8e73f22bb35fedc5deda54770919ec8629ffcb173db3a70c145a24",
+  "git_commit": "3c61683abc1a9a44a2449be57e88019b088afc27",
+  "git_worktree_dirty": true,
+  "code_sha256": {
+    "benchmark_pretrained.py": "bdd294eed417e08c067e859b8174c9536253c5d84c43b600ac780354df291e2e",
+    "pretrained_audio.py": "657009152975c76002dd6d2971f31f5dcbf31fc153644b1977a335ce3249b215",
+    "audio_ml.py": "3f15b994a8d83df09d25ca7e5c81abc2a22e2a6b14eb25f85a4af56ae283c6ee"
+  },
+  "software": {
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "torchlibrosa": "0.1.0",
+    "librosa": "1.0.1",
+    "scipy": "1.18.1"
+  }
+}

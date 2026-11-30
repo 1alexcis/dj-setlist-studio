@@ -2,6 +2,11 @@
 
 ## Data science workspace — start here
 
+**For the presentation:** start with [the presenter guide](presentation/README.md)
+and [PRESENTATION_DEMO.ipynb](PRESENTATION_DEMO.ipynb). The kit includes editable
+slides, speaker notes, a working offline demo, evidence links, and likely Q&A.
+Run `.venv/bin/python research/presentation_check.py` to verify local readiness.
+
 Open **[LAB_NOTEBOOK.ipynb](LAB_NOTEBOOK.ipynb)** in VS Code for the research
 question, methods, saved metrics, figures, test records, live audio-similarity
 queries, and presentation notes. The backend runs independently of the web UI.

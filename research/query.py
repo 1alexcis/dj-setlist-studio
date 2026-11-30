@@ -17,8 +17,10 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def query(song=None, artist=None, audio=None, model="baseline", k=5, exclude_artist=False, run=None):
-    if model not in ("baseline", "cnn", "hybrid") or k < 1 or (song is None) == (audio is None):
+    if model not in ("baseline", "cnn", "hybrid", "pretrained") or k < 1 or (song is None) == (audio is None):
         raise ValueError("Choose exactly one song/audio, a supported model, and positive k")
+    if model == "pretrained":
+        return query_pretrained(song, artist, audio, k, exclude_artist, run)
     if model == "hybrid":
         return query_development(song, artist, audio, k, exclude_artist, run)
     if run is None:
@@ -99,13 +101,43 @@ def query_development(song, artist, audio, k, exclude_artist, run):
             "matches": nearest(vectors, selected, rows, k, exclude_artist)}
 
 
+def query_pretrained(song, artist, audio, k, exclude_artist, run):
+    from pretrained_audio import embed_pretrained, load_encoder
+    if run is None:
+        pointer = ROOT / "research/runs/pretrained_latest.json"
+        if not pointer.exists():
+            raise FileNotFoundError("Run research/benchmark_pretrained.py first")
+        run = ROOT / json.loads(pointer.read_text())["run"]
+    run = Path(run)
+    lookup = {r["id"]: r for r in dataset_rows(ROOT / "research/data/music4all")}
+    with np.load(run / "retrieval_index.npz", allow_pickle=False) as index:
+        rows, vectors = [lookup[i] for i in index["ids"].tolist()], index["vectors"].copy()
+    if any(r["split"] == "test" for r in rows):
+        raise ValueError("Pretrained development index must exclude original test songs")
+    info = {"model": "pretrained", "representation": "Frozen external PANNs Cnn6, supervised AudioSet pretraining",
+            "index_scope": "800 training + 105 validation; original test excluded",
+            "score_note": "Cosine similarity, not confidence; pretraining overlap with these recordings is unknown"}
+    if audio is not None:
+        vector = embed_pretrained(load_encoder(), read_audio(audio)[None, :])[0]
+        scores = vectors @ vector
+        audio_hash = hashlib.sha256(Path(audio).read_bytes()).hexdigest()
+        ranking = [i for i in np.argsort(-scores, kind="stable") if rows[i]["audio_sha256"] != audio_hash][:k]
+        return {**info, "query": str(audio), "matches": [{"id": rows[i]["id"], "artist": rows[i]["artist"], "title": rows[i]["title"], "cosine_similarity": float(scores[i])} for i in ranking]}
+    exact = [i for i, r in enumerate(rows) if (r["title"].casefold() == song.casefold() or r["id"] == song) and (not artist or artist.casefold() in r["artist"].casefold())]
+    matches = exact or [i for i, r in enumerate(rows) if song.casefold() in r["title"].casefold() and (not artist or artist.casefold() in r["artist"].casefold())]
+    if len(matches) != 1:
+        raise ValueError(f"Expected one development-library song, found {len(matches)}. Add artist or use an ID.")
+    i = matches[0]
+    return {**info, "query": {key: rows[i][key] for key in ("id", "artist", "title")}, "matches": nearest(vectors, i, rows, k, exclude_artist)}
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     selector = parser.add_mutually_exclusive_group(required=True)
     selector.add_argument("--song")
     selector.add_argument("--audio", type=Path)
     parser.add_argument("--artist")
-    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid"), default="baseline")
+    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid", "pretrained"), default="baseline")
     parser.add_argument("--k", type=int, default=5)
     parser.add_argument("--exclude-artist", action="store_true")
     parser.add_argument("--run", type=Path)

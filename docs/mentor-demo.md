@@ -1,5 +1,9 @@
 # Mentor demo: existing prototype and new research direction
 
+**For the evaluated data-science presentation, use [the presentation kit](../presentation/README.md)
+and [the short notebook demo](../PRESENTATION_DEMO.ipynb).** This older guide
+describes the separate web planner and its synthetic catalog.
+
 ## Open the current prototype
 
 Run `npm run dev` from this repository and open <http://localhost:5173>.

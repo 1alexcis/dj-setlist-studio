@@ -1,0 +1,26 @@
+{
+  "name": "PANNs Cnn6 AudioSet checkpoint",
+  "paper": "https://arxiv.org/abs/1912.10211",
+  "record": "https://zenodo.org/records/3987831",
+  "repository": "https://github.com/qiuqiangkong/audioset_tagging_cnn",
+  "revision": "d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4",
+  "files": {
+    "source_models.py": {
+      "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/pytorch/models.py",
+      "sha256": "7f9af440395ace5160bbb51d654a0dc35fb887fbf5edecb12da61ff6efb306d9"
+    },
+    "pytorch_utils.py": {
+      "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/pytorch/pytorch_utils.py",
+      "sha256": "1464fcfbfc0fe4c55f690f6b39e1c80eeed5de1e7fd1b7fd30334d304de7dbe9"
+    },
+    "LICENSE.MIT": {
+      "url": "https://raw.githubusercontent.com/qiuqiangkong/audioset_tagging_cnn/d2f4b8c18eab44737fcc0de1248ae21eb43f6aa4/LICENSE.MIT",
+      "sha256": "7e540655d851d9737fafaa9f0cbd064c3a29bdfe5e937ee07a09360f85161975"
+    },
+    "Cnn6.pth": {
+      "url": "https://zenodo.org/records/3987831/files/Cnn6_mAP%3D0.343.pth?download=1",
+      "sha256": "8a17541944f2623a2a0164e072ac2f915dcedca99968083cc44bfbc7eb682275",
+      "zenodo_md5": "e25e26b84585b14c7754c91e48efc9be"
+    }
+  }
+}

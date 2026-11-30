@@ -1,0 +1,81 @@
+{
+  "project": "Music Similarity Through Audio Representation Learning",
+  "outline_source": "User-supplied project outline, November 10, 2026",
+  "goals": [
+    {
+      "goal": "Preprocess raw audio",
+      "status": "implemented",
+      "evidence": [
+        "research/audio_ml.py",
+        "research/manifests/pilot_snapshot.json"
+      ]
+    },
+    {
+      "goal": "Learn waveform CNN embeddings",
+      "status": "implemented, three seeds",
+      "evidence": [
+        "research/contrastive.py",
+        "research/results/20261130T013843Z_development/metrics.json"
+      ]
+    },
+    {
+      "goal": "Contrastive learning without manual genre labels in its objective",
+      "status": "implemented; genre labels used for validation selection",
+      "evidence": [
+        "research/run_experiment.py",
+        "LAB_NOTEBOOK.ipynb"
+      ]
+    },
+    {
+      "goal": "Retrieve songs by embedding similarity",
+      "status": "implemented for library songs and local files",
+      "evidence": [
+        "research/query.py",
+        "PRESENTATION_DEMO.ipynb"
+      ]
+    },
+    {
+      "goal": "Compare simpler baselines",
+      "status": "measured with archived test and separate development protocols",
+      "evidence": [
+        "research/results/20261130T012714Z_seed42/metrics.json",
+        "research/results/20261130T013843Z_development/metrics.json"
+      ]
+    },
+    {
+      "goal": "Quantitative evaluation and possible listener survey",
+      "status": "quantitative evaluation complete; optional real ratings pending",
+      "evidence": [
+        "LAB_NOTEBOOK.ipynb",
+        "research/listening_study.py"
+      ]
+    },
+    {
+      "goal": "Interactive selection or local audio input",
+      "status": "implemented as a VS Code/Jupyter demo; no website required",
+      "evidence": [
+        "PRESENTATION_DEMO.ipynb"
+      ]
+    },
+    {
+      "goal": "Presentation and reproducible evidence",
+      "status": "slides, notes, guide, notebook, tests, frozen IDs, and reports ready",
+      "evidence": [
+        "presentation/README.md",
+        "presentation/output/music-similarity-presentation.pptx",
+        "presentation/preflight.json"
+      ]
+    }
+  ],
+  "scope_changes": [
+    "Music4All historical real-song pilot instead of the outline\u2019s optional FMA route",
+    "Local VS Code notebook instead of a cloud-first notebook or new web interface",
+    "Independent frozen pretrained reference added; original scratch-trained model and listening study retained"
+  ],
+  "unvalidated": [
+    "Human-perceived cross-song similarity",
+    "Unrestricted audio use or lossless-master provenance",
+    "Instrument/stem recognition or song reconstruction",
+    "Performance on a new independent test cohort"
+  ]
+}

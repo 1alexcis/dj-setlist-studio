@@ -1,0 +1,147 @@
+{
+  "note": "Illustrative examples, not a listener evaluation or new benchmark. Full 905-song development index; query and same artist excluded.",
+  "examples": [
+    {
+      "model": "hybrid",
+      "selected_representation": "fusion_standard_0.5",
+      "index_scope": "800 training + 105 validation; original test excluded",
+      "score_note": "Cosine similarity, not confidence or a probability; development-selected model",
+      "query": {
+        "id": "mx2xyN8PtcCbQEg3",
+        "artist": "Galantis",
+        "title": "Runaway (U  I)"
+      },
+      "matches": [
+        {
+          "id": "jshwndoR6ioqM2t0",
+          "artist": "Wage War",
+          "title": "Johnny Cash",
+          "source_genres": [
+            "metalcore",
+            "hardcore",
+            "christian metal",
+            "post-hardcore"
+          ],
+          "cosine_similarity": 0.8904387354850769
+        },
+        {
+          "id": "Ycdb50MRcHyKljV7",
+          "artist": "Five Finger Death Punch",
+          "title": "Wash it All Away",
+          "source_genres": [
+            "groove metal",
+            "metalcore",
+            "metal"
+          ],
+          "cosine_similarity": 0.888579785823822
+        },
+        {
+          "id": "qIrhUtJg65hgSb8h",
+          "artist": "Spineshank",
+          "title": "New Disease",
+          "source_genres": [
+            "nu metal",
+            "industrial metal",
+            "metal",
+            "industrial"
+          ],
+          "cosine_similarity": 0.8789213299751282
+        }
+      ],
+      "elapsed_seconds": 0.1182
+    },
+    {
+      "model": "hybrid",
+      "selected_representation": "fusion_standard_0.5",
+      "index_scope": "800 training + 105 validation; original test excluded",
+      "score_note": "Cosine similarity, not confidence or a probability; development-selected model",
+      "query": {
+        "id": "32m5suoC94ytD8Ed",
+        "artist": "Ariana Grande",
+        "title": "7 rings"
+      },
+      "matches": [
+        {
+          "id": "Y9tl43bwaxvPqJIF",
+          "artist": "Keshi",
+          "title": "just friends",
+          "source_genres": [
+            "lo-fi",
+            "alternative rock"
+          ],
+          "cosine_similarity": 0.8442015051841736
+        },
+        {
+          "id": "vn0VPvsBA1dzApnM",
+          "artist": "Nathy Peluso",
+          "title": "Corashe",
+          "source_genres": [
+            "jazz",
+            "rap",
+            "hip hop"
+          ],
+          "cosine_similarity": 0.8054360747337341
+        },
+        {
+          "id": "3aQmXMabvUQ6rNZ9",
+          "artist": "Iggy Azalea",
+          "title": "Sally Walker",
+          "source_genres": [
+            "rap",
+            "hip hop"
+          ],
+          "cosine_similarity": 0.7954013347625732
+        }
+      ],
+      "elapsed_seconds": 0.0663
+    },
+    {
+      "model": "hybrid",
+      "selected_representation": "fusion_standard_0.5",
+      "index_scope": "800 training + 105 validation; original test excluded",
+      "score_note": "Cosine similarity, not confidence or a probability; development-selected model",
+      "query": {
+        "id": "zxnP37GR45qisBes",
+        "artist": "Travis Tritt",
+        "title": "It's A Great Day To Be Alive"
+      },
+      "matches": [
+        {
+          "id": "XFN0WPGptUES2JoO",
+          "artist": "Miranda Lambert",
+          "title": "Kerosene",
+          "source_genres": [
+            "country"
+          ],
+          "cosine_similarity": 0.8147298693656921
+        },
+        {
+          "id": "Qe6149ig9OFZwCMa",
+          "artist": "Disturbed",
+          "title": "Stronger on Your Own",
+          "source_genres": [
+            "nu metal",
+            "metal",
+            "hard rock",
+            "rock",
+            "alternative metal"
+          ],
+          "cosine_similarity": 0.7849461436271667
+        },
+        {
+          "id": "GLrZm0f0LlQU7eAv",
+          "artist": "Marilyn Manson",
+          "title": "We Know Where You Fucking Live",
+          "source_genres": [
+            "metal",
+            "rock",
+            "industrial",
+            "industrial rock"
+          ],
+          "cosine_similarity": 0.7780724763870239
+        }
+      ],
+      "elapsed_seconds": 0.0638
+    }
+  ]
+}

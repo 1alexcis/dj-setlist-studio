@@ -328,6 +328,37 @@ if study_pointer.exists():
     print(json.dumps(listening_result, indent=2))
 else:
     print("After the development run, execute research/listening_study.py --create.")''')
+    md('''## 11. Frozen external pretrained reference
+
+PANNs Cnn6 is a separate transfer-learning reference. Its encoder was trained
+externally with AudioSet sound-event labels and stays frozen here. It is not our
+self-supervised model. The benchmark uses the same 800-song training gallery and
+105 validation queries, with the same three five-second crop positions. It uses
+the reference log-mel frontend at 32 kHz after resampling our 16 kHz cache, which
+does not restore lost high-frequency information. No source metadata enters it.
+
+The fixed configuration is not fine-tuned or selected on this pilot. Pretraining
+overlap with our songs is unknown. These development results do not establish an
+independent test result or isolate the effect of a training objective. The earlier
+selected hybrid and blind listening study remain unchanged.
+
+References: [PANNs paper](https://arxiv.org/abs/1912.10211),
+[official checkpoint](https://zenodo.org/records/3987831), and
+`research/pretrained_reference.json` with pinned reference code and SHA-256 hashes.
+''')
+    code('''pretrained_pointer = ROOT / "research/results/pretrained_latest.json"
+if pretrained_pointer.exists():
+    PRETRAINED = ROOT / json.loads(pretrained_pointer.read_text())["report"]
+    pretrained_metrics = json.loads((PRETRAINED / "metrics.json").read_text())
+    pretrained_config = json.loads((PRETRAINED / "config.json").read_text())
+    print("Frozen external reference:", pretrained_config["model"])
+    print("Test evaluated:", pretrained_config["test_evaluated"])
+    print("Validation:", json.dumps(pretrained_metrics["validation"], indent=2))
+    print("Cross-section Recall@1:", pretrained_metrics["identification"]["recall_at_1"])
+    print("Limitations:", json.dumps(pretrained_metrics["limitations"], indent=2))
+    display(Image(filename=str(PRETRAINED / "figures/10_pretrained_reference.png")))
+else:
+    print("Optional benchmark: install requirements-pretrained.txt, then run research/benchmark_pretrained.py --download.")''')
     md('''## Session verification
 
 This test record includes the additional representation, beat-window, and listening
@@ -344,8 +375,8 @@ if session_tests.exists():
 - [SimCLR](https://arxiv.org/abs/2002.05709): paired-view contrastive objective and projection-head motivation.
 - [librosa MFCC documentation](https://librosa.org/doc/0.11.0/generated/librosa.feature.mfcc.html): baseline feature reference.
 
-Remaining evidence: a pretrained encoder baseline, better collaboration/near-duplicate
-auditing, an independent future evaluation cohort, and actual blind human listening judgments.
+Remaining evidence: better collaboration/near-duplicate auditing, an independent
+future evaluation cohort, and actual blind human listening judgments.
 ''')
     notebook.cells = cells
     notebook.metadata = {"kernelspec": {"display_name": "DJ Setlist Studio (.venv)", "language": "python", "name": "dj-setlist-studio"},

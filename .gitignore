@@ -13,3 +13,5 @@ research/runs/
 *.pt
 *.pth
 .ipynb_checkpoints/
+presentation/.build/
+.codex-finalizer/

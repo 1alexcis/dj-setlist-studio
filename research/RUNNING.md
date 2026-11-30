@@ -146,3 +146,36 @@ route is VS Code on the existing computer. A fresh Colab session also needs the
 repository, a compatible Python 3.12+ runtime, dependencies, the frozen dataset,
 and a new training run; local checkpoints do not appear automatically in Colab.
 This cloud route has not yet been executed end-to-end.
+
+## Presentation and external reference
+
+Open `PRESENTATION_DEMO.ipynb` for a short, executed live demo without training or
+network calls on this computer. The slides, extracted speaker notes, ten-minute
+talk route, five-minute alternative, and Q&A are under `presentation/`.
+
+```sh
+.venv/bin/python research/presentation_check.py
+.venv/bin/python research/execute_lab.py --notebook PRESENTATION_DEMO.ipynb
+```
+
+The full check can also reverify all audio with `--verify-audio`. It does not
+replace testing your actual speakers/projector and rehearsing the talk.
+
+A fixed frozen PANNs Cnn6 reference is also available. It uses external supervised
+AudioSet pretraining, not the project's contrastive training. Code/checkpoint
+sources and hashes are pinned in `pretrained_reference.json`; the official code,
+license, checkpoint, and vectors stay in ignored local folders. To reproduce on
+a new computer after collecting the dataset and running the main/development work:
+
+```sh
+.venv/bin/python -m pip install -r research/requirements-pretrained.txt
+.venv/bin/python research/benchmark_pretrained.py --download
+.venv/bin/python research/query.py --song "7 rings" --artist "Ariana Grande" --model pretrained --exclude-artist
+```
+
+This benchmark uses only the 800 training and 105 validation recordings, with
+the same three five-second crop positions. It preserves the external frontend,
+freezes all parameters, and does no fine-tuning or model/weight selection. The
+external training corpus may overlap these recordings; this is unknown. Reports
+live under their own `pretrained_latest.json` pointers. The selected hybrid and
+blinded listening study remain unchanged.

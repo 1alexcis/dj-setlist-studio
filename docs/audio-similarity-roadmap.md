@@ -6,7 +6,21 @@ a fixed schedule. Weeks below are proposed working blocks to agree with a mentor
 
 ## Current state
 
-The existing React/Express app demonstrates DJ set planning on a sample catalog.
+**November 30 presentation checkpoint:** the Python research pipeline now has a
+frozen 1,000-song Music4All pilot, 232-feature baseline, a trained waveform CNN
+with three seeds, contrastive learning, archived original-test results,
+validation-only ablations/fusion, cross-section matching, and a frozen external
+pretrained reference. The executed lab notebook and short presentation notebook
+provide live retrieval from library songs or local files. The presentation kit
+is under `presentation/`. Real blind listening ratings remain pending.
+
+The sections below preserve the initial plan and its proposed choices. Actual
+model preprocessing is **mono 16 kHz with five-second training/evaluation crops**,
+not the originally proposed 22.05 kHz/20-second setting. The separate training-view
+preparation utility has its own augmentation settings. Refer to the archived run
+configurations for the settings that produced the reported model results.
+
+The separate React/Express app demonstrates DJ set planning on a sample catalog.
 It is a useful interface prototype, but its handcrafted track features and small
 pairwise transition model do not satisfy the new waveform-learning objective.
 Keep this demo working while developing the Python research pipeline separately.

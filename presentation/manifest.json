@@ -1,0 +1,27 @@
+{
+  "deck": "presentation/output/music-similarity-presentation.pptx",
+  "deck_sha256": "326a34fea275f39de1067efce135be62784b13a85de62014b8c42ba5736cb9a5",
+  "slides": 18,
+  "main_slides": 14,
+  "backup_slides": 4,
+  "human_ratings_completed": 0,
+  "live_artifact_ref": "artifact_LjQIxXVnxdkRFQHi49oarmftECJAucsS",
+  "source_sha256": {
+    "research/results/20261130T012714Z_seed42/metrics.json": "d374f9aa63fdf09ffcd51bd530ef5f1c5ed8d3919344f75d15cb5f03b4d0de71",
+    "research/results/20261130T013843Z_development/metrics.json": "dae3efcd53eb5bfe754c1143a8fa64ad9fbd27c0e9eb2589d835d53dc1cf508b",
+    "research/results/20261130T014047Z_descriptors/summary.json": "3191c216f0f1914bc8668d798b855ca16b08e17d17b553e226149e2c80d19a96",
+    "research/results/20261130T092849Z_pretrained/metrics.json": "4078e0356eae51470ac7604305e26ea1c672d2760155ab2fa24d2040decb7ed1",
+    "presentation/demo_examples.json": "f8317a507636e15ff0e0231e417c7a0836f36e2c8f558d785fc591041e6f5ff4"
+  },
+  "validation": {
+    "package_integrity": "passed",
+    "layout": "passed",
+    "editable_charts": 7,
+    "editable_tables": 4,
+    "embedded_chart_workbooks": 7,
+    "first_party_reimport": "passed",
+    "native_application_open_verified": false,
+    "visual_review": "All 18 live slides rendered and reviewed. The finalized offline PPTX was reimported and all 18 re-rendered slides were pixel-identical to those reviewed previews.",
+    "automated_research_tests_passed": 33
+  }
+}
