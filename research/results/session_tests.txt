@@ -2,6 +2,11 @@ test_audio_audit_detects_silence (test_audio_views.AudioViewTests.test_audio_aud
 test_full_scale_material_retains_headroom_after_resampling (test_audio_views.AudioViewTests.test_full_scale_material_retains_headroom_after_resampling) ... ok
 test_resampling_crop_is_reproducible_and_preserves_pitch (test_audio_views.AudioViewTests.test_resampling_crop_is_reproducible_and_preserves_pitch) ... ok
 test_short_audio_is_flagged_as_padded_and_silence_rejected (test_audio_views.AudioViewTests.test_short_audio_is_flagged_as_padded_and_silence_rejected) ... ok
+test_collaborator_exclusion (test_broad_benchmark.BroadBenchmarkTests.test_collaborator_exclusion) ... ok
+test_macro_average_does_not_overweight_larger_genre (test_broad_benchmark.BroadBenchmarkTests.test_macro_average_does_not_overweight_larger_genre) ... ok
+test_model_specific_input_protocol (test_broad_benchmark.BroadBenchmarkTests.test_model_specific_input_protocol) ... ok
+test_relevance_and_overlap_are_separate (test_broad_benchmark.BroadBenchmarkTests.test_relevance_and_overlap_are_separate) ... ok
+test_transforms_fit_only_training_and_roundtrip (test_broad_benchmark.BroadBenchmarkTests.test_transforms_fit_only_training_and_roundtrip) ... ok
 test_export_preserves_selected_pcm_and_does_not_overwrite (test_catalog.SegmentExportTests.test_export_preserves_selected_pcm_and_does_not_overwrite) ... ok
 test_insufficient_beats_do_not_generate_fake_segment (test_catalog.SegmentExportTests.test_insufficient_beats_do_not_generate_fake_segment) ... ok
 test_embedding_transform_roundtrip_and_train_only_mean (test_context_encoder.ContextTests.test_embedding_transform_roundtrip_and_train_only_mean) ... ok
@@ -37,6 +42,6 @@ test_fusion_is_weighted_cosine_sum (test_representations.RepresentationTests.tes
 test_train_only_transform_and_roundtrip (test_representations.RepresentationTests.test_train_only_transform_and_roundtrip) ... ok
 
 ----------------------------------------------------------------------
-Ran 37 tests in 0.764s
+Ran 42 tests in 0.787s
 
 OK

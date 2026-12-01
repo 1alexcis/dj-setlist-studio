@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "audit_queries": 222,
+  "scored_variants": 14,
+  "cv_configurations": 28,
+  "selection_frozen_before_audit": true,
+  "all_per_query_aggregates_verified": true,
+  "original_test_and_audit_excluded_from_demo": true,
+  "live_vs_cached_cosines": {
+    "benchmark": [
+      0.9999999403953552,
+      1.0,
+      1.0000001192092896
+    ],
+    "genre_metric": [
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "default_demo_model": "benchmark"
+}

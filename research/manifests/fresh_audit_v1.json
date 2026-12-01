@@ -1,0 +1,1576 @@
+{
+  "cohort": "fresh_audit_v1",
+  "created_utc": "2026-12-01T00:04:12.064394+00:00",
+  "metadata_revision": "a391160e3e17f351d5ab2d05439a7d3d7f0440eb",
+  "audio_revision": "915068b9fdc7df0b26e9771f8db85470415f0bbd",
+  "tracks": 222,
+  "genre_counts": {
+    "country": 12,
+    "jazz": 30,
+    "hip-hop": 30,
+    "rnb-soul": 30,
+    "metal": 30,
+    "electronic": 30,
+    "pop": 30,
+    "rock": 30
+  },
+  "original_ids_sha256": "a0f5b9ec85a1767b935c0916636ec7c63abb3fd40539603f86cb5b69a8bf7a2e",
+  "exclusion": "All original 1,000 IDs, exact audio hashes, normalized artist credits and parsed collaborator tokens; conservative lexical grouping, aliases/near duplicates not fully resolved",
+  "use": "Sealed audit after candidate selection; never fit transforms, train models, rerank candidates or retune using these labels. Only the protocol's predeclared binary promotion check is allowed; it consumes the audit and remains exploratory.",
+  "records": [
+    {
+      "id": "QRQGyuuzFS6pgqAA",
+      "audio_sha256": "209f5c60d4135a19e7e82fc851f0363a33d18d0662e95c924621a9bdd199f436",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:trace adkins"
+    },
+    {
+      "id": "p3P9DMWBb6FJ10RA",
+      "audio_sha256": "fb999bd52215740303408d3e39f1c1430aa0670b430ebd2c252a6c28ef203ba5",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:seis peatones"
+    },
+    {
+      "id": "bfDixQm8JYWbYu1s",
+      "audio_sha256": "916a279a4ae00dcb8675864605bec8a194c6ea80bddf07046e072333a6c7836d",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:kasey chambers"
+    },
+    {
+      "id": "iKfK7OiLV35VgS9O",
+      "audio_sha256": "d8313a5db2608b6aa172434e7d247815a22a055d46d408eba75c17bfdf3d60a3",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:lucinda williams"
+    },
+    {
+      "id": "nusYUEXufftC8Qr9",
+      "audio_sha256": "27860d754c0046e78c16c4d047bfe6a8364ab4583dde8d3f7d9a905c06821775",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:jennette mccurdy"
+    },
+    {
+      "id": "7FTk2xOR2uIlxjGQ",
+      "audio_sha256": "8b8bfbbfdf06ab6a66c3c92d18b1ea832f7ab43b0f8190c001e585468c57e154",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:tim mcgraw"
+    },
+    {
+      "id": "AkZzxPOUNnnnplbk",
+      "audio_sha256": "f01742aeae1fd8520a740d22246c5518423fd983155e3fbb5bb9c35dea88b68e",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:cassadee pope"
+    },
+    {
+      "id": "wiuSTYqTiFphxOIG",
+      "audio_sha256": "7a3eceb0b29dd3dd76c04c5fc97142984e0dbacf2ad34cbc4b43c21dcd2eb2f6",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:lee brice"
+    },
+    {
+      "id": "fEgc2PwduaCrOa34",
+      "audio_sha256": "dcf9775a5349f61bc97721ae9553c6ccb55b93fc380cb32afada03f0096ea771",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:lambchop"
+    },
+    {
+      "id": "34KxPjMb4zb5D2B9",
+      "audio_sha256": "c715c954278a56512a7ec66a1920d51967c26f91037838de72b24717f9e8b185",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:panopticon"
+    },
+    {
+      "id": "NRiXKeJztSerCkMS",
+      "audio_sha256": "8ce6bd7ee3441fa60d04ccd2dc09004d712af562b5d507c144d6bd938b8a57ca",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:lily allen"
+    },
+    {
+      "id": "Zo2oMgXbBo3RUdOC",
+      "audio_sha256": "efed3ddca6a28d74c413ea60fc34820f40a6b4d40dde74f5ffd06821069feecc",
+      "sampling_genre": "country",
+      "split": "audit",
+      "split_group": "artist:ilse delange"
+    },
+    {
+      "id": "0LlzN1YZfB5j7ZNS",
+      "audio_sha256": "d3b8189c203f08696ad5c2b8de62aaafff14b128e4f840d1ebfd8a39b8ed00e2",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:al bowlly"
+    },
+    {
+      "id": "2s3cliKQu0PyM8Rb",
+      "audio_sha256": "d250208e46c45947f3c71d0cca89dd09e96a641afaa0e5e1cc8f109fe86fefa7",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:nine inch nails"
+    },
+    {
+      "id": "8uEiLPVykPxqFCdv",
+      "audio_sha256": "1ca1b56cc251f6cab723015122473bbe1cc0dc47f3e760be6a202885d2052c19",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:menahan street band"
+    },
+    {
+      "id": "AGK0z9pdbKpyx2gV",
+      "audio_sha256": "3674d070113016ff7cbf7fd3f7ad66485d91ec10fed6c28151ba06486fd12b06",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:angelo badalamenti"
+    },
+    {
+      "id": "Of2vNKSQoqRR5Q01",
+      "audio_sha256": "1b34a41418c5f82f2210cc08575ef23f0bda80739d5e2cdf1dcd7bdf9e7d35e6",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:erykah badu"
+    },
+    {
+      "id": "Be3YGDB8c5aGdvYm",
+      "audio_sha256": "9e2a94262d0b3050c22b85e3e0b0f585c00f4b67ef65027199d29815ddcdc7a6",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:hiatus kaiyote"
+    },
+    {
+      "id": "Gv7hQL4IsBUm858J",
+      "audio_sha256": "b50883e73ee2422d827e99868b2f6f3acd20595253603eb64c8e66d6dd9c2761",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:duke ellington"
+    },
+    {
+      "id": "Qv36HRennIxlSiAG",
+      "audio_sha256": "c4df9eec5e01a52ca0797159596b511122ed3800c73b390eca42aa204e7e833d",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:kormac"
+    },
+    {
+      "id": "f6TFW5NLJzQRs8aC",
+      "audio_sha256": "a7fd77abf995a8f5ce91f62426b8d5b902e382731df7b357cbec19a39a4c2709",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:alice coltrane"
+    },
+    {
+      "id": "q7g0H9GW8K7a2bGd",
+      "audio_sha256": "b411d3ecd63cda71046756ff8ee444e3347d0f0c06a7cd2501108882d0d60b0a",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:astrud gilberto"
+    },
+    {
+      "id": "3d2ZmFEalIXyyIQY",
+      "audio_sha256": "76bd0e99ec5a7c912a1ec76f9b87596a8d62e9ed26240524e311139720979937",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:jane monheit"
+    },
+    {
+      "id": "UrScqV99XpEKvgBw",
+      "audio_sha256": "25b1006637abc57cab102b37aa10cd5bdb10e620226161e7b58a27367b700b95",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:maria rita"
+    },
+    {
+      "id": "V2G9txyvNH9OFKNi",
+      "audio_sha256": "a1123cbcda843a47dfbdca45ceb3004dace18f71dbc450b51a06e7d134897018",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:avantdale bowling club"
+    },
+    {
+      "id": "GP8aY9u1yBMhGezE",
+      "audio_sha256": "5d78a7db9ccc068caf3be98dfe042ede62238d84e462ae1175ed9f62f076e3e4",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:kristofer maddigan"
+    },
+    {
+      "id": "yfp1q1cB7BP2tQ7Z",
+      "audio_sha256": "6ed4b959918997525c4552bce9ddf6472ba55422e7e9130fe7a6766e38f112c0",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:mari kvien brunvoll"
+    },
+    {
+      "id": "Lrlw39N3Sc8bPucE",
+      "audio_sha256": "a9ea3e2b5107b7f97aec678dd5ff31e2ddb044cf3a2029a065e1167479a4ba95",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:inner wave"
+    },
+    {
+      "id": "SNruiLQdBF8F9HJR",
+      "audio_sha256": "678af637fc5e1717942a9579e606edea30fea53260749e869895bfae04f613bd",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:rita lee"
+    },
+    {
+      "id": "asZ3WL5EorsD41Ac",
+      "audio_sha256": "0590f478cb9bc8157546a61430412f7c364320fee11fc5232139a4d901f99fa3",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:henry mancini"
+    },
+    {
+      "id": "gEY3J24TFNqHyNxg",
+      "audio_sha256": "521f68690d39c87b1ae10f221cdbd8463eefe5977bbb1236c8cd6b6dcecedde7",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:salvador sobral"
+    },
+    {
+      "id": "TPCrbAuMJEtx6dqm",
+      "audio_sha256": "b46cce3f73a09cf30bb9f33296dffb98ad4ee64b44029b636687b47521b05df3",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:sheep, dog & wolf"
+    },
+    {
+      "id": "nUjMRqhad6O6PQvm",
+      "audio_sha256": "7223e0729cb1fe2c9abb1342e43b1be42a3c3193f383fefd133c02bf47cd2b32",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:joss stone"
+    },
+    {
+      "id": "5ju1mKYhtceNuStN",
+      "audio_sha256": "17a6d8d8850348d55882892f04513811ae0f228bdd800d7e130ebb3185e87fc4",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:grant green"
+    },
+    {
+      "id": "JsQS9FmrwoZtZ5dD",
+      "audio_sha256": "17f5777ab8d5486da2cac74dead46bed050b279bee6a82e4d28a810c987bb056",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:herbie hancock"
+    },
+    {
+      "id": "oVLfOmSNqsrduqvb",
+      "audio_sha256": "fba8156b59ead71b35a6cd6fa594822acf5fd4f240506a8ccc6fa9d431cc2e36",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:anita baker"
+    },
+    {
+      "id": "vqzo9ArpWKIPsIR0",
+      "audio_sha256": "a267e60e76380a3e70c504d9cc861e4e51ede624000b2aaf13d3be8ea6fca636",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:kamasi washington"
+    },
+    {
+      "id": "xOOEdjf960KobUx0",
+      "audio_sha256": "07baf37c3b07ffcae2585f722886e2c65430a9bdab7650553a52dbd6d61dc204",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:incognito"
+    },
+    {
+      "id": "YqYLE5HetteRY1PX",
+      "audio_sha256": "4a4518f73ab0a6ccf87b388da20d9b30201de62369ebd03493a0cdbeff507d09",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:alanis morissette"
+    },
+    {
+      "id": "jj1tBJ7q4XUcGDNC",
+      "audio_sha256": "0d3ce4fb321a06a426cdad049f9e452f46cf397aa3569784fe9a93d13299fbdc",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:wes montgomery"
+    },
+    {
+      "id": "uFHaXRSj5mb46UEK",
+      "audio_sha256": "96963bf5d6bb575c1d4e01ca295832c508b31cff072ef345fd8537989d5a62d8",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:aretha franklin"
+    },
+    {
+      "id": "eF6BCz3Ptyt0TXBv",
+      "audio_sha256": "f33a0914a5716a59ba63eaa8943b6ecc93d39f9438bf6e07968692865f893f37",
+      "sampling_genre": "jazz",
+      "split": "audit",
+      "split_group": "artist:b.b. king"
+    },
+    {
+      "id": "Wxh0OektsPETQtrR",
+      "audio_sha256": "e58b5c4cec6b6d4fbad4632d81b8bed413ef99d1414d51a82d23bad9ef67c357",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:ludacris"
+    },
+    {
+      "id": "omj5Qrucrwfd4vZC",
+      "audio_sha256": "b83330bed41c1ed54fccaab48c4a06dd253090a5927c5d8eba24253f93d12987",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:bhavi"
+    },
+    {
+      "id": "xKu6RKKJbitAMayi",
+      "audio_sha256": "8a27e478f9d13abf6cd344d3fe7cd33ad8b85e1404922a8f993c9d024f6e6921",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:xavier wulf"
+    },
+    {
+      "id": "0W4GdsLplFROEOhb",
+      "audio_sha256": "2450b94e20f74938dcfa3a0f35942649190e3abd1f6f03c91644e16fb4f822ea",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:watsky"
+    },
+    {
+      "id": "sLQx83kObf7q4nwh",
+      "audio_sha256": "6cad91b125db2f85dac5a5e0ad0eb239d0c1d14de65a11236b07a7c58a6d81cd",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:21 savage"
+    },
+    {
+      "id": "vG52YVVVxL3X7qDb",
+      "audio_sha256": "95a71bdbb41cb30c5646367a7a9d5a5bc5e071917e4d398644ba1fee9146b3a1",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:taco hemingway"
+    },
+    {
+      "id": "vTwuHZcNjTT9fe3Z",
+      "audio_sha256": "5bd74a2c152a4a3789103cdb29134ac78c18b5b6c11ceea6757da58da0f27711",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:logic"
+    },
+    {
+      "id": "FYyFuKaC7YrzvRLw",
+      "audio_sha256": "95a536e484a42501421121e835d432b5d47dd4ddb14a8abd6e099a1686ffe9c2",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:criolo"
+    },
+    {
+      "id": "Q2pdcJkhHG5MQJ28",
+      "audio_sha256": "7894099338baa9f78034ae56b911d2f82a925a302cd7fc8883536f0f7b67efd4",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:comethazine"
+    },
+    {
+      "id": "nIJnVXFluRQuBF8P",
+      "audio_sha256": "79304a608ed9606c08a61dd715b2e003a902e853e850d413232184fc3f0ac801",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:stray kids"
+    },
+    {
+      "id": "sKBdCFoua5XXhlpm",
+      "audio_sha256": "0f2bd402fdf7521f382f18efc0442bd3cef503b3b9aa175c3d4445e2d33448f1",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:casper"
+    },
+    {
+      "id": "5a5U8SJ7JwtmpMIr",
+      "audio_sha256": "30d42e09be6349c8ca876f5685db5a814073e45ce2a5b8a7f76e38b2f52404de",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:tinie tempah"
+    },
+    {
+      "id": "9D1qtCbRo0b3sxS4",
+      "audio_sha256": "e1cad5a74da64033df778685503a6e8a415a2221a3870d09d75c39efdd59550c",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:madeintyo"
+    },
+    {
+      "id": "DTfNwUrU1Fwhx0U0",
+      "audio_sha256": "48d87a8a18cca035f74c1dafb6c26114b477e8594bf49026a117ef7374f91b1b",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:yung hurn"
+    },
+    {
+      "id": "Rl0vFL1zQ98PQrEt",
+      "audio_sha256": "06cf61cbadd98cbd0c39ac36ae5a9a713b25226796c6605137caa639e46ceb5c",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:rael"
+    },
+    {
+      "id": "mIm9gaolwev7gGsr",
+      "audio_sha256": "87c80542eff66d443b121f9f8eb9a5551b3a7f9947a4069affdba107a0fbd352",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:smino"
+    },
+    {
+      "id": "nEx4lYSK2CIJSCuB",
+      "audio_sha256": "368d34b2d19f2519c8c069163adb8ee376e8abae897047d917034887c7439468",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:gym class heroes"
+    },
+    {
+      "id": "qhikDCVS9plrJkgX",
+      "audio_sha256": "683149750c2219572616277ff7720752473cff0f9afda386654b767057b59da1",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:earl sweatshirt"
+    },
+    {
+      "id": "vhEaXwIsqpyrO6YY",
+      "audio_sha256": "4924188eaa258024206a90d98c465d9f50b245487263035e87a1bf6e69635d7c",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:slick rick"
+    },
+    {
+      "id": "wiVo9khgXFmlyROH",
+      "audio_sha256": "192d7caaece45ca0cf859ab6e31efe96b6f4c80edaeb4a7cf4fea3a9a814e169",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:tone-l\u014dc"
+    },
+    {
+      "id": "4OxOFWrIMBXB99RA",
+      "audio_sha256": "47be88ade339a763bf24428165cc19e899445b769bff28e7a9efbe5628517a22",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:black alien"
+    },
+    {
+      "id": "7hH0uXxkWSMn5bsA",
+      "audio_sha256": "314233b46312eaf971d7e41e4df9eaf79ddf92d64fc690277197e0d162e78354",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:sickick"
+    },
+    {
+      "id": "9KvCfGNF5v5vJnft",
+      "audio_sha256": "7b09d9e92834635438cc41ae975ec2bb02dceec8d656f26074ba552049629b69",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:raleigh ritchie"
+    },
+    {
+      "id": "H4bv5uyW0KRS3Yx2",
+      "audio_sha256": "0d0e33c525421ad1459b0d284e99d60fc3bdf8a5554da8cb686a292bde139034",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:a tribe called quest"
+    },
+    {
+      "id": "xeMpG8eGoCeauW2h",
+      "audio_sha256": "c057b2bad45664fb3a6a01dd6150cda7c645823d2b0337c72a9db93bb58ecf76",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:killstation"
+    },
+    {
+      "id": "zVtJASd682xCthGr",
+      "audio_sha256": "a1205e63002aebda36a65c860b36b130177c45860a66ceafb93d7cbb50415e34",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:timbaland"
+    },
+    {
+      "id": "FlQNnjWyiD3lXG4g",
+      "audio_sha256": "f558cff561b50470ecfe7fbe4f410fa05ffe49ec20061a6576344babfac5826a",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:rejjie snow"
+    },
+    {
+      "id": "JXK0vKMx6RHPNrDk",
+      "audio_sha256": "4fda7a774ba245b2322e880f231839ddf7a0558acb2a816f5fefc499893a7e8c",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:lil xan"
+    },
+    {
+      "id": "L1vRrhcDoo1m1Q3c",
+      "audio_sha256": "772fd4d043b5e66a69448c73b719030a22ff6087ff826842252dd3f80a874588",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:yung bans"
+    },
+    {
+      "id": "XcLlXCbVEuMHGMIx",
+      "audio_sha256": "5ca1bd49b1a98cd744cdd8a598edb62f10b61a8a8bc18a92c05ddde3be65333f",
+      "sampling_genre": "hip-hop",
+      "split": "audit",
+      "split_group": "artist:pouya"
+    },
+    {
+      "id": "MKarCWKWz6qLwekA",
+      "audio_sha256": "733ee5db0df3c3c297e3e0ded8596f256e7f7a4d8f018b05fb68858fec6fc8da",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:tony toni ton\u00e9"
+    },
+    {
+      "id": "Op2ssSipN77RJoZL",
+      "audio_sha256": "40da6b4ff4fee82f6e635061cff78e8af656eb0a32154ff2ba29bc7791d87115",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:karyn white"
+    },
+    {
+      "id": "ihBqC5G0F9bPGsVq",
+      "audio_sha256": "a0a694b24ddc30c0348a0a93345a6c7d79811dd19f6e6983b1e904b37b3820e9",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:lionel richie"
+    },
+    {
+      "id": "obxW9tgBRptwimWx",
+      "audio_sha256": "b4d78a467771872b5bfaa86b35f693d84cad45c53d538e291f8f333921f7fe26",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:peaches & herb"
+    },
+    {
+      "id": "pc81GkXiC4qjRE8i",
+      "audio_sha256": "c0c6db203ee2c49455ca8b84a2fb8d2f7bd83a371a0cd40b822b57b177e2289d",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:james arthur"
+    },
+    {
+      "id": "4btqVEu4CLWj6U5R",
+      "audio_sha256": "3be702ddb00bfed5d5be61784e4822b4f748d2f629165f3d78852811ddb156e1",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:harold melvin & the blue notes"
+    },
+    {
+      "id": "7CH53cTcZZ4EvYtP",
+      "audio_sha256": "4f072143cd5cb9edb1076be056d677434f93cd26d8effa57351741fb7c9f5b40",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:epik high"
+    },
+    {
+      "id": "BbIHbVBzSjoyeFsP",
+      "audio_sha256": "44352d57290e750edeedb12338628467efaf5149cea41f151016a94ae6b3343e",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:rufus"
+    },
+    {
+      "id": "PKWRD63n0QZrXIou",
+      "audio_sha256": "1d66be9aa026220d25be1f395d23a4f2f5ea7a47c90a97dde43abe1a520cac7b",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:sharon jones and the dap-kings"
+    },
+    {
+      "id": "Rhwv8rXtFBJ3ze5U",
+      "audio_sha256": "8228881e0806374347ff5fd24711a72c70a23a50af5b1bcefdd45ece77e017df",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:levert"
+    },
+    {
+      "id": "WAaVWD5ECrPtN872",
+      "audio_sha256": "a67a3a601934ce4a24d71f50be7987b8f7d11c26d5ba11d1b3a15e1656d43fcc",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:the supremes"
+    },
+    {
+      "id": "YJ9QQZ2yHjhAeP8J",
+      "audio_sha256": "9292374ac413270afb510d99a33aa9318198e54575f34a67c4a9f38807f372ef",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:ashanti"
+    },
+    {
+      "id": "eRdjR4e7w45xeaX8",
+      "audio_sha256": "69e6e97a10e3a4ecb38f007730a4513c749a7be51bb10bbcc81264163bccb1c8",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:ren\u00e9 & angela"
+    },
+    {
+      "id": "rXmYn9Vj4WLPot24",
+      "audio_sha256": "f04ef0f855048d2a68322d3b2da61eb4edb9cc12ad1e2556a73eac8e888a6ec6",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:tom grennan"
+    },
+    {
+      "id": "BE7SHa7dP0VuEQuT",
+      "audio_sha256": "6392f9413efaa708450fc6f3419e9d10b86a7cd0679c9eeafaa9f6c59b705067",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:iyeoka"
+    },
+    {
+      "id": "a3VYh3vWvDhEeeUu",
+      "audio_sha256": "cc9875f8f3b4a1006ebc4129a0a1cdbc52e80dec2d15fe66d6f2dc8205e2759d",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:jordan rakei"
+    },
+    {
+      "id": "iQ2YpPX7wLEmJzWY",
+      "audio_sha256": "20cccb52548f3aa4fd7d6e31001b1ea9d7b20b4da5308cd4498880666225a15b",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:bolbbalgan4"
+    },
+    {
+      "id": "jyOiRHCIyAR8257O",
+      "audio_sha256": "4a66734c6f5468a014c054bc6ccbca615feb28d290f7d92480ed368ee383c1a8",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:grace potter"
+    },
+    {
+      "id": "rK7tpjSKpVpnfqF9",
+      "audio_sha256": "562605fa05c6f5ae67d8bd063268ea43d6f53fa87d0e2772d44428e1ed472259",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:lisa stansfield"
+    },
+    {
+      "id": "4t1ne9kbyflvWO5v",
+      "audio_sha256": "78dfb26d64ae712a2133f3723bb0f3534b3ced6b3fc7d8455b384b9c7820d1f2",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:aaron neville"
+    },
+    {
+      "id": "8sW4WTNk3WldRGlg",
+      "audio_sha256": "7fb839ad799c5f784df8037315c045495f4b10ec90471058e8e4453535a80672",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:pikeno & menor"
+    },
+    {
+      "id": "9hwZoTc7ktN6KRlR",
+      "audio_sha256": "2b0fccec8c9b6974c5177286ae03b6d335bd9660e60c401af11890221a948cd8",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:melanie fiona"
+    },
+    {
+      "id": "BX4cSwryt167mDtR",
+      "audio_sha256": "0eafb23eb0a042cb3abd3359df7ce7c53005efcea0d859a907307e6b3004ae4d",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:l.t.d."
+    },
+    {
+      "id": "SGcz7m3F3HRkMmbY",
+      "audio_sha256": "97ab28d44895c1a6b1fad47204f40d609bd72811364931fffdf8ac6e3f4b517e",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:jamie woon"
+    },
+    {
+      "id": "T921dRMrREAEbMIa",
+      "audio_sha256": "20d518b9b2ec06f09879e8521850dbbc6a7411f64ecdd431c2b3531d71e55255",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:anitta"
+    },
+    {
+      "id": "jrMf3Z7lD5dnb0uX",
+      "audio_sha256": "45909644bfcad5d02ea73547640efeafc73359bdb13a1d266fa978a95f196073",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:macy gray"
+    },
+    {
+      "id": "qHH5bnpe0PjJSZjw",
+      "audio_sha256": "62a51fd70110ef6d4ee5e25f80ab84fc80c3b37b2401ad8215be3c508068329e",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:lenny kravitz"
+    },
+    {
+      "id": "rc1kub0pghETZRS1",
+      "audio_sha256": "d7d6c65d1cb5c1707a330ca07fa6444daa2c1019b0f15c942043a8ba8216e16b",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:5 seconds of summer"
+    },
+    {
+      "id": "vDRSMUzGdM7zB6Jj",
+      "audio_sha256": "776409e35fa48498ff7efbd4f653a4d97d0319ced5d5a212249479099c1b2e64",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:new edition"
+    },
+    {
+      "id": "xNkL3C8wSdWXITy5",
+      "audio_sha256": "8fda97e32e07a5e6699d28473ed16d73e978556d57930652b9e39d8d5f0b9ff7",
+      "sampling_genre": "rnb-soul",
+      "split": "audit",
+      "split_group": "artist:janelle mon\u00e1e"
+    },
+    {
+      "id": "i4KCf1xWj1EqMGTn",
+      "audio_sha256": "6c75ce55d706ae1ecb14448a33a63e1b00e74ded76d009ea8a3d4b07acf9d6ba",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:black sabbath"
+    },
+    {
+      "id": "rB11jsVNQnLTJD6K",
+      "audio_sha256": "cda2da5b6c0d7795dda1b13589e5d8ff6b2362d01872f77afbce4016cf052911",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:h\u00e4matom"
+    },
+    {
+      "id": "rqIqM5Ig8LAsvHJW",
+      "audio_sha256": "bffa74f27fcd7dd52125c442bf593f57d24567a3e6104d852fd50c88cbeb8f6a",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:soulfly"
+    },
+    {
+      "id": "wuc1u9C72WcTzgab",
+      "audio_sha256": "fc5300793acb5c53586742a718caaa4ca45ed9aacf9c33658d9387f4d62b0a82",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:kublai khan"
+    },
+    {
+      "id": "70SLJ5AUtoZhlXy4",
+      "audio_sha256": "5a821ad741d2dbaf5f9f20a421a6bd7a96483a6137c012f524695ac168127c87",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:asking alexandria"
+    },
+    {
+      "id": "AIia6ZPjcJbsPZmT",
+      "audio_sha256": "7bde9b2cf3ce9a41172bfa85890e690edf594d2379da9412df1cffb7da734636",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:passenger"
+    },
+    {
+      "id": "GHalpAWorClKuTdt",
+      "audio_sha256": "398dbdf04d8c0d04f8e5e46c3996d47bf70e900fb8e3ed9910fbc766c76a9f94",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:deicide"
+    },
+    {
+      "id": "KoFYh3J7vQXRD3lt",
+      "audio_sha256": "f78da8c3d78941315b81ab3612d61d7bbf40d45e30c4adf13c13fe8047095198",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:dimmu borgir"
+    },
+    {
+      "id": "aqgYeiocqF201t29",
+      "audio_sha256": "d69a41efdfcf589f0e6e5b63d81406de8e5cc29fc84e65745b763af53bef993d",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:job for a cowboy"
+    },
+    {
+      "id": "bW7NFRYoMYfJl3Zv",
+      "audio_sha256": "4de52923bfcd3caa6b5d979b4318c6a73f40cf254c4864bfe6bff763b90fb8aa",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:death"
+    },
+    {
+      "id": "7DJ6Ia1Tdf2TfJ1S",
+      "audio_sha256": "d572142169e63704463856be00a257a31457c154fae3b80ddc6616f5773a5cc8",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:sevendust"
+    },
+    {
+      "id": "FLyKQkUjM1m5ZkTZ",
+      "audio_sha256": "bb2f6902ec71c1c92fb6c0f5d018582d7003f97028a8aaabc0680da9038a4cd9",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:cky"
+    },
+    {
+      "id": "Hzsuv4DTcDr2pw5u",
+      "audio_sha256": "3fd1edd73b1e6d03a35987c043cabf7016128690ce22b7e564b38c8df15f2dc7",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:yngwie malmsteen"
+    },
+    {
+      "id": "NuOmtFp8DwPPhvZ4",
+      "audio_sha256": "0c30c9212feb3d4328bdf7a9475767cf6af86721f2beba10c303407887b31e6a",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:adept"
+    },
+    {
+      "id": "Q3EYnjfs6KMkvr6E",
+      "audio_sha256": "fc2fdde4ab91d3775b746c872520f921714c0bbdd3f9da95a286182d05ae57ff",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:amon amarth"
+    },
+    {
+      "id": "ceulj2dseWToRbbz",
+      "audio_sha256": "047c713d24926eb98f863ee15c072c87e282f74ee3dc79148ce6337728d221f3",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:bury tomorrow"
+    },
+    {
+      "id": "geMswcOm8nAgszMg",
+      "audio_sha256": "ef04403e612d986cb6c8bddd9a8d71518fbbfb0cb30f7e31c75076c6c1620cfc",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:ministry"
+    },
+    {
+      "id": "qKuZv2redUkM0CKy",
+      "audio_sha256": "82e7a764527b72c3cc4e20fa623d74f20a5a526a2af28c96999a27512146729f",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:make them suffer"
+    },
+    {
+      "id": "v7mB2vgTrlvO91S9",
+      "audio_sha256": "1888f2bd2e6a07de829901538d38c5447c3296a19429040a94668fcd7a06669d",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:polyphia"
+    },
+    {
+      "id": "AZIc8tW4YQI2ZefZ",
+      "audio_sha256": "3a63c1d4edfca875526f9777e80e79c7dc0c5341697369ea1be15f5f9d4f88e0",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:nonpoint"
+    },
+    {
+      "id": "LrT3qirUIKUkP6ZY",
+      "audio_sha256": "0805179ea777c337570b7bea5fd9353d4d2f26b1e8831263eae90c4964a7550c",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:slayer"
+    },
+    {
+      "id": "PGvv1HhNQ8QYOUN3",
+      "audio_sha256": "b19f634cb4fd78997298f40bb213761aa0521d07e69377a80e11d353fab38cea",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:emmure"
+    },
+    {
+      "id": "XWSpgRNDeGRQDYIf",
+      "audio_sha256": "38e24b04893cf6a4e93235664f16307979f0f6bd0b6dd01ea9755fe1fffa5a7d",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:knocked loose"
+    },
+    {
+      "id": "oIjdxThvrFjqmgUg",
+      "audio_sha256": "38ecdde3e5b28b88825327b88254c20499edc1e922b1c94620ce5e8aea328f34",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:thy art is murder"
+    },
+    {
+      "id": "q00cXSCulfKPY04t",
+      "audio_sha256": "3e61e10597fbb31348bfa0e9b4e32becd0e44bb1d6ff7ace4576febbcf6a9f11",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:intervals"
+    },
+    {
+      "id": "CMG1epWxM8NdGbRi",
+      "audio_sha256": "aa4ff6e277699efb5d4fae83260766f74d1b741f1041e82fde8e0312ed246b73",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:haken"
+    },
+    {
+      "id": "EPz59IdnA2lpZhEC",
+      "audio_sha256": "db9c4dc6a0e4e3751adb75b68938040155c82a1cf571483a8b4a5ebe2bcdae92",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:nightwish"
+    },
+    {
+      "id": "GWG4oACBQAbfwA8P",
+      "audio_sha256": "bd18618689b68affb135fa8d03b82470068daa6fe42163800dcb0de7cfa8df96",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:norther"
+    },
+    {
+      "id": "LNALjRclrhAHD5qP",
+      "audio_sha256": "31289e632e81ed0e89c31060366e2584ec3a6101d26e7b7952d93d567fda647a",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:chelsea grin"
+    },
+    {
+      "id": "cCTOkAC3enFtOUMh",
+      "audio_sha256": "c242d8f60c25f801276705621033b705be5806046043bf9c45f7d71358dde509",
+      "sampling_genre": "metal",
+      "split": "audit",
+      "split_group": "artist:gloryhammer"
+    },
+    {
+      "id": "H7azMGWzMmueD2vP",
+      "audio_sha256": "22ddcdb0b788b7e74835c5fc650bf9cf415792df58e82f5a9a009b18f25986c6",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:phoenix"
+    },
+    {
+      "id": "Kpx0E3NA0XryDrdY",
+      "audio_sha256": "a9b5c1c969976d0a37447653d2b3913a38341fbbe41c9231df753a2bf0308666",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:magic affair"
+    },
+    {
+      "id": "MY6h9v0RxQEDqrP4",
+      "audio_sha256": "9a8f6e264893667ae761eadfec7be56e0b13923039158468b927e0dcf7256bad",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:big black delta"
+    },
+    {
+      "id": "O3fF3fvCx06bwv0W",
+      "audio_sha256": "7db8435d0d0b2988d3ac6a31ff0f27205e74f68bcd31f61b7bc618cdd59314b3",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:kokab"
+    },
+    {
+      "id": "QEoKMTmQJBr0IOLs",
+      "audio_sha256": "362668f202d9078da4aafb73d46b470c06fab4832146d9383a6072334e5246d8",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:svrcina"
+    },
+    {
+      "id": "RXAAUWtovzjsQgaL",
+      "audio_sha256": "e216d7cc476964878a0adc8e67fb67c3c2ab20b61ad57226750828902bd562f0",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:oliver heldens"
+    },
+    {
+      "id": "bjfLvPK0i9UfVtk0",
+      "audio_sha256": "f52b3c857c9fce0bd057c85eb1e2b2820f6a07472069440be1f06c32ab44e931",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:da hool"
+    },
+    {
+      "id": "esgkpwXUp34iSYro",
+      "audio_sha256": "0c8ec605db02653a53e150e2710dd259eeb13f5406517fc16207209c68662b89",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:the midnight"
+    },
+    {
+      "id": "iSdxOkHwc9POwdWw",
+      "audio_sha256": "2eccc84fd9c319c6101959e7061eb89c96c4d9911e5ae492171b89e931ac6492",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:deadmau5"
+    },
+    {
+      "id": "ky0GYGggJrd6oCG3",
+      "audio_sha256": "c402cfaf8b6d2ef6491dbb2a6b8f33857c03c73ace8260e534fdc467ea807990",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:ms mr"
+    },
+    {
+      "id": "mEf2e6ADqTJ2LcNs",
+      "audio_sha256": "eb5eebe0c36e71c4692340fae3ef1e4234fa179a22c133e3eb6b9b45107fcf89",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:maribou state"
+    },
+    {
+      "id": "sLEzd4r9eESg8Cxa",
+      "audio_sha256": "f2e05193b879af90a9a43373c5d2bce8a29eeb0a951b3385196f3b60ad548780",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:marina and the diamonds"
+    },
+    {
+      "id": "xWornlXZWzGOt6Az",
+      "audio_sha256": "55b56fa2df92ba5c6030ba48bca8c6f705858583c6a9e4990e9d24b79f1c769b",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:amtrac"
+    },
+    {
+      "id": "4cgS7jcJFTFEXWjI",
+      "audio_sha256": "00263bd8634420f7aabccca2acbb88d77bb524eb5521cf667150f05273c5367d",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:tricky"
+    },
+    {
+      "id": "6E94y926Mwc8UsTc",
+      "audio_sha256": "c371902db0fc8a349bbe337659ef99e02849e27afce7606bb571a928323062e4",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:cascada"
+    },
+    {
+      "id": "M8xN0FNj9Rao1Q8o",
+      "audio_sha256": "6d463240e3d009e83b3f4b194a616f06e188114a48c18ccc6e437a8a3d248bfc",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:crystal waters"
+    },
+    {
+      "id": "MJUX1YdUUn1XWWu5",
+      "audio_sha256": "bedecee23eb0ce78fda05f05ab59d6bca9c632f1f7be8a78ac1a3608c3c52bb5",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:massive attack"
+    },
+    {
+      "id": "igs5Sr1hWZIrm5OC",
+      "audio_sha256": "c57bd304419d2d7dc61f26d11cc5bff3a68da45ac93265591990dbf16446edf8",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:mat kearney"
+    },
+    {
+      "id": "sICipS4pEqMHj44a",
+      "audio_sha256": "0a0ea9eea94dc38092c3f0c2b75f7b5de7737d77d84a2c661b87688e8de49c3d",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:hardwell"
+    },
+    {
+      "id": "tQoizr27JQ1k6z0F",
+      "audio_sha256": "00a6c3195966008426cefdfad05674f0bb962b77bbc49c8671897ad9bf2648ba",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:oxia"
+    },
+    {
+      "id": "ySe3hy6bIAIZkd8k",
+      "audio_sha256": "85db8a2bb40a433c9b1f31069f9665f61422f6c4781cf8b34839592ca74c384d",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:r\u00fcf\u00fcs du sol"
+    },
+    {
+      "id": "5zQv6YKdO2vOzpJD",
+      "audio_sha256": "23d60094ed67038ffcc076ac0ce3b19224e98d09fe6ee5f7db1e6c66e0e924cd",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:unkle"
+    },
+    {
+      "id": "CtE0wfbV2snB5I95",
+      "audio_sha256": "da453a1d7d77324f495fbf43e211a1d7aa5bcbc02634e5bb9177f3778d742db0",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:adana twins"
+    },
+    {
+      "id": "Fxb7QC4aMgL2rg5t",
+      "audio_sha256": "4fdc272737d16beb2b51126edaa0bcec1ff72f55e168e2a41f82879cb81b3943",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:partynextdoor"
+    },
+    {
+      "id": "S7qnOUmLyUV90iFF",
+      "audio_sha256": "70c42ae37b79f9f8d3b5f9a8c032009e26e79c6603e273442411094de88e8d42",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:dimension"
+    },
+    {
+      "id": "SYbvULqyh45mVvj7",
+      "audio_sha256": "fd2701ab74d82c43890214e260f6b8a35c5d8c996d164bda0db0468654bb38ab",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:delta heavy"
+    },
+    {
+      "id": "TXJfEu9ku4JauM5U",
+      "audio_sha256": "ae3d590ce4502e52032e37e013ee4af74450eddd0a0f6f5d90e3d4209af781b2",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:yoste"
+    },
+    {
+      "id": "VI2U8T3gDG3s3oPF",
+      "audio_sha256": "5cf141f7d838e7c66e22900802c8ff9c7e2cc22b6150da764f3aa84a1aed4bca",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:moby"
+    },
+    {
+      "id": "W9jD12WdKc6w8Q55",
+      "audio_sha256": "335f56a39fd6784f25e047387f691faef28ca768af26385e10ecb5faf3344b27",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:scandroid"
+    },
+    {
+      "id": "WO8JqQ1xka2sJdfz",
+      "audio_sha256": "044bcb1771638f1f8ffc0506a6c7ed30ad2d577d170c6f4799af6f71b22b075d",
+      "sampling_genre": "electronic",
+      "split": "audit",
+      "split_group": "artist:shallou"
+    },
+    {
+      "id": "uVoTHaIizCOXDZ46",
+      "audio_sha256": "0dcd8641ff0534339faaa08efa4a070df9ca08a208c2871ed68eb1808ec0cb55",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:erasure"
+    },
+    {
+      "id": "vf7yYC3mZtqiwIyN",
+      "audio_sha256": "b99f61dbb109f72ebe663eb3ac9805d5142eb126f272b28dfa4ee5b57e6c81d7",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:phil collins"
+    },
+    {
+      "id": "7A0e3PqLv7jufaB6",
+      "audio_sha256": "b399a45c22271651ccb84505e184d849886813267237e3023bb56a02cb0b1516",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:between friends"
+    },
+    {
+      "id": "H14Dg9w4m4p7ZZ3m",
+      "audio_sha256": "4a935c5ea4004a9f03b3599a74c229e01484bb6ee627ff8a0cd35863b90f9117",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:tarkan"
+    },
+    {
+      "id": "JG9ndO7LyUdxTgt1",
+      "audio_sha256": "abb78fdbc1e3dd5eced9f9d7e0f2b614963dbb2a58a4301c1a8e80c8cdc9000b",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:suran"
+    },
+    {
+      "id": "JwuMDjL6KzPe5B28",
+      "audio_sha256": "7145bca8ad5b3603b5110a2d498498c6b377e9c958d7a992e1511548932743ce",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:eurythmics"
+    },
+    {
+      "id": "KU8OvDjLL1OyfI4N",
+      "audio_sha256": "bd78010cea52061b883a33ca0342de550e96745f6a17046fb076ae78674af046",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:amanda miguel"
+    },
+    {
+      "id": "L9hVo71t2LG7D8IS",
+      "audio_sha256": "c306366e46934b3197a102e98ca936f7a02a1d15b73d8ef67f55c3dd9bba48b1",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:ultimo"
+    },
+    {
+      "id": "OTLl7q5gHqLwq9U5",
+      "audio_sha256": "0a7cdd6ae3da5df5ab9b4619e1ae7b89b5be0cd5f8c91bd97dd5fa7c93ea1c46",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:the mamas & the papas"
+    },
+    {
+      "id": "dvoBuh4D2rKLvp0R",
+      "audio_sha256": "ca6d33d4510fc9c3148488dae1717dff4ad1ef1a16f935447020a407695f6213",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:sugar ray"
+    },
+    {
+      "id": "hznb4kwPfLJ2M3TB",
+      "audio_sha256": "0caf5c453ecc76951ed46b62bea09ed5e0485ab9e9bad800650ef2bf7aff732d",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:saint motel"
+    },
+    {
+      "id": "orPUZPEfomJJ2UTQ",
+      "audio_sha256": "958e0a83b45b9a06677859081cba88369486ab9f5e7d164b26298ba9ffc6a643",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:natalia kills"
+    },
+    {
+      "id": "1OPzJecV9yJP1sAD",
+      "audio_sha256": "940acec944424fbcbb49a5b34bad82a2b74b0482175a30c9e15c4c132b0f4a49",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:roc\u00edo d\u00farcal"
+    },
+    {
+      "id": "5BnzRSZ5AhUajC9b",
+      "audio_sha256": "b47c00940d9831b6daa67a72320e6642bf04e1b69e545478de5ec0f5a80756d2",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:opus"
+    },
+    {
+      "id": "72oF7JMSo2GFZNtk",
+      "audio_sha256": "368ee454a137f3bba27d44d391ddc3acac0c24b50d32743204e250d3f988c95c",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:sixpence none the richer"
+    },
+    {
+      "id": "CFhfeYgH2JkcQw5L",
+      "audio_sha256": "76a5a2bfe3fd166e17aa544b1942cd754218992abd7e1d5b004aa3e6c46dcdea",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:clara mae"
+    },
+    {
+      "id": "FKsqSs6abxL5LNVo",
+      "audio_sha256": "38ca6ef0e0c98df70df5a7f1ff06b8175cd9c0910bcb38f1f040cbe5f69c5102",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:major lazer"
+    },
+    {
+      "id": "IfLFzTinGkCKPypF",
+      "audio_sha256": "c596988e2f60f59034706ba72b7588e6f0a69c8d3a5338ae66fbe67ede04351a",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:los del rio"
+    },
+    {
+      "id": "J60u44qhhZebreQj",
+      "audio_sha256": "739f90c898aa999ecbfbd465d15e33c5b79e60615252ace7b07ac9ea7ff89cff",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:chaos chaos"
+    },
+    {
+      "id": "NZ6xUwPS4UDNEnQu",
+      "audio_sha256": "353ed0a64a781104f95729e112e5c021d9d5c1a197b4ba3245c082b1bf43a19b",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:jessie j"
+    },
+    {
+      "id": "VPQYpGPiLiSSRqIG",
+      "audio_sha256": "bbd7eba564c295d14cff3690134bf9d716c04a161160b118e8744d830a8c5a47",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:alec benjamin"
+    },
+    {
+      "id": "VfWSx0Z8QNGViEX4",
+      "audio_sha256": "977024915945be9e818b509bfd3f0eb024c648ca502a4a4017b364cb3c610e7b",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:musical youth"
+    },
+    {
+      "id": "XadjXAoLHbSoPoew",
+      "audio_sha256": "be762940eb5cd339bb407bbfa1cb3e5b3838cc14bcfdddf1187b9b496be4f666",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:darin"
+    },
+    {
+      "id": "YfBqW2dTSZeqU45e",
+      "audio_sha256": "db34b4444d50ebcb68cceb940602c499e454a96d918efb00d6117bdcfa2af9f9",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:joe dassin"
+    },
+    {
+      "id": "bhL5fNKJl7BI9JtU",
+      "audio_sha256": "428ecb369e20f23d6530d971e70c039ee10e8438da2a74f2bece3dfd47d4c10f",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:max frost"
+    },
+    {
+      "id": "bzKC3quTf7xliRmN",
+      "audio_sha256": "6290d6b415ceb67fc241980071120ec4647d6c6c5c38ba501e5f4da712d607fd",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:dodie"
+    },
+    {
+      "id": "ixhvaUg1y9jXfHmZ",
+      "audio_sha256": "439e11ea754389f7d59570deacd41b722f42140fcd6781cc99a515902110df8e",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:bee gees"
+    },
+    {
+      "id": "vMH17iZnTugxF77U",
+      "audio_sha256": "4b8653bab76ceb273019320ae2e390483fc9ff82007a0d2c44fa6facbdb599b5",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:go west"
+    },
+    {
+      "id": "x7JRDvhHnnqmx35Z",
+      "audio_sha256": "bcc4a9becd9dafe84895282352b80ae25b7b2a0f2b56fe96eb830c2c0da249d7",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:gazzelle"
+    },
+    {
+      "id": "zj73skxEAHXKlUeH",
+      "audio_sha256": "4acde25574a6be5a7c63fba16061a5b8fb69ee54b1c1bb7a8140d9fa2eb8e3c7",
+      "sampling_genre": "pop",
+      "split": "audit",
+      "split_group": "artist:all time low"
+    },
+    {
+      "id": "mzowst7sEs2Q4Ryd",
+      "audio_sha256": "4be542d37a0a8688dfa8c0d4d5cbe28e43147d3391fd9bc722acb0050035520f",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:h\u00e9roes del silencio"
+    },
+    {
+      "id": "vd5aaf7cegVM9FLB",
+      "audio_sha256": "879fd7bcefb6ac4fdb506e06e063501796a94072526d77e96d8531df18da80d6",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:rise against"
+    },
+    {
+      "id": "yDKRMMQizXWMeuyh",
+      "audio_sha256": "c00de92e20704ba4ffc008ba56e9ed040f271cd8764514524fade9bb6f4208a2",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:steve miller band"
+    },
+    {
+      "id": "yvZ9IG1iK89qCMs8",
+      "audio_sha256": "85d2d4ceb3bdebea1f2cac2ffdc314c63d5e9bd1232f38a9594140d5651f61a6",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:pitty"
+    },
+    {
+      "id": "1LXzq4JEYjTGVAu3",
+      "audio_sha256": "86011c9ff2115adf8afbb24aab4936fe0015497c382343f41bc31fc739e691a3",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:otherwise"
+    },
+    {
+      "id": "8DxVQ1vrjsNTIqOv",
+      "audio_sha256": "80e46f265446514f5977c6be58c508a766088b9af8e7f13359451dc12093bdf2",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:new found glory"
+    },
+    {
+      "id": "EWDAXJxymBF7f3Zy",
+      "audio_sha256": "af6ed692593cfcb32537c8d661c7612d56d26f6579188c1ed63697a08adb4399",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:blonde redhead"
+    },
+    {
+      "id": "M1F3yZqA5NuSioLG",
+      "audio_sha256": "3f09fe548a5da0a2c8bbd4b45f7f5f4c85c331364232cc1d8ce12671d367a506",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:puddle of mudd"
+    },
+    {
+      "id": "bK2vgJMsQzeE9lvS",
+      "audio_sha256": "0ecb68123c05c997e234fcabf31eb81d0a7d5ebb1e187a8213133521bf2d740c",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:dld"
+    },
+    {
+      "id": "rhLLB8Eb65intGj6",
+      "audio_sha256": "cf9e4ea47fd407d106f813295513ab7966d2bdbc4010462d538ce6efef8f38f3",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:seether"
+    },
+    {
+      "id": "tZcYSM8VomuEBFye",
+      "audio_sha256": "1fad00262016ee34ec46b91ed96d7f4dd072989e64b0656d475ffbc57cd08e42",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:las pelotas"
+    },
+    {
+      "id": "z1pMKelVu4QeapCT",
+      "audio_sha256": "7672c136262ef2fc00b33331315470829ee8d871ae31453f7414305d6ceb6064",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:millencolin"
+    },
+    {
+      "id": "5O7xHyReD7Dd0aY8",
+      "audio_sha256": "959977687626d363e4753995557b5896b5e2c1c62f202678b6201a62a08a29b1",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:eagles"
+    },
+    {
+      "id": "MsxmotplRlW0UO2V",
+      "audio_sha256": "4fc5044c8b3c3a78c2e95fcd7492effb2ab8f9de0467850f369d264a4a4f9731",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:spoon"
+    },
+    {
+      "id": "PboLA8mfUVU7Y28S",
+      "audio_sha256": "3ccefc19ba02c982ace64627cd8143f6d3d3cbcb83b6f4046216ce8f73626186",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:creed"
+    },
+    {
+      "id": "WcqvzBsJHLWVx1Vx",
+      "audio_sha256": "7a638bf9bd0cceee263c27dfe5c36c77057d56c7e4549dfaded92048ff0a197c",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:good charlotte"
+    },
+    {
+      "id": "frk5lnxpV7TUSDvM",
+      "audio_sha256": "607a73bad2428db4f6e72ee8b53d71536713fb970ae83437f3c497d4e4f12275",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:stone temple pilots"
+    },
+    {
+      "id": "qD0pW2S93lZ6oTAE",
+      "audio_sha256": "fc006b3f407ea360904074466abba947fdf463820f0ef84330c1a68ec530d0a3",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:nothing but thieves"
+    },
+    {
+      "id": "uzkbDOrcARcoGykB",
+      "audio_sha256": "3f0f25988a03a01fd5a9adc75e35acf95ac8a33737e097065c21c9b0922ec870",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:blue \u00f6yster cult"
+    },
+    {
+      "id": "5Saa9YZsgR5csJgx",
+      "audio_sha256": "b737848d0031cdb4a2ae614296c8f5757cde9bc8f1d66f65700e2ffb38d54575",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:bloodhound gang"
+    },
+    {
+      "id": "BozzsRbQFgwHjHHN",
+      "audio_sha256": "9a190f17355a73cc91cb277464b41557a77aea6cced70227c0fa8921e889cad6",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:blur"
+    },
+    {
+      "id": "GRMGaZJe2plHmUwy",
+      "audio_sha256": "9c57bf227120131140be56d6bc1ef4a67879128e2edbde4d5439e9b9692b8e1c",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:half moon run"
+    },
+    {
+      "id": "IBk6QrTS5lSLF6ff",
+      "audio_sha256": "c21d937d8dd201722ffaa3043a9e27ed6167e87c5e3a80fabf121d42215cd091",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:mr. mister"
+    },
+    {
+      "id": "JRozsRoL0Qqmlv1M",
+      "audio_sha256": "e5b51583dda6073814f8a73ca4554f4fee1a971af4191f4806ba3bf3912a08cf",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:heart"
+    },
+    {
+      "id": "UdtDYi6QeWlXNVUY",
+      "audio_sha256": "a5a79e770bcd69adaaa204dfcb81a446735382e1cd5838493f32269b31f2588d",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:james blunt"
+    },
+    {
+      "id": "Uyaftm9AHsaOXcOl",
+      "audio_sha256": "349399c59b06797dc3b2efcc0986a1fad9718a6c3cbbfcdcd89ae474533b9189",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:the offspring"
+    },
+    {
+      "id": "XipXYQVXhEbWsJR1",
+      "audio_sha256": "a140be8a2637f2e3a24ca44ecaecef8f1b592bd0e204963541d0177b40a1b541",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:cinderella"
+    },
+    {
+      "id": "ZBp9SWtFBUyXky9B",
+      "audio_sha256": "2b634bf6b1017c2bdbb938fc952b15d5fd3512a388fb763371f7196ad00446a8",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:j.j. cale"
+    },
+    {
+      "id": "ZPRGzpt6LY9nokoy",
+      "audio_sha256": "c862fb5282cdb4ec0f736869c74640ec3ea1074b1e5f0b1de7f870c907e9c5b2",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:catfish and the bottlemen"
+    },
+    {
+      "id": "bKNZhPfjBVL4lLT3",
+      "audio_sha256": "b7d270fd5867564173718913b24d675576e72c5e10c4e5acaed9733cc63ae346",
+      "sampling_genre": "rock",
+      "split": "audit",
+      "split_group": "artist:editors"
+    }
+  ]
+}

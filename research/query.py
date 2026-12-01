@@ -17,17 +17,17 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def query(song=None, artist=None, audio=None, model="baseline", k=5, exclude_artist=False, run=None):
-    if model not in ("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled") or k < 1 or (song is None) == (audio is None):
+    if model not in ("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled", "benchmark", "genre_metric") or k < 1 or (song is None) == (audio is None):
         raise ValueError("Choose exactly one song/audio, a supported model, and positive k")
-    if model in ("improved", "context_scratch", "context_distilled"):
+    if model in ("improved", "context_scratch", "context_distilled", "benchmark", "genre_metric"):
         from demo_engine import DemoEngine
         engine = DemoEngine()
         if model not in engine.models:
-            raise FileNotFoundError("Run research/improve_models.py to build the new models first")
+            raise FileNotFoundError("Complete the broader comparison in research/BROAD_BENCHMARK.md" if model in ('benchmark', 'genre_metric') else "Run research/improve_models.py to build the new models first")
         if run is not None:
-            raise ValueError("The new model routes use improvement_latest.json; omit --run")
+            raise ValueError("These model routes use their saved latest pointers; omit --run")
         if audio is not None:
-            result = engine.recommend(model=model, samples=read_audio(audio), audio_hash=hashlib.sha256(Path(audio).read_bytes()).hexdigest(), k=k)
+            result = engine.recommend(model=model, samples=read_audio(audio), audio_hash=hashlib.sha256(Path(audio).read_bytes()).hexdigest(), k=k, source_path=audio)
             selected = str(audio)
         else:
             exact = [row for row in engine.rows if (row["id"] == song or row["title"].casefold() == song.casefold()) and (not artist or artist.casefold() in row["artist"].casefold())]
@@ -156,7 +156,7 @@ if __name__ == "__main__":
     selector.add_argument("--song")
     selector.add_argument("--audio", type=Path)
     parser.add_argument("--artist")
-    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled"), default="baseline")
+    parser.add_argument("--model", choices=("baseline", "cnn", "hybrid", "pretrained", "improved", "context_scratch", "context_distilled", "benchmark", "genre_metric"), default="baseline")
     parser.add_argument("--k", type=int, default=5)
     parser.add_argument("--exclude-artist", action="store_true")
     parser.add_argument("--run", type=Path)

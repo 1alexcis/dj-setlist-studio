@@ -1,0 +1,1606 @@
+{
+  "run_id": "20261201T223819Z_broad",
+  "audit_opened_utc": "2026-12-01T22:38:33.554783+00:00",
+  "selection_sha256": "54ac377c47c3740739a103bcdcfdb4d4584e61f4028f7494f11067da610bb6c8",
+  "selected": {
+    "unsupervised": "fusion_music_0.75",
+    "supervised": "supervised_lda",
+    "best_standalone_music": "panns10_centered"
+  },
+  "fresh_audit": {
+    "improved": {
+      "queries": 222,
+      "map_at_10": 0.2981994494494495,
+      "precision_at_10": 0.3954954954954955,
+      "family_overlap_at_10": 0.5540540540540541,
+      "macro_map_at_10": 0.29428835978835977,
+      "macro_precision_at_10": 0.3914583333333333,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.24605158730158727,
+          "precision_at_10": 0.3416666666666666,
+          "family_overlap_at_10": 0.39166666666666666,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.19848677248677252,
+          "precision_at_10": 0.2866666666666667,
+          "family_overlap_at_10": 0.42999999999999994,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.47068783068783066,
+          "precision_at_10": 0.5466666666666667,
+          "family_overlap_at_10": 0.6433333333333334,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.3648611111111112,
+          "precision_at_10": 0.46333333333333326,
+          "family_overlap_at_10": 0.5733333333333334,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.6950952380952381,
+          "precision_at_10": 0.7699999999999999,
+          "family_overlap_at_10": 0.8333333333333334,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.08096825396825394,
+          "precision_at_10": 0.18333333333333332,
+          "family_overlap_at_10": 0.42,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.12044444444444444,
+          "precision_at_10": 0.23999999999999996,
+          "family_overlap_at_10": 0.44999999999999996,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.17771164021164018,
+          "precision_at_10": 0.29999999999999993,
+          "family_overlap_at_10": 0.5933333333333334,
+          "queries": 30
+        }
+      }
+    },
+    "baseline": {
+      "queries": 222,
+      "map_at_10": 0.19118153868153867,
+      "precision_at_10": 0.2873873873873874,
+      "family_overlap_at_10": 0.4166666666666667,
+      "macro_map_at_10": 0.18684465939153438,
+      "macro_precision_at_10": 0.28208333333333335,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.13335648148148146,
+          "precision_at_10": 0.21666666666666667,
+          "family_overlap_at_10": 0.2416666666666667,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.08825793650793651,
+          "precision_at_10": 0.17666666666666667,
+          "family_overlap_at_10": 0.28666666666666674,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.2746269841269841,
+          "precision_at_10": 0.38,
+          "family_overlap_at_10": 0.44333333333333336,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.23382671957671955,
+          "precision_at_10": 0.3233333333333333,
+          "family_overlap_at_10": 0.43333333333333335,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.5499007936507937,
+          "precision_at_10": 0.6699999999999999,
+          "family_overlap_at_10": 0.7233333333333333,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.04141005291005291,
+          "precision_at_10": 0.1166666666666667,
+          "family_overlap_at_10": 0.33,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.07386243386243387,
+          "precision_at_10": 0.15333333333333332,
+          "family_overlap_at_10": 0.32333333333333336,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.09951587301587302,
+          "precision_at_10": 0.22000000000000003,
+          "family_overlap_at_10": 0.4466666666666666,
+          "queries": 30
+        }
+      }
+    },
+    "cnn": {
+      "queries": 222,
+      "map_at_10": 0.1397542185042185,
+      "precision_at_10": 0.2527027027027027,
+      "family_overlap_at_10": 0.37792792792792795,
+      "macro_map_at_10": 0.1392915013227513,
+      "macro_precision_at_10": 0.25375000000000003,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.1335846560846561,
+          "precision_at_10": 0.26666666666666666,
+          "family_overlap_at_10": 0.3333333333333333,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.06157804232804232,
+          "precision_at_10": 0.16000000000000003,
+          "family_overlap_at_10": 0.27666666666666667,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.22329761904761905,
+          "precision_at_10": 0.33,
+          "family_overlap_at_10": 0.4433333333333333,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.11323148148148149,
+          "precision_at_10": 0.22333333333333333,
+          "family_overlap_at_10": 0.3033333333333333,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.3175608465608465,
+          "precision_at_10": 0.4433333333333334,
+          "family_overlap_at_10": 0.4966666666666668,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.07721560846560846,
+          "precision_at_10": 0.18333333333333332,
+          "family_overlap_at_10": 0.3733333333333333,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.07172486772486773,
+          "precision_at_10": 0.1633333333333333,
+          "family_overlap_at_10": 0.32,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.11613888888888889,
+          "precision_at_10": 0.26000000000000006,
+          "family_overlap_at_10": 0.44999999999999996,
+          "queries": 30
+        }
+      }
+    },
+    "context_scratch": {
+      "queries": 222,
+      "map_at_10": 0.17354121979121978,
+      "precision_at_10": 0.2882882882882883,
+      "family_overlap_at_10": 0.40540540540540543,
+      "macro_map_at_10": 0.1674303902116402,
+      "macro_precision_at_10": 0.2829166666666667,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.09206349206349206,
+          "precision_at_10": 0.2166666666666667,
+          "family_overlap_at_10": 0.2833333333333334,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.10276322751322751,
+          "precision_at_10": 0.21333333333333337,
+          "family_overlap_at_10": 0.32000000000000006,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.28554761904761905,
+          "precision_at_10": 0.3933333333333333,
+          "family_overlap_at_10": 0.48333333333333334,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.1934232804232804,
+          "precision_at_10": 0.31333333333333335,
+          "family_overlap_at_10": 0.4000000000000001,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.3981534391534392,
+          "precision_at_10": 0.5233333333333333,
+          "family_overlap_at_10": 0.5966666666666668,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.06065608465608465,
+          "precision_at_10": 0.14333333333333328,
+          "family_overlap_at_10": 0.32,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.08886111111111111,
+          "precision_at_10": 0.20333333333333334,
+          "family_overlap_at_10": 0.36666666666666664,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.11797486772486772,
+          "precision_at_10": 0.2566666666666667,
+          "family_overlap_at_10": 0.39999999999999997,
+          "queries": 30
+        }
+      }
+    },
+    "context_distilled": {
+      "queries": 222,
+      "map_at_10": 0.19151472901472896,
+      "precision_at_10": 0.3103603603603603,
+      "family_overlap_at_10": 0.4396396396396397,
+      "macro_map_at_10": 0.18710424933862432,
+      "macro_precision_at_10": 0.30770833333333336,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.13270833333333334,
+          "precision_at_10": 0.27499999999999997,
+          "family_overlap_at_10": 0.375,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.0971957671957672,
+          "precision_at_10": 0.21666666666666667,
+          "family_overlap_at_10": 0.33999999999999997,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.28559523809523807,
+          "precision_at_10": 0.36666666666666664,
+          "family_overlap_at_10": 0.4733333333333334,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.12194576719576719,
+          "precision_at_10": 0.2533333333333333,
+          "family_overlap_at_10": 0.3066666666666666,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.4929589947089947,
+          "precision_at_10": 0.6199999999999999,
+          "family_overlap_at_10": 0.6933333333333334,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.08565740740740743,
+          "precision_at_10": 0.18000000000000002,
+          "family_overlap_at_10": 0.38,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.11751719576719576,
+          "precision_at_10": 0.24333333333333337,
+          "family_overlap_at_10": 0.41000000000000003,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.163255291005291,
+          "precision_at_10": 0.3066666666666667,
+          "family_overlap_at_10": 0.49999999999999994,
+          "queries": 30
+        }
+      }
+    },
+    "pretrained": {
+      "queries": 222,
+      "map_at_10": 0.28658104533104534,
+      "precision_at_10": 0.3932432432432433,
+      "family_overlap_at_10": 0.5509009009009009,
+      "macro_map_at_10": 0.2831554232804233,
+      "macro_precision_at_10": 0.39,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.24090608465608462,
+          "precision_at_10": 0.35000000000000003,
+          "family_overlap_at_10": 0.40833333333333327,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.1544907407407407,
+          "precision_at_10": 0.2633333333333334,
+          "family_overlap_at_10": 0.4133333333333334,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.41483201058201064,
+          "precision_at_10": 0.5166666666666667,
+          "family_overlap_at_10": 0.6099999999999999,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.2761600529100529,
+          "precision_at_10": 0.38,
+          "family_overlap_at_10": 0.49666666666666665,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7215476190476191,
+          "precision_at_10": 0.7766666666666666,
+          "family_overlap_at_10": 0.84,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.09642989417989418,
+          "precision_at_10": 0.20999999999999996,
+          "family_overlap_at_10": 0.46666666666666656,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.15684259259259256,
+          "precision_at_10": 0.28,
+          "family_overlap_at_10": 0.4766666666666666,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.20403439153439154,
+          "precision_at_10": 0.3433333333333334,
+          "family_overlap_at_10": 0.61,
+          "queries": 30
+        }
+      }
+    },
+    "panns6_native_raw": {
+      "queries": 222,
+      "map_at_10": 0.28435310310310313,
+      "precision_at_10": 0.39234234234234233,
+      "family_overlap_at_10": 0.5459459459459459,
+      "macro_map_at_10": 0.2816893187830688,
+      "macro_precision_at_10": 0.3910416666666667,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.24883597883597885,
+          "precision_at_10": 0.37500000000000006,
+          "family_overlap_at_10": 0.4333333333333333,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.14177116402116402,
+          "precision_at_10": 0.24000000000000002,
+          "family_overlap_at_10": 0.4000000000000001,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.42440343915343914,
+          "precision_at_10": 0.5233333333333334,
+          "family_overlap_at_10": 0.6099999999999999,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.2773677248677249,
+          "precision_at_10": 0.3733333333333333,
+          "family_overlap_at_10": 0.47333333333333333,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7253769841269843,
+          "precision_at_10": 0.7833333333333332,
+          "family_overlap_at_10": 0.8466666666666665,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.09753439153439153,
+          "precision_at_10": 0.22333333333333333,
+          "family_overlap_at_10": 0.49666666666666676,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.1263743386243386,
+          "precision_at_10": 0.25666666666666665,
+          "family_overlap_at_10": 0.4466666666666666,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.21185052910052915,
+          "precision_at_10": 0.3533333333333334,
+          "family_overlap_at_10": 0.5933333333333334,
+          "queries": 30
+        }
+      }
+    },
+    "panns10_raw": {
+      "queries": 222,
+      "map_at_10": 0.3037076362076362,
+      "precision_at_10": 0.41261261261261256,
+      "family_overlap_at_10": 0.5756756756756756,
+      "macro_map_at_10": 0.3009990079365079,
+      "macro_precision_at_10": 0.41229166666666667,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.26759259259259255,
+          "precision_at_10": 0.40833333333333327,
+          "family_overlap_at_10": 0.4666666666666666,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.19992592592592592,
+          "precision_at_10": 0.3,
+          "family_overlap_at_10": 0.43333333333333335,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.3947433862433863,
+          "precision_at_10": 0.5066666666666667,
+          "family_overlap_at_10": 0.6133333333333333,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.31959259259259265,
+          "precision_at_10": 0.41000000000000003,
+          "family_overlap_at_10": 0.5566666666666666,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7373187830687832,
+          "precision_at_10": 0.7966666666666666,
+          "family_overlap_at_10": 0.86,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.09535185185185184,
+          "precision_at_10": 0.22,
+          "family_overlap_at_10": 0.5166666666666667,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.16420767195767197,
+          "precision_at_10": 0.2766666666666666,
+          "family_overlap_at_10": 0.5033333333333333,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.22925925925925925,
+          "precision_at_10": 0.38,
+          "family_overlap_at_10": 0.5900000000000001,
+          "queries": 30
+        }
+      }
+    },
+    "clmr_raw": {
+      "queries": 222,
+      "map_at_10": 0.22113363363363364,
+      "precision_at_10": 0.3207207207207207,
+      "family_overlap_at_10": 0.4608108108108108,
+      "macro_map_at_10": 0.2185352182539682,
+      "macro_precision_at_10": 0.31854166666666667,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.1864880952380952,
+          "precision_at_10": 0.2916666666666667,
+          "family_overlap_at_10": 0.325,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.16171031746031742,
+          "precision_at_10": 0.2833333333333333,
+          "family_overlap_at_10": 0.42,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.28764947089947085,
+          "precision_at_10": 0.3766666666666666,
+          "family_overlap_at_10": 0.5,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.14057936507936508,
+          "precision_at_10": 0.21333333333333335,
+          "family_overlap_at_10": 0.31,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.6707843915343914,
+          "precision_at_10": 0.74,
+          "family_overlap_at_10": 0.7733333333333334,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.080494708994709,
+          "precision_at_10": 0.19333333333333333,
+          "family_overlap_at_10": 0.42000000000000004,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.07942724867724868,
+          "precision_at_10": 0.18666666666666665,
+          "family_overlap_at_10": 0.35,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.14114814814814813,
+          "precision_at_10": 0.26333333333333336,
+          "family_overlap_at_10": 0.5066666666666666,
+          "queries": 30
+        }
+      }
+    },
+    "mert_layer12_raw": {
+      "queries": 222,
+      "map_at_10": 0.15512852137852137,
+      "precision_at_10": 0.2576576576576577,
+      "family_overlap_at_10": 0.3842342342342342,
+      "macro_map_at_10": 0.15717592592592594,
+      "macro_precision_at_10": 0.2595833333333334,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.18242724867724866,
+          "precision_at_10": 0.2833333333333334,
+          "family_overlap_at_10": 0.34166666666666673,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.07758465608465608,
+          "precision_at_10": 0.16333333333333336,
+          "family_overlap_at_10": 0.26999999999999996,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.18820238095238098,
+          "precision_at_10": 0.2833333333333333,
+          "family_overlap_at_10": 0.38,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.1273042328042328,
+          "precision_at_10": 0.22666666666666666,
+          "family_overlap_at_10": 0.31333333333333335,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.307452380952381,
+          "precision_at_10": 0.41333333333333333,
+          "family_overlap_at_10": 0.49,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.09695899470899469,
+          "precision_at_10": 0.19666666666666666,
+          "family_overlap_at_10": 0.4133333333333334,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.09451322751322751,
+          "precision_at_10": 0.1966666666666667,
+          "family_overlap_at_10": 0.3633333333333333,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.18296428571428572,
+          "precision_at_10": 0.3133333333333334,
+          "family_overlap_at_10": 0.4766666666666667,
+          "queries": 30
+        }
+      }
+    },
+    "unsupervised": {
+      "queries": 222,
+      "map_at_10": 0.34005970255970264,
+      "precision_at_10": 0.43963963963963976,
+      "family_overlap_at_10": 0.5932432432432432,
+      "macro_map_at_10": 0.3343605324074074,
+      "macro_precision_at_10": 0.43729166666666663,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.2640707671957671,
+          "precision_at_10": 0.4083333333333334,
+          "family_overlap_at_10": 0.4666666666666666,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.26172486772486775,
+          "precision_at_10": 0.36999999999999994,
+          "family_overlap_at_10": 0.49333333333333335,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.47641534391534396,
+          "precision_at_10": 0.5599999999999999,
+          "family_overlap_at_10": 0.6633333333333333,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.4042248677248677,
+          "precision_at_10": 0.4866666666666667,
+          "family_overlap_at_10": 0.6066666666666667,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7658650793650793,
+          "precision_at_10": 0.82,
+          "family_overlap_at_10": 0.8833333333333333,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.08490343915343915,
+          "precision_at_10": 0.2,
+          "family_overlap_at_10": 0.4533333333333333,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.14334788359788359,
+          "precision_at_10": 0.2533333333333333,
+          "family_overlap_at_10": 0.4766666666666667,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.27433201058201057,
+          "precision_at_10": 0.39999999999999997,
+          "family_overlap_at_10": 0.6266666666666667,
+          "queries": 30
+        }
+      }
+    },
+    "supervised": {
+      "queries": 222,
+      "map_at_10": 0.38328417703417694,
+      "precision_at_10": 0.47702702702702704,
+      "family_overlap_at_10": 0.6247747747747747,
+      "macro_map_at_10": 0.3722494212962963,
+      "macro_precision_at_10": 0.468125,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.2361541005291005,
+          "precision_at_10": 0.35833333333333334,
+          "family_overlap_at_10": 0.44166666666666665,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.3184735449735449,
+          "precision_at_10": 0.4166666666666667,
+          "family_overlap_at_10": 0.53,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.5396732804232804,
+          "precision_at_10": 0.6,
+          "family_overlap_at_10": 0.6766666666666665,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.4909814814814814,
+          "precision_at_10": 0.5766666666666667,
+          "family_overlap_at_10": 0.7033333333333334,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7430899470899471,
+          "precision_at_10": 0.7733333333333334,
+          "family_overlap_at_10": 0.8533333333333334,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.11538095238095238,
+          "precision_at_10": 0.22666666666666663,
+          "family_overlap_at_10": 0.4933333333333333,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.22466137566137565,
+          "precision_at_10": 0.32333333333333336,
+          "family_overlap_at_10": 0.5299999999999999,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.3095806878306878,
+          "precision_at_10": 0.4699999999999999,
+          "family_overlap_at_10": 0.6599999999999999,
+          "queries": 30
+        }
+      }
+    },
+    "best_standalone_music": {
+      "queries": 222,
+      "map_at_10": 0.33928857428857423,
+      "precision_at_10": 0.4391891891891892,
+      "family_overlap_at_10": 0.585135135135135,
+      "macro_map_at_10": 0.33444312169312174,
+      "macro_precision_at_10": 0.4375,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.2746825396825397,
+          "precision_at_10": 0.4166666666666667,
+          "family_overlap_at_10": 0.4583333333333333,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.2526256613756614,
+          "precision_at_10": 0.3433333333333333,
+          "family_overlap_at_10": 0.44666666666666666,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.49446560846560855,
+          "precision_at_10": 0.59,
+          "family_overlap_at_10": 0.6666666666666666,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.4045833333333333,
+          "precision_at_10": 0.4900000000000001,
+          "family_overlap_at_10": 0.6133333333333333,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.7493597883597884,
+          "precision_at_10": 0.8033333333333332,
+          "family_overlap_at_10": 0.8666666666666667,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.08258862433862434,
+          "precision_at_10": 0.18333333333333332,
+          "family_overlap_at_10": 0.42999999999999994,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.14518386243386244,
+          "precision_at_10": 0.2633333333333333,
+          "family_overlap_at_10": 0.4733333333333334,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.27205555555555555,
+          "precision_at_10": 0.4099999999999999,
+          "family_overlap_at_10": 0.65,
+          "queries": 30
+        }
+      }
+    },
+    "random": {
+      "queries": 222,
+      "map_at_10": 0.042061704561704556,
+      "precision_at_10": 0.11936936936936937,
+      "family_overlap_at_10": 0.2076576576576577,
+      "macro_map_at_10": 0.043532820767195765,
+      "macro_precision_at_10": 0.11916666666666668,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.061676587301587295,
+          "precision_at_10": 0.11666666666666668,
+          "family_overlap_at_10": 0.19166666666666668,
+          "queries": 12
+        },
+        "electronic": {
+          "ap_at_10": 0.021007936507936507,
+          "precision_at_10": 0.09000000000000002,
+          "family_overlap_at_10": 0.1633333333333333,
+          "queries": 30
+        },
+        "hip-hop": {
+          "ap_at_10": 0.03988888888888888,
+          "precision_at_10": 0.12333333333333335,
+          "family_overlap_at_10": 0.18000000000000002,
+          "queries": 30
+        },
+        "jazz": {
+          "ap_at_10": 0.04923015873015872,
+          "precision_at_10": 0.13333333333333336,
+          "family_overlap_at_10": 0.18333333333333338,
+          "queries": 30
+        },
+        "metal": {
+          "ap_at_10": 0.056197089947089954,
+          "precision_at_10": 0.14,
+          "family_overlap_at_10": 0.17666666666666664,
+          "queries": 30
+        },
+        "pop": {
+          "ap_at_10": 0.031201058201058198,
+          "precision_at_10": 0.09666666666666669,
+          "family_overlap_at_10": 0.25333333333333335,
+          "queries": 30
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.05283597883597883,
+          "precision_at_10": 0.15000000000000002,
+          "family_overlap_at_10": 0.26666666666666666,
+          "queries": 30
+        },
+        "rock": {
+          "ap_at_10": 0.03622486772486773,
+          "precision_at_10": 0.10333333333333335,
+          "family_overlap_at_10": 0.23666666666666666,
+          "queries": 30
+        }
+      }
+    }
+  },
+  "previous_validation_descriptive": {
+    "improved": {
+      "queries": 105,
+      "map_at_10": 0.29960846560846566,
+      "precision_at_10": 0.4171428571428571,
+      "family_overlap_at_10": 0.5761904761904761,
+      "macro_map_at_10": 0.32297963979362787,
+      "macro_precision_at_10": 0.4405826118326118,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.20610670194003522,
+          "precision_at_10": 0.3444444444444444,
+          "family_overlap_at_10": 0.5222222222222223,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.14009070294784579,
+          "precision_at_10": 0.2571428571428572,
+          "family_overlap_at_10": 0.48571428571428577,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.6216156462585035,
+          "precision_at_10": 0.7214285714285715,
+          "family_overlap_at_10": 0.8,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.42247113997113994,
+          "precision_at_10": 0.5272727272727272,
+          "family_overlap_at_10": 0.5818181818181819,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.7723293650793651,
+          "precision_at_10": 0.8299999999999998,
+          "family_overlap_at_10": 0.9,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.14528138528138526,
+          "precision_at_10": 0.3181818181818182,
+          "family_overlap_at_10": 0.509090909090909,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.14829931972789118,
+          "precision_at_10": 0.2928571428571428,
+          "family_overlap_at_10": 0.5285714285714286,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.12764285714285714,
+          "precision_at_10": 0.23333333333333336,
+          "family_overlap_at_10": 0.4000000000000001,
+          "queries": 15
+        }
+      }
+    },
+    "baseline": {
+      "queries": 105,
+      "map_at_10": 0.18564814814814812,
+      "precision_at_10": 0.29333333333333333,
+      "family_overlap_at_10": 0.4085714285714286,
+      "macro_map_at_10": 0.20890821265374837,
+      "macro_precision_at_10": 0.3203751803751803,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.17417989417989416,
+          "precision_at_10": 0.3222222222222222,
+          "family_overlap_at_10": 0.43333333333333335,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.049633408919123205,
+          "precision_at_10": 0.1285714285714286,
+          "family_overlap_at_10": 0.28095238095238095,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.29789115646258507,
+          "precision_at_10": 0.3999999999999999,
+          "family_overlap_at_10": 0.4642857142857143,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.38455266955266953,
+          "precision_at_10": 0.5090909090909091,
+          "family_overlap_at_10": 0.5363636363636364,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.5353452380952382,
+          "precision_at_10": 0.6399999999999999,
+          "family_overlap_at_10": 0.74,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.05683982683982684,
+          "precision_at_10": 0.15454545454545457,
+          "family_overlap_at_10": 0.29999999999999993,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.08846371882086168,
+          "precision_at_10": 0.22857142857142856,
+          "family_overlap_at_10": 0.35714285714285715,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.08435978835978836,
+          "precision_at_10": 0.18,
+          "family_overlap_at_10": 0.33333333333333326,
+          "queries": 15
+        }
+      }
+    },
+    "cnn": {
+      "queries": 105,
+      "map_at_10": 0.16565873015873017,
+      "precision_at_10": 0.2704761904761905,
+      "family_overlap_at_10": 0.3828571428571429,
+      "macro_map_at_10": 0.17358211937973844,
+      "macro_precision_at_10": 0.2815097402597403,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.10862874779541447,
+          "precision_at_10": 0.19999999999999998,
+          "family_overlap_at_10": 0.3777777777777778,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.06791005291005292,
+          "precision_at_10": 0.1523809523809524,
+          "family_overlap_at_10": 0.24761904761904768,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.333171768707483,
+          "precision_at_10": 0.4071428571428571,
+          "family_overlap_at_10": 0.4499999999999999,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.17503968253968252,
+          "precision_at_10": 0.3181818181818182,
+          "family_overlap_at_10": 0.35454545454545455,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.33887698412698414,
+          "precision_at_10": 0.4600000000000001,
+          "family_overlap_at_10": 0.5900000000000001,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.08270923520923522,
+          "precision_at_10": 0.21818181818181823,
+          "family_overlap_at_10": 0.38181818181818183,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.13282312925170067,
+          "precision_at_10": 0.24285714285714285,
+          "family_overlap_at_10": 0.4357142857142858,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.14949735449735446,
+          "precision_at_10": 0.25333333333333335,
+          "family_overlap_at_10": 0.3466666666666666,
+          "queries": 15
+        }
+      }
+    },
+    "context_scratch": {
+      "queries": 105,
+      "map_at_10": 0.19344331065759635,
+      "precision_at_10": 0.30952380952380953,
+      "family_overlap_at_10": 0.42666666666666664,
+      "macro_map_at_10": 0.20400410138802993,
+      "macro_precision_at_10": 0.3223051948051948,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.15683862433862433,
+          "precision_at_10": 0.30000000000000004,
+          "family_overlap_at_10": 0.4555555555555555,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.11604308390022675,
+          "precision_at_10": 0.22857142857142856,
+          "family_overlap_at_10": 0.36666666666666664,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.4292800453514739,
+          "precision_at_10": 0.5142857142857143,
+          "family_overlap_at_10": 0.55,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.23581890331890332,
+          "precision_at_10": 0.35454545454545455,
+          "family_overlap_at_10": 0.4090909090909091,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.4120119047619048,
+          "precision_at_10": 0.55,
+          "family_overlap_at_10": 0.66,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.10134920634920634,
+          "precision_at_10": 0.21818181818181817,
+          "family_overlap_at_10": 0.34545454545454546,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.0861592970521542,
+          "precision_at_10": 0.19285714285714284,
+          "family_overlap_at_10": 0.37857142857142856,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.09453174603174602,
+          "precision_at_10": 0.22000000000000003,
+          "family_overlap_at_10": 0.33999999999999997,
+          "queries": 15
+        }
+      }
+    },
+    "context_distilled": {
+      "queries": 105,
+      "map_at_10": 0.19588851095993956,
+      "precision_at_10": 0.3133333333333333,
+      "family_overlap_at_10": 0.4247619047619048,
+      "macro_map_at_10": 0.20565200330974137,
+      "macro_precision_at_10": 0.32379329004329005,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.19145061728395063,
+          "precision_at_10": 0.3,
+          "family_overlap_at_10": 0.4444444444444444,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.12514172335600907,
+          "precision_at_10": 0.2523809523809524,
+          "family_overlap_at_10": 0.3619047619047619,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.3934750566893424,
+          "precision_at_10": 0.4714285714285715,
+          "family_overlap_at_10": 0.5357142857142857,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.16648268398268395,
+          "precision_at_10": 0.2727272727272727,
+          "family_overlap_at_10": 0.3272727272727272,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.3777777777777777,
+          "precision_at_10": 0.54,
+          "family_overlap_at_10": 0.68,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.17056277056277055,
+          "precision_at_10": 0.30000000000000004,
+          "family_overlap_at_10": 0.4636363636363636,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.08154761904761905,
+          "precision_at_10": 0.20714285714285716,
+          "family_overlap_at_10": 0.33571428571428574,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.13877777777777778,
+          "precision_at_10": 0.2466666666666667,
+          "family_overlap_at_10": 0.35333333333333333,
+          "queries": 15
+        }
+      }
+    },
+    "pretrained": {
+      "queries": 105,
+      "map_at_10": 0.2769077853363568,
+      "precision_at_10": 0.38857142857142857,
+      "family_overlap_at_10": 0.5628571428571428,
+      "macro_map_at_10": 0.298405188506379,
+      "macro_precision_at_10": 0.40928751803751806,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.20790123456790122,
+          "precision_at_10": 0.3222222222222222,
+          "family_overlap_at_10": 0.47777777777777775,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.126681783824641,
+          "precision_at_10": 0.2285714285714286,
+          "family_overlap_at_10": 0.46190476190476193,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.5280555555555554,
+          "precision_at_10": 0.6571428571428571,
+          "family_overlap_at_10": 0.7285714285714285,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.3545634920634921,
+          "precision_at_10": 0.45454545454545453,
+          "family_overlap_at_10": 0.5636363636363637,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.7154285714285715,
+          "precision_at_10": 0.77,
+          "family_overlap_at_10": 0.8699999999999999,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.143997113997114,
+          "precision_at_10": 0.2818181818181818,
+          "family_overlap_at_10": 0.5454545454545454,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.14654761904761907,
+          "precision_at_10": 0.3,
+          "family_overlap_at_10": 0.5214285714285715,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.16406613756613755,
+          "precision_at_10": 0.26,
+          "family_overlap_at_10": 0.44666666666666666,
+          "queries": 15
+        }
+      }
+    },
+    "panns6_native_raw": {
+      "queries": 105,
+      "map_at_10": 0.27403892668178387,
+      "precision_at_10": 0.3828571428571429,
+      "family_overlap_at_10": 0.5647619047619047,
+      "macro_map_at_10": 0.29193636120273025,
+      "macro_precision_at_10": 0.40027777777777784,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.1685097001763668,
+          "precision_at_10": 0.2888888888888889,
+          "family_overlap_at_10": 0.4555555555555555,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.14424603174603176,
+          "precision_at_10": 0.24761904761904763,
+          "family_overlap_at_10": 0.4666666666666667,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.538171768707483,
+          "precision_at_10": 0.6571428571428573,
+          "family_overlap_at_10": 0.7142857142857144,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.3654365079365079,
+          "precision_at_10": 0.4636363636363636,
+          "family_overlap_at_10": 0.5727272727272728,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.6908730158730159,
+          "precision_at_10": 0.76,
+          "family_overlap_at_10": 0.8699999999999999,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.12235930735930735,
+          "precision_at_10": 0.23636363636363633,
+          "family_overlap_at_10": 0.5181818181818181,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.16897392290249433,
+          "precision_at_10": 0.32857142857142857,
+          "family_overlap_at_10": 0.5928571428571427,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.13692063492063494,
+          "precision_at_10": 0.22000000000000003,
+          "family_overlap_at_10": 0.4266666666666667,
+          "queries": 15
+        }
+      }
+    },
+    "panns10_raw": {
+      "queries": 105,
+      "map_at_10": 0.2992467876039305,
+      "precision_at_10": 0.4123809523809524,
+      "family_overlap_at_10": 0.579047619047619,
+      "macro_map_at_10": 0.31351952060285393,
+      "macro_precision_at_10": 0.42643939393939395,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.2061816578483245,
+          "precision_at_10": 0.33333333333333337,
+          "family_overlap_at_10": 0.5333333333333334,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.1653476946334089,
+          "precision_at_10": 0.29047619047619044,
+          "family_overlap_at_10": 0.47142857142857153,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.5833956916099774,
+          "precision_at_10": 0.692857142857143,
+          "family_overlap_at_10": 0.7785714285714286,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.3532142857142857,
+          "precision_at_10": 0.4636363636363636,
+          "family_overlap_at_10": 0.5727272727272728,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.641015873015873,
+          "precision_at_10": 0.74,
+          "family_overlap_at_10": 0.8399999999999999,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.1330988455988456,
+          "precision_at_10": 0.2545454545454546,
+          "family_overlap_at_10": 0.5272727272727273,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.2226984126984127,
+          "precision_at_10": 0.35,
+          "family_overlap_at_10": 0.5357142857142858,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.2032037037037037,
+          "precision_at_10": 0.28666666666666674,
+          "family_overlap_at_10": 0.4799999999999999,
+          "queries": 15
+        }
+      }
+    },
+    "clmr_raw": {
+      "queries": 105,
+      "map_at_10": 0.24915532879818594,
+      "precision_at_10": 0.3676190476190476,
+      "family_overlap_at_10": 0.518095238095238,
+      "macro_map_at_10": 0.26762592907533383,
+      "macro_precision_at_10": 0.38481962481962484,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.23612874779541448,
+          "precision_at_10": 0.37777777777777777,
+          "family_overlap_at_10": 0.47777777777777786,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.1542819349962207,
+          "precision_at_10": 0.2952380952380953,
+          "family_overlap_at_10": 0.44761904761904764,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.375765306122449,
+          "precision_at_10": 0.47857142857142865,
+          "family_overlap_at_10": 0.5428571428571429,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.33002886002886,
+          "precision_at_10": 0.4272727272727273,
+          "family_overlap_at_10": 0.5,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.6320515873015873,
+          "precision_at_10": 0.73,
+          "family_overlap_at_10": 0.8700000000000001,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.10405844155844153,
+          "precision_at_10": 0.23636363636363636,
+          "family_overlap_at_10": 0.4454545454545455,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.1903486394557823,
+          "precision_at_10": 0.3,
+          "family_overlap_at_10": 0.55,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.11834391534391535,
+          "precision_at_10": 0.2333333333333333,
+          "family_overlap_at_10": 0.41999999999999993,
+          "queries": 15
+        }
+      }
+    },
+    "mert_layer12_raw": {
+      "queries": 105,
+      "map_at_10": 0.1566519274376417,
+      "precision_at_10": 0.2666666666666667,
+      "family_overlap_at_10": 0.4019047619047619,
+      "macro_map_at_10": 0.16869182470968186,
+      "macro_precision_at_10": 0.28402417027417026,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.17246031746031745,
+          "precision_at_10": 0.3111111111111111,
+          "family_overlap_at_10": 0.5,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.05244331065759637,
+          "precision_at_10": 0.10952380952380951,
+          "family_overlap_at_10": 0.22857142857142856,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.2742176870748299,
+          "precision_at_10": 0.37857142857142856,
+          "family_overlap_at_10": 0.42857142857142855,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.15683982683982683,
+          "precision_at_10": 0.2636363636363636,
+          "family_overlap_at_10": 0.33636363636363636,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.2941230158730158,
+          "precision_at_10": 0.42000000000000004,
+          "family_overlap_at_10": 0.5599999999999999,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.13578282828282828,
+          "precision_at_10": 0.2636363636363636,
+          "family_overlap_at_10": 0.45454545454545453,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.15914115646258503,
+          "precision_at_10": 0.2857142857142857,
+          "family_overlap_at_10": 0.46428571428571425,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.10452645502645502,
+          "precision_at_10": 0.24000000000000005,
+          "family_overlap_at_10": 0.4066666666666667,
+          "queries": 15
+        }
+      }
+    },
+    "unsupervised": {
+      "queries": 105,
+      "map_at_10": 0.3211938775510204,
+      "precision_at_10": 0.43523809523809526,
+      "family_overlap_at_10": 0.5942857142857143,
+      "macro_map_at_10": 0.3407466995636639,
+      "macro_precision_at_10": 0.4544570707070707,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.2262962962962963,
+          "precision_at_10": 0.3444444444444445,
+          "family_overlap_at_10": 0.5111111111111112,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.17931783824640965,
+          "precision_at_10": 0.2904761904761905,
+          "family_overlap_at_10": 0.5142857142857142,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.633234126984127,
+          "precision_at_10": 0.7285714285714286,
+          "family_overlap_at_10": 0.8214285714285714,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.4162301587301588,
+          "precision_at_10": 0.5272727272727272,
+          "family_overlap_at_10": 0.6090909090909092,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.7485873015873016,
+          "precision_at_10": 0.8099999999999999,
+          "family_overlap_at_10": 0.9,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.16675685425685424,
+          "precision_at_10": 0.32727272727272727,
+          "family_overlap_at_10": 0.5454545454545454,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.17425736961451246,
+          "precision_at_10": 0.3142857142857142,
+          "family_overlap_at_10": 0.5214285714285715,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.18129365079365078,
+          "precision_at_10": 0.2933333333333333,
+          "family_overlap_at_10": 0.4333333333333333,
+          "queries": 15
+        }
+      }
+    },
+    "supervised": {
+      "queries": 105,
+      "map_at_10": 0.3763136810279667,
+      "precision_at_10": 0.4685714285714285,
+      "family_overlap_at_10": 0.6304761904761905,
+      "macro_map_at_10": 0.37830304247119717,
+      "macro_precision_at_10": 0.4696933621933622,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.23538800705467378,
+          "precision_at_10": 0.3222222222222222,
+          "family_overlap_at_10": 0.5111111111111111,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.3670937263794406,
+          "precision_at_10": 0.4571428571428572,
+          "family_overlap_at_10": 0.680952380952381,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.7809580498866213,
+          "precision_at_10": 0.8285714285714286,
+          "family_overlap_at_10": 0.8857142857142858,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.3750144300144301,
+          "precision_at_10": 0.49090909090909085,
+          "family_overlap_at_10": 0.5636363636363636,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.7259642857142856,
+          "precision_at_10": 0.79,
+          "family_overlap_at_10": 0.8800000000000001,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.13817099567099567,
+          "precision_at_10": 0.22727272727272727,
+          "family_overlap_at_10": 0.45454545454545464,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.21014172335600906,
+          "precision_at_10": 0.32142857142857145,
+          "family_overlap_at_10": 0.585714285714286,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.19369312169312167,
+          "precision_at_10": 0.32000000000000006,
+          "family_overlap_at_10": 0.44666666666666666,
+          "queries": 15
+        }
+      }
+    },
+    "best_standalone_music": {
+      "queries": 105,
+      "map_at_10": 0.3128144368858654,
+      "precision_at_10": 0.41809523809523813,
+      "family_overlap_at_10": 0.580952380952381,
+      "macro_map_at_10": 0.32975464537666915,
+      "macro_precision_at_10": 0.4337878787878788,
+      "per_genre": {
+        "country": {
+          "ap_at_10": 0.22902998236331573,
+          "precision_at_10": 0.3333333333333333,
+          "family_overlap_at_10": 0.5,
+          "queries": 9
+        },
+        "electronic": {
+          "ap_at_10": 0.18992252456538172,
+          "precision_at_10": 0.2952380952380952,
+          "family_overlap_at_10": 0.519047619047619,
+          "queries": 21
+        },
+        "hip-hop": {
+          "ap_at_10": 0.6225765306122447,
+          "precision_at_10": 0.7142857142857143,
+          "family_overlap_at_10": 0.8142857142857143,
+          "queries": 14
+        },
+        "jazz": {
+          "ap_at_10": 0.3827200577200577,
+          "precision_at_10": 0.4818181818181818,
+          "family_overlap_at_10": 0.5636363636363636,
+          "queries": 11
+        },
+        "metal": {
+          "ap_at_10": 0.7223928571428572,
+          "precision_at_10": 0.77,
+          "family_overlap_at_10": 0.8699999999999999,
+          "queries": 10
+        },
+        "pop": {
+          "ap_at_10": 0.13497835497835498,
+          "precision_at_10": 0.2818181818181818,
+          "family_overlap_at_10": 0.5181818181818182,
+          "queries": 11
+        },
+        "rnb-soul": {
+          "ap_at_10": 0.18506235827664394,
+          "precision_at_10": 0.30714285714285705,
+          "family_overlap_at_10": 0.4928571428571428,
+          "queries": 14
+        },
+        "rock": {
+          "ap_at_10": 0.17135449735449734,
+          "precision_at_10": 0.2866666666666667,
+          "family_overlap_at_10": 0.44666666666666666,
+          "queries": 15
+        }
+      }
+    }
+  },
+  "paired_selected_minus_current": {
+    "macro_map_at_10": {
+      "difference": 0.04007217261904761,
+      "ci95": [
+        0.019541528732877022,
+        0.06296622475043251
+      ]
+    },
+    "precision_at_10": {
+      "difference": 0.04414414414414425,
+      "ci95": [
+        0.02342342342342342,
+        0.06757882882882878
+      ]
+    }
+  },
+  "promoted": true,
+  "promotion_note": "Binary predeclared decision on the preselected unsupervised candidate only. This consumes the audit; no further tuning or winner switching is permitted on it.",
+  "limitations": [
+    "Genre-family retrieval is a proxy, not listener similarity accuracy.",
+    "External pretraining overlap is unknown, including MERT-v1 private training audio.",
+    "Lexical artist separation misses aliases; covers and near-duplicates are not fully resolved.",
+    "Genre quotas differ (country 12, others 30); macro averaging gives genres equal weight.",
+    "Same source mirror as development; not a cross-dataset generalization test.",
+    "PANNs-native and MERT retain source bandwidth beyond the old 16kHz cache; encoder and frontend effects are not isolated."
+  ]
+}

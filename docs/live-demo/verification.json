@@ -3,30 +3,38 @@
   "songs": 905,
   "models": {
     "baseline": {
-      "seconds": 0.0066,
+      "seconds": 0.0096,
       "matches": 6
     },
     "cnn": {
-      "seconds": 0.0018,
+      "seconds": 0.0034,
       "matches": 6
     },
     "hybrid": {
-      "seconds": 0.0015,
+      "seconds": 0.0042,
       "matches": 6
     },
     "pretrained": {
-      "seconds": 0.0017,
+      "seconds": 0.0041,
       "matches": 6
     },
     "improved": {
-      "seconds": 0.002,
+      "seconds": 0.0031,
       "matches": 6
     },
     "context_scratch": {
-      "seconds": 0.0017,
+      "seconds": 0.0019,
       "matches": 6
     },
     "context_distilled": {
+      "seconds": 0.0019,
+      "matches": 6
+    },
+    "benchmark": {
+      "seconds": 0.003,
+      "matches": 6
+    },
+    "genre_metric": {
       "seconds": 0.0017,
       "matches": 6
     }
@@ -41,7 +49,7 @@
     "malformed_upload_rejected": true,
     "unknown_paths_rejected": true
   },
-  "default_upload_model": "improved",
-  "upload_seconds": 1.281,
+  "default_upload_model": "benchmark",
+  "upload_seconds": 1.878,
   "note": "Local functional verification, not a listener study or model-quality benchmark."
 }

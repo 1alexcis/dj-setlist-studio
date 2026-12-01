@@ -1,0 +1,64 @@
+{
+  "mert95": {
+    "repository": "m-a-p/MERT-v1-95M",
+    "revision": "12af15fef9d0ac838c3f475bfbbf26d2060dd4f5",
+    "license": "CC-BY-NC-4.0",
+    "files": {
+      "config.json": {
+        "sha256": "ea2627c4c7825cd66f3c944b6b966331604c35928174e0100cd4a82829424e32",
+        "bytes": 1817
+      },
+      "preprocessor_config.json": {
+        "sha256": "cc5a5e4a5d3b1a758a5ed984b2eaa15bb0522d811d44a9eed82bfca4baa0dc8f",
+        "bytes": 211
+      },
+      "configuration_MERT.py": {
+        "sha256": "ae0ec2bab8f59c724ba9878a7c20b67210189536ea62d34a56775968e9decb03",
+        "bytes": 5340
+      },
+      "modeling_MERT.py": {
+        "sha256": "6c3ee73cef6f0c30ef494f88d96f891fa6925ffe663fa391b512f4b57abecc6c",
+        "bytes": 18033
+      },
+      "pytorch_model.bin": {
+        "sha256": "a2b8b747f72c06e0595aeae41ae5473f4364938c6b39b2c58be38c48e6bd3fcd",
+        "bytes": 377552987
+      }
+    }
+  },
+  "clmr": {
+    "repository": "Spijkervet/CLMR",
+    "revision": "423414d086350d04fd46e48bc74af30a208eff90",
+    "source_license": "Apache-2.0",
+    "checkpoint_url": "https://github.com/Spijkervet/CLMR/releases/download/2.0/clmr_checkpoint_10000.zip",
+    "files": {
+      "model.py": {
+        "sha256": "6a3e1b5fb1cabeaed41c25ddbb4289a837f2ccc027d11b878c5e41b4dbe79908",
+        "bytes": 555
+      },
+      "sample_cnn.py": {
+        "sha256": "865557a45a65cad32b6d84ae89afb099200a00cda7d67a865bc3205ec87aaeea",
+        "bytes": 1881
+      },
+      "clmr_checkpoint_10000.pt": {
+        "sha256": "6df3c85a54f5a8f1e47e27598177d8909755e623e9fc5aba57623ebd474a07d4",
+        "bytes": 10824066
+      },
+      "LICENSE": {
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+        "bytes": 11357
+      }
+    }
+  },
+  "panns10": {
+    "repository": "qiuqiangkong/audioset_tagging_cnn",
+    "checkpoint_url": "https://zenodo.org/records/3987831/files/Cnn10_mAP%3D0.380.pth?download=1",
+    "md5": "bfb1f1f9968938fa8ef4012b8471f5f6",
+    "files": {
+      "Cnn10.pth": {
+        "sha256": "5240bdc47444e331bbeb54fd741d2b3f933a4526e84b0c17bf3593df94b13962",
+        "bytes": 25237595
+      }
+    }
+  }
+}

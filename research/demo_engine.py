@@ -45,6 +45,28 @@ class DemoEngine:
         self.wave_positions = {r["id"]: i for i, r in enumerate(self.all_rows)}
         self.improvement_stamp = None
         self.refresh_improvements()
+        self.broad_stamp = None
+        self.refresh_broad()
+
+    def refresh_broad(self):
+        pointer = ROOT / 'research/runs/broad_latest.json'
+        if not pointer.exists() or pointer.stat().st_mtime_ns == self.broad_stamp:
+            return
+        with self.lock:
+            folder, values = self.load_run('broad_latest')
+            spec = json.loads((folder / 'selected_model.json').read_text())
+            from broad_runtime import BroadRuntime
+            self.broad_runtime = BroadRuntime(folder, spec['spec'])
+            self.add_model('benchmark', 'Music model · fresh-song comparison', values['vectors'],
+                           'Selected using artist-separated training folds, then checked on 222 new songs', folder)
+            selection = json.loads((folder / 'selection.json').read_text())
+            supervised = selection['candidates'][selection['selected']['supervised']]
+            self.genre_runtime = BroadRuntime(folder, supervised, role='supervised')
+            self.genre_runtime.encoders = self.broad_runtime.encoders
+            self.add_model('genre_metric', 'Genre-trained distance model', np.load(folder / 'supervised/vectors.npy')[:len(self.rows)],
+                           'Explicitly learns from training genre labels; a separate comparison control', folder)
+            if spec['promoted']: self.default_model = 'benchmark'
+            self.broad_stamp = pointer.stat().st_mtime_ns
 
     def load_run(self, pointer, all_songs=False):
         folder = ROOT / json.loads((ROOT / f"research/runs/{pointer}.json").read_text())["run"]
@@ -86,6 +108,7 @@ class DemoEngine:
 
     def status(self):
         self.refresh_improvements()
+        self.refresh_broad()
         return {"songs": len(self.rows), "genres": sorted({r["sampling_genre"] for r in self.rows}),
                 "default_model": self.default_model,
                 "models": [{"id": name, "name": m["title"], "note": m["note"], "run": m["run"]} for name, m in self.models.items()],
@@ -132,7 +155,10 @@ class DemoEngine:
             self.encoders[name] = encoder.eval()
         return self.encoders[name]
 
-    def encode(self, samples, model):
+    def encode(self, samples, model, source_path=None):
+        if model in ('benchmark', 'genre_metric'):
+            runtime = self.broad_runtime if model == 'benchmark' else self.genre_runtime
+            return runtime.encode(samples, self, source_path)
         if model == "baseline":
             return normalized(((extract_features(samples) - self.scaler_mean) / self.scaler_scale)[None, :])
         if model == "cnn":
@@ -159,7 +185,7 @@ class DemoEngine:
             return fuse(transformed, self.encode(samples, "baseline"), spec["feature_weight"]) if spec["type"] == "pretrained_feature_fusion" else transformed
         raise ValueError("Unknown model")
 
-    def recommend(self, model=None, track_id=None, samples=None, audio_hash=None, exclude_artist=True, k=6):
+    def recommend(self, model=None, track_id=None, samples=None, audio_hash=None, exclude_artist=True, k=6, source_path=None):
         model = model or self.default_model
         if model not in self.models or not isinstance(k, int) or not 1 <= k <= 12:
             raise ValueError("Choose an available model and between 1 and 12 results")
@@ -172,7 +198,7 @@ class DemoEngine:
                 vector, query_row = self.models[model]["vectors"][i], self.rows[i]
             else:
                 if len(samples) < 5 * 16000: raise ValueError("Please use at least five seconds of audio")
-                vector, query_row = self.encode(samples, model)[0], None
+                vector, query_row = self.encode(samples, model, source_path=source_path)[0], None
             scores = self.models[model]["vectors"] @ vector
             allowed = [i for i, row in enumerate(self.rows) if (query_row is None or row["audio_sha256"] != query_row["audio_sha256"])
                        and (not audio_hash or row["audio_sha256"] != audio_hash)

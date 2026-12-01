@@ -4,7 +4,7 @@
 
 **Live browser demo:** double-click **Start Sound Lab.command** or run
 `bash scripts/start_live_demo.sh`. Open <http://127.0.0.1:8879> to search real
-songs, play clips, upload local audio, and compare seven actual model variants.
+songs, play clips, upload local audio, and compare the saved model variants.
 See [the live demo guide](docs/live-demo/README.md). This runs entirely locally.
 
 **For the presentation:** start with [the presenter guide](presentation/README.md)
@@ -15,6 +15,12 @@ Run `.venv/bin/python research/presentation_check.py` to verify local readiness.
 Open **[LAB_NOTEBOOK.ipynb](LAB_NOTEBOOK.ipynb)** in VS Code for the research
 question, methods, saved metrics, figures, test records, live audio-similarity
 queries, and presentation notes. The backend runs independently of the web UI.
+
+**Broader model comparison:** notebook section 13 compares official MERT, CLMR,
+PANNs and our existing models, including training-only grouped CV and a separate
+222-song fresh audit. See [research and rationale](research/BENCHMARK_RESEARCH.md),
+[reproduction commands](research/BROAD_BENCHMARK.md), and the
+[presentation addendum](presentation/model-comparison/README.md).
 
 ```sh
 bash scripts/setup_research.sh

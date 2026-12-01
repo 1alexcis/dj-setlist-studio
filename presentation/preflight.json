@@ -12,7 +12,7 @@
     "source_reports_unchanged": true
   },
   "manifest_sha256": "64b62a7bd1afd13ff7fdeccbe01dcb253bfe51080d89c86e3915f34c708a4430",
-  "audio_hashes_verified": true,
+  "audio_hashes_verified": false,
   "models": {
     "latest": {
       "index_recordings": 1000,
@@ -29,7 +29,7 @@
   },
   "notebooks": {
     "LAB_NOTEBOOK.ipynb": {
-      "executed_code_cells": 14,
+      "executed_code_cells": 16,
       "errors": 0,
       "embedded_audio": false
     },
@@ -44,5 +44,5 @@
     "Ready means the local prerequisites and saved notebooks passed checks, not that human similarity is validated.",
     "Playback hardware, projector connection, and presentation timing still need a personal rehearsal."
   ],
-  "elapsed_seconds": 3.424140583956614
+  "elapsed_seconds": 1.2995820408686996
 }

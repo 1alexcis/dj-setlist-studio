@@ -7,7 +7,9 @@ repository root, then use <http://127.0.0.1:8879>. It adds song search, playback
 audio uploads, and model comparisons by switching the selector.
 See [the live demo guide](../docs/live-demo/README.md). The slide deck and short
 notebook below preserve the earlier presentation checkpoint. New experiments
-appear separately in lab-notebook section 12.
+appear separately in lab-notebook sections 12–13. The broader model comparison
+has a [presentation addendum](model-comparison/README.md) with fresh-song results
+and three reusable charts; the earlier slide deck retains its original evidence.
 
 1. **[music-similarity-presentation.pptx](output/music-similarity-presentation.pptx)**: editable offline slides with speaker notes.
    The saved live deck is also available in this chat. There are 14 main slides

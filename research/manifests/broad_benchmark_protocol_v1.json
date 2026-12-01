@@ -1,0 +1,59 @@
+{
+  "version": "broad-benchmark-v1",
+  "purpose": "Compare current retrieval against stronger pretrained music representations and train-fitted metric models",
+  "selection_data": "800 original training songs with 3-fold artist-group cross-validation for frozen-embedding postprocessing; previously inspected 105 validation songs remain descriptive development data",
+  "audit": "fresh_audit_v1: up to 30 new excerpts per source genre, scarce families first. After strict exclusions the pinned mirror has only 12 new country recordings. Artist-credit/collaborator-token and exact-hash separated from all original 1000 songs.",
+  "gallery": "Original 800 training songs only, identical across compared methods",
+  "primary_metric": "Macro-over-genre mAP@10 for cross-validation selection; micro query mAP@10 and Precision@10 also reported",
+  "secondary_metrics": [
+    "macro-genre Precision@10",
+    "multi-label family-overlap Precision@10",
+    "per-genre scores",
+    "artist-group paired bootstrap intervals",
+    "inference latency"
+  ],
+  "frozen_encoder_families": [
+    "PANNs Cnn6",
+    "PANNs Cnn10",
+    "CLMR SampleCNN MTAT",
+    "MERT-v1-95M"
+  ],
+  "mert_poolings": [
+    "layer6",
+    "layer9",
+    "layer12",
+    "mean_layers1to12"
+  ],
+  "unsupervised_transforms": [
+    "unit cosine",
+    "train-mean centered cosine",
+    "regularized whitening PCA64 alpha0.1"
+  ],
+  "supervised_controls": [
+    "On the CV-selected standalone representation: PCA32-whitened shrinkage LDA (alpha 0.1)",
+    "On that same representation: PCA32-whitened plus NCA16 (30 iterations, seed42)"
+  ],
+  "fusion_weights": [
+    0.25,
+    0.5,
+    0.75
+  ],
+  "fusion": "Select frozen music representation using cross-validation only; choose its fusion with existing handcrafted/PANNs model using the same inner folds before touching fresh audit labels",
+  "comparison_references": [
+    "current selected centered-PANNs/handcrafted hybrid",
+    "original waveform CNN",
+    "contextual self-supervised CNN",
+    "teacher-trained waveform student",
+    "handcrafted features",
+    "seeded random ranking"
+  ],
+  "promotion": "Freeze selected unsupervised and supervised candidate manifests before audit evaluation; do not switch based on audit scores. Improve the local demo only if the preselected unsupervised candidate exceeds the incumbent on the audit primary metric. Any audit-based promotion is explicitly exploratory and consumes that audit.",
+  "pretraining_overlap": "External pretrained corpora may contain audit recordings; artist separation only establishes disjointness from this project's local development data. MERT-v0-public is excluded because it is pretrained on Music4All.",
+  "limitations": [
+    "Source genres are noisy and overlapping, not human similarity judgments",
+    "Cross-validation on scratch-trained vectors would not be fully inductive because their encoders saw the 800 training waveforms; selection CV therefore focuses on frozen external embeddings and train-fitted features",
+    "No claim of best possible or state of the art",
+    "Do not optimize further after inspecting the fresh audit"
+  ],
+  "protocol_revision_note": "Pre-measurement feasibility revision: country shortage prevents the initially planned balanced 240. Preserve strict artist exclusions, allow unequal counts, report per-genre and macro averages. Before any benchmark scores: bound both supervised controls to the CV-selected standalone representation and PCA32 whitening for regularization and runtime."
+}

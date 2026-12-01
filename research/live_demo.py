@@ -150,10 +150,10 @@ class DemoHandler(BaseHTTPRequestHandler):
                 original.write_bytes(payload)
                 try:
                     subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-protocol_whitelist", "file,pipe,crypto", "-i", str(original),
-                                    "-t", "30", "-vn", "-ac", "1", "-ar", "16000", "-f", "wav", str(converted)],
+                                    "-t", "30", "-vn", "-ac", "1", "-ar", "24000", "-f", "wav", str(converted)],
                                    check=True, capture_output=True, timeout=30)
                     samples = read_audio(converted)
-                    result = engine.recommend(model=model, samples=samples, audio_hash=audio_hash, k=6)
+                    result = engine.recommend(model=model, samples=samples, audio_hash=audio_hash, k=6, source_path=converted)
                     import numpy as np
                     peaks = np.array([np.max(np.abs(x)) for x in np.array_split(samples, 112)])
                     result["query"] = {"id": None, "artist": "Your audio", "title": filename, "year": None, "genres": [],

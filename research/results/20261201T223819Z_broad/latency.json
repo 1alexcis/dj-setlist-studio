@@ -1,0 +1,85 @@
+{
+  "device": "cpu",
+  "torch_threads": 2,
+  "songs": 3,
+  "crops_per_song": 3,
+  "note": "Warm one-song calls on three existing training clips. Includes file read/resampling for frozen references; existing-model timings include acoustic extraction but samples are predecoded. Excludes model loading. Small hardware-specific sample, not a throughput guarantee.",
+  "models": {
+    "mert95": {
+      "warm_seconds": [
+        4.725704625016078,
+        4.88608445902355,
+        5.599942249944434
+      ],
+      "median_seconds": 4.88608445902355,
+      "load_seconds": 3.4656082498840988
+    },
+    "clmr": {
+      "warm_seconds": [
+        0.23237024992704391,
+        0.3043419581372291,
+        0.18383175018243492
+      ],
+      "median_seconds": 0.23237024992704391,
+      "load_seconds": 0.16769537515938282
+    },
+    "panns10": {
+      "warm_seconds": [
+        0.502700790995732,
+        0.710655374918133,
+        0.6490261252038181
+      ],
+      "median_seconds": 0.6490261252038181,
+      "load_seconds": 1.2206356250680983
+    },
+    "panns6_native": {
+      "warm_seconds": [
+        0.47455245815217495,
+        0.40012150001712143,
+        0.8801992498338223
+      ],
+      "median_seconds": 0.47455245815217495,
+      "load_seconds": 0.43585983384400606
+    },
+    "baseline": {
+      "warm_seconds": [
+        0.05308750015683472,
+        0.05373345804400742,
+        0.03365887491963804
+      ],
+      "median_seconds": 0.05308750015683472
+    },
+    "cnn": {
+      "warm_seconds": [
+        0.005152333993464708,
+        0.005958124995231628,
+        0.00478566694073379
+      ],
+      "median_seconds": 0.005152333993464708
+    },
+    "context_scratch": {
+      "warm_seconds": [
+        0.009131583152338862,
+        0.008223999990150332,
+        0.007871792186051607
+      ],
+      "median_seconds": 0.008223999990150332
+    },
+    "context_distilled": {
+      "warm_seconds": [
+        0.008727583102881908,
+        0.014574459055438638,
+        0.011348667088896036
+      ],
+      "median_seconds": 0.011348667088896036
+    },
+    "improved": {
+      "warm_seconds": [
+        0.28947912505827844,
+        0.42661083303391933,
+        0.42522104177623987
+      ],
+      "median_seconds": 0.42522104177623987
+    }
+  }
+}

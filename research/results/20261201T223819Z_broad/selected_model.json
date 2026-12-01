@@ -1,0 +1,12 @@
+{
+  "name": "fusion_music_0.75",
+  "spec": {
+    "type": "fusion",
+    "music": {
+      "representation": "panns10",
+      "transform": "centered"
+    },
+    "weight": 0.75
+  },
+  "promoted": true
+}

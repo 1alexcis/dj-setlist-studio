@@ -43,9 +43,17 @@ uploaded-file results.
 
 ## What the models actually do
 
+- **Music model · fresh-song comparison:** the frozen audio representation chosen
+  using three artist-group folds of the training set. Its comparison with the
+  previous hybrid uses 222 new excerpts. It becomes the default only if it passes
+  the predeclared fresh-score check. The report identifies the exact encoder,
+  transform and blend; no genre label is supplied for a live audio query.
 - **Selected development model:** the highest validation-mAP configuration from
   the fixed improvement experiment. Currently it blends train-centered frozen
   PANNs representations with handcrafted audio features at equal cosine weight.
+- **Genre-trained distance model:** the separately selected LDA/NCA control. Its
+  genre supervision is explicit; better genre retrieval is not evidence that
+  listeners prefer its recommendations.
 - **New contextual CNN:** a waveform CNN with longer temporal context and
   mean/std pooling, trained with the same contrastive objective.
 - **Teacher-trained student:** the contextual CNN with an additional target
@@ -53,16 +61,17 @@ uploaded-file results.
 - **Earlier hybrid / pretrained reference / original CNN / audio features:**
   the prior methods, retained for comparison.
 
-The new CNNs each use one seed. All new scores are exploratory development
-measurements. Model selection uses 105 validation queries against an 800-song
-training gallery. Live search has 905 candidates, so its lists and the metrics
+The new CNNs each use one seed. The earlier development experiment selected on
+105 validation queries. The broader comparison instead freezes choices using
+training-only grouped CV, then checks 222 new excerpts. Both quantitative protocols
+use an 800-song training gallery. Live search has 905 candidates, so its lists and the metrics
 are different protocols. Cosine scores are not confidence percentages. Broad,
 noisy source genres and unknown external-pretraining overlap limit conclusions.
 Real listener ratings remain pending.
 
 ## Verification
 
-The running app was checked for search, all seven model choices, artist exclusion,
+The running app is checked for search, all available model choices, artist exclusion,
 real file inference, playback byte ranges, malformed uploads, and unknown paths.
 The actual local results and timing are in `verification.json`. Recheck with:
 
@@ -73,5 +82,8 @@ The actual local results and timing are in `verification.json`. Recheck with:
 The full experiment, training curves, metrics, code hashes, and presentation
 notes are in the lab notebook and the versioned improvement report under
 `research/results/`. The existing 18-slide presentation is preserved. Its original
-figures remain valid for the earlier experiments; use notebook section 12 for
-these later results.
+figures remain valid for the earlier experiments; use notebook sections 12–13 and
+`presentation/model-comparison/` for the later results. Native-bandwidth uploads
+are decoded at 24kHz for the music encoder; older model routes still analyze
+their original 16kHz representation. Direct Python callers supplying only a 16kHz
+waveform cannot restore discarded high frequencies.

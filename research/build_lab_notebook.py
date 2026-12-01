@@ -398,6 +398,45 @@ if improvement_pointer.exists():
     print("Live demo: http://127.0.0.1:8879 (start the local launcher first)")
 else:
     print("Run research/improve_models.py to reproduce the additional development experiment.")''')
+    md('''## 13. Broader model comparison and fresh-song audit
+
+This follow-up compares official frozen MERT, CLMR and PANNs checkpoints,
+train-only centering/regularized PCA, fixed blends and two genre-supervised
+distance models. Training-only three-fold artist-group CV freezes the choices.
+Only then does a separate command evaluate 222 newly collected excerpts against
+the original 800-song gallery. The original 95-song test is not reopened.
+
+Country has 12 eligible new songs; the other seven families have 30 each.
+Macro-genre mAP@10 gives each genre equal weight. Genre overlap is a proxy, not
+listener preference. External pretrained recording overlap remains unknown.
+The previous 105 validation songs are descriptive only. Any audit-based promotion
+consumes this fresh set; it cannot support another round of tuning.
+
+Primary research sources and alternatives are recorded in
+`research/BENCHMARK_RESEARCH.md`. Commands are in `research/BROAD_BENCHMARK.md`.
+Reading this cell only displays saved results and never reruns model selection.
+''')
+    code('''broad_pointer = ROOT / "research/results/broad_latest.json"
+if broad_pointer.exists():
+    BROAD = ROOT / json.loads(broad_pointer.read_text())["report"]
+    broad = json.loads((BROAD / "metrics.json").read_text())
+    broad_selection = json.loads((BROAD / "selection.json").read_text())
+    print("Training-CV configurations:", len(broad_selection["cross_validation"]))
+    print("Frozen audio candidate:", broad["selected"]["unsupervised"])
+    print("Frozen supervised control:", broad["selected"]["supervised"])
+    print("Original test reopened: False")
+    display(Markdown((BROAD / "presentation_notes.md").read_text()))
+    for filename in ("13_fresh_model_comparison.png", "14_genre_breakdown.png", "15_training_cv_grid.png"):
+        display(Image(filename=str(BROAD / "figures" / filename)))
+    latency_path = BROAD / "latency.json"
+    if latency_path.exists():
+        latency = json.loads(latency_path.read_text())
+        print("Warm CPU seconds per excerpt (three-song sample):")
+        for name, timing in latency["models"].items():
+            print(f"  {name}: {timing['median_seconds']:.3f}")
+        print(latency["note"])
+else:
+    print("No completed broader comparison yet. See research/BROAD_BENCHMARK.md.")''')
     md('''## Session verification
 
 This test record includes the additional representation, beat-window, and listening
