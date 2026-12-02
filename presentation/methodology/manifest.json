@@ -1,0 +1,34 @@
+{
+  "title": "DJ Setlist Studio: Methodology and Model Evaluation",
+  "page_id": "page_0db78e5e7e408191b8b7b11beca96b31",
+  "page_uri": "page://page_0db78e5e7e408191b8b7b11beca96b31",
+  "artifact_ref": "artifact_external_45a786eb-e990-4118-9381-6c7d5d859a5c",
+  "saved_state_version": 7,
+  "slides": 19,
+  "main_slides": 15,
+  "backup_slides": 4,
+  "estimated_main_minutes": 11.75,
+  "speaker_note_scripts_verified": 19,
+  "native_charts": 2,
+  "native_tables": 5,
+  "visual_review": {
+    "slides_reviewed": 19,
+    "repaired_slides": [
+      3,
+      10,
+      12,
+      17
+    ],
+    "speaker_guide_pages_reviewed": 16
+  },
+  "sources_sha256": {
+    "research/results/20261201T223819Z_broad/metrics.json": "e18cf1e8899262dc4f3a43291d9a711829ee70de5e713a13ffc7996708f656ab",
+    "research/results/20261201T223819Z_broad/selection.json": "54ac377c47c3740739a103bcdcfdb4d4584e61f4028f7494f11067da610bb6c8",
+    "research/manifests/pilot_snapshot.json": "8218009ceae47b0328553e2610a79002542541f265f52c0f64c10acbe1a23f22",
+    "research/manifests/fresh_audit_v1.json": "eb0970001b249030413cc8ee6045a3603a392fe1a02a8de28936a175ac00b36d"
+  },
+  "local_outputs_sha256": {
+    "presentation/methodology/SPEAKER_GUIDE.md": "8bb9e78560961a2f22d8efc08da3140741609743df8037559a2645de94ea6cff",
+    "presentation/methodology/output/pdf/methodology-speaker-guide.pdf": "7c3d7b497554fd5f954a571e07193ca90499711f7c2775ab9e4f8b0535091cbe"
+  }
+}

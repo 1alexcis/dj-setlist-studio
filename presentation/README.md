@@ -1,5 +1,10 @@
 # Presentation kit
 
+**Current methodology talk:** use the new saved presentation from the Codex chat
+and [its speaker guide](methodology/output/pdf/methodology-speaker-guide.pdf).
+It has 15 main slides plus four backups, the latest fresh-song comparison, and
+scripts in every slide's speaker notes. See [the methodology kit](methodology/README.md).
+
 ## Open these first
 
 **New local browser option:** double-click **Start Sound Lab.command** at the
