@@ -1,0 +1,25 @@
+{
+  "title": "What should play next?",
+  "audience": "UCLA club, mixed technical backgrounds",
+  "slides": 14,
+  "main_slides": 10,
+  "backup_slides": 4,
+  "estimated_main_minutes": 7.333333333333333,
+  "delivery_mode": "local PowerPoint and PDF",
+  "previous_cloud_page_updated": false,
+  "verified_speaker_note_scripts": 14,
+  "optional_explanations_verified": 14,
+  "figures_match_saved_experiment": true,
+  "rendered_slides_reviewed": 14,
+  "speaker_guide_pages_reviewed": 10,
+  "outputs_sha256": {
+    "ucla-club-music-similarity.pptx": "0451874bf1f482171a3d9fed1eb89a37a4a2fb57f3da7a5e575ed0db4dbb0f92",
+    "ucla-club-speaker-guide.pdf": "1f2d497d4f7148d61b23da2b3bfb91c7f207e6dfd0aa1ad6e15d19005a90122f"
+  },
+  "source_sha256": {
+    "research/results/20261201T223819Z_broad/metrics.json": "e18cf1e8899262dc4f3a43291d9a711829ee70de5e713a13ffc7996708f656ab",
+    "research/results/20261201T223819Z_broad/selection.json": "54ac377c47c3740739a103bcdcfdb4d4584e61f4028f7494f11067da610bb6c8",
+    "research/manifests/pilot_snapshot.json": "8218009ceae47b0328553e2610a79002542541f265f52c0f64c10acbe1a23f22",
+    "research/manifests/fresh_audit_v1.json": "eb0970001b249030413cc8ee6045a3603a392fe1a02a8de28936a175ac00b36d"
+  }
+}

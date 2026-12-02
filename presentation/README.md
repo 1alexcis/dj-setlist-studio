@@ -1,5 +1,11 @@
 # Presentation kit
 
+**UCLA club talk:** use the [shorter PowerPoint](club/output/ucla-club-music-similarity.pptx)
+and [matching speaker guide](club/output/ucla-club-speaker-guide.pdf). It has
+10 main slides for about 7–8 minutes, plain-language analogies and four optional
+technical backups. See [the club kit](club/README.md). The earlier cloud deck
+remains unchanged.
+
 **Current methodology talk:** use the new saved presentation from the Codex chat
 and [its speaker guide](methodology/output/pdf/methodology-speaker-guide.pdf).
 It has 15 main slides plus four backups, the latest fresh-song comparison, and
