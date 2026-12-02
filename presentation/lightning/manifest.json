@@ -1,0 +1,21 @@
+{
+  "visible_slides": 5,
+  "hidden_backup_slides": [
+    6,
+    7,
+    8,
+    9
+  ],
+  "planned_total_seconds": 145,
+  "demo_seconds": 45,
+  "buffer_before_three_minute_cap_seconds": 35,
+  "timing_note": "Rehearsal target, not measured delivery",
+  "verified_notes": 9,
+  "slides_rendered_and_reviewed": 9,
+  "speaker_card_pages_reviewed": 2,
+  "cloud_page_updated": false,
+  "file_sha256": {
+    "ucla-three-minute-demo.pptx": "b4dd0530c0a64fb05ab73d6f27e592c4b89310d13fe8a6032388cee0d34a6a95",
+    "three-minute-speaker-card.pdf": "aabbac0f88c2d4d19bd36ea310dd9cb810db25708ab83b1f98cae624e8d6c7d2"
+  }
+}

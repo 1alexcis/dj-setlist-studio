@@ -1,5 +1,10 @@
 # Presentation kit
 
+**Three-minute maximum, including demo:** use the [five-slide PowerPoint](lightning/output/ucla-three-minute-demo.pptx)
+and [timed speaker card](lightning/output/three-minute-speaker-card.pdf). The plan
+targets 2:25, including 45 seconds of demo, with 35 seconds of buffer. Four
+technical backups are hidden from the slideshow. See [the short-talk kit](lightning/README.md).
+
 **UCLA club talk:** use the [shorter PowerPoint](club/output/ucla-club-music-similarity.pptx)
 and [matching speaker guide](club/output/ucla-club-speaker-guide.pdf). It has
 10 main slides for about 7–8 minutes, plain-language analogies and four optional
